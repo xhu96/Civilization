@@ -1,0 +1,11 @@
+{
+  "name": "alvaciv",
+  "private": true,
+  "scripts": {
+    "test:browser": "node tools/check-challenge.cjs && node tools/check-release-links.cjs && node tools/check-place-search.cjs && node tools/check-population-review.cjs && node tools/check-report-notes.cjs && node tools/check-atlas-ui.cjs && node tools/check-alvaciv.cjs",
+    "test:static": "node tools/check-static.cjs"
+  },
+  "devDependencies": {
+    "playwright": "1.61.1"
+  }
+}

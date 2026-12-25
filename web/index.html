@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>AlvaCiv · The Daily Map Challenge</title>
+  <meta name="application-name" content="AlvaCiv">
+  <meta name="description" content="The Daily Map Challenge · Albania &amp; Kosovo. Explore the illustrated hex map and test your geography in a new challenge every day.">
+  <meta name="theme-color" content="#131e2a">
+  <link rel="icon" type="image/svg+xml" href="img/alvaciv.svg">
+  <meta property="og:site_name" content="AlvaCiv">
+  <meta property="og:title" content="AlvaCiv · The Daily Map Challenge">
+  <meta property="og:description" content="Explore Albania and Kosovo through USciv’s illustrated hex map, census, economic indicators and heritage sites.">
+  <meta property="og:image" content="og-image.png">
+  <meta property="og:image:width" content="1600">
+  <meta property="og:image:height" content="838">
+  <meta property="og:image:alt" content="AlvaCiv · Illustrated hex map of Albania and Kosovo">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/round.css">
+  <link rel="stylesheet" href="css/shell.css">
+</head>
+<body>
+  <header id="topbar">
+    <div class="brand">
+      <button id="atlas-home" class="brand-emblem" aria-label="Show Albania and Kosovo" title="Show both countries">
+        <img class="brand-eagle" src="img/alvaciv.svg" width="46" height="46" alt="">
+      </button>
+      <div class="brand-text"><strong>AlvaCiv</strong><span class="sr-only">The Daily Map Challenge · Albania &amp; Kosovo</span></div>
+      <div class="country-frame"><select id="country" aria-label="Country for national statistics and rankings" title="Choose a country for national statistics and rankings"><option value="AL">Albania</option><option value="XK">Kosovo</option></select><span class="hud-icon arrow" aria-hidden="true"></span></div>
+    </div>
+    <div class="search" role="search">
+      <span class="search-ic" aria-hidden="true"></span>
+      <input id="search-input" type="search" placeholder="Search places" autocomplete="off" spellcheck="false"
+        role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="search-results" aria-label="Search places and regions (/ or Ctrl K)">
+      <kbd class="search-kbd" aria-hidden="true">/</kbd>
+    </div>
+    <div class="tb-buttons">
+      <button id="btn-pedia" class="btn" aria-label="Open the Almanac" title="What every number means and where it comes from"></button>
+      <button id="btn-share" class="btn" aria-haspopup="dialog" aria-expanded="false" aria-label="Share this view" title="Share: copy a link or download an image"></button>
+    </div>
+    <button id="btn-challenge" class="btn" aria-label="Play the daily map challenge" aria-pressed="false" title="Play the daily map challenge">
+      <span class="hud-icon play-icon" aria-hidden="true"></span><span class="wide-label">Play daily challenge</span><span class="short-label">Play</span>
+    </button>
+    <button id="btn-menu" class="btn" type="button" aria-label="Menu" title="Menu" aria-controls="utilities" aria-expanded="false"><span class="hud-icon menu-icon" aria-hidden="true"></span></button>
+    <div id="utilities" class="panel" hidden>
+      <button id="btn-settings" class="btn" type="button" aria-haspopup="dialog" aria-controls="settings"><span class="hud-icon settings-icon" aria-hidden="true"></span><span>Settings</span></button>
+      <button id="btn-help" class="btn" aria-label="Keyboard and mouse help" title="Help (?)"></button>
+    </div>
+    <section id="indicators" aria-label="National indicators">
+      <button id="indicator-toggle" aria-controls="yields" aria-expanded="true">
+        <span id="indicator-country"></span><span id="turn"></span><span class="hud-icon arrow" aria-hidden="true"></span>
+      </button>
+      <div id="yields" class="yields" aria-label="National yields"></div>
+    </section>
+    <div id="zoom-controls" role="group" aria-label="Map controls">
+      <button id="zoom-in" title="Zoom in" aria-label="Zoom in"><span class="hud-icon plus-icon" aria-hidden="true"></span></button>
+      <button id="zoom-out" title="Zoom out" aria-label="Zoom out"><span class="hud-icon minus-icon" aria-hidden="true"></span></button>
+    </div>
+  </header>
+
+  <canvas id="map" role="img" aria-label="Hex map of Albania and Kosovo"></canvas>
+
+  <div id="tooltip" class="tooltip" hidden></div>
+  <aside id="city-panel" class="panel" hidden role="region" aria-label="Details"></aside>
+
+  <div id="lens-area">
+    <div id="lens-picker" class="panel lens-picker" hidden role="dialog" aria-label="Choose a lens"></div>
+    <div id="legend" class="panel legend" hidden role="group" aria-label="Lens legend"></div>
+    <div id="lens-dock" class="panel lens-dock" role="toolbar" aria-label="Map lenses">
+      <button id="btn-res" class="lens-btn res-toggle" aria-pressed="true" aria-label="Resources on tiles (R)" title="Show or hide resources on tiles (R)" hidden></button>
+      <div id="lens-quick" class="lens-quick"></div>
+      <button id="btn-lenses" class="lens-btn lens-more" aria-haspopup="dialog" aria-expanded="false" aria-controls="lens-picker"></button>
+    </div>
+  </div>
+
+  <div id="minimap-wrap" class="panel"><canvas id="minimap" aria-label="Minimap: click to jump" role="img"></canvas></div>
+  <button id="btn-minimap" class="minimap-toggle" aria-pressed="false" aria-controls="minimap-wrap" aria-label="Show the minimap"></button>
+
+  <div id="search-results" class="panel search-results" role="listbox" aria-label="Search results" hidden></div>
+  <div id="share-pop" class="panel share-pop" role="dialog" aria-label="Share" hidden></div>
+  <div id="yield-report" class="panel yield-report" role="dialog" aria-label="National report" tabindex="-1" hidden></div>
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+  <div id="announce" class="sr-only" aria-live="polite" aria-atomic="true"></div>
+
+  <div id="pedia" class="modal" hidden>
+    <div class="modal-card panel" role="dialog" aria-modal="true" aria-label="Almanac">
+      <button class="close icon-btn" data-close aria-label="Close the Almanac">✕</button>
+      <nav id="pedia-nav" aria-label="Almanac pages"></nav>
+      <article id="pedia-body"></article>
+    </div>
+  </div>
+
+  <div id="help" class="modal" hidden>
+    <div class="help-card panel" role="dialog" aria-modal="true" aria-labelledby="help-title"></div>
+  </div>
+
+  <dialog id="settings" class="panel" aria-labelledby="settings-title">
+    <h2 id="settings-title">Settings</h2>
+    <label for="interface-language">Interface language</label>
+    <select id="interface-language" name="language" aria-describedby="language-hint">
+      <option value="sq-AL">Albanian (Albania)</option>
+      <option value="sq-XK">Albanian (Kosovo)</option>
+      <option value="en" selected>English</option>
+      <option value="it">Italian</option>
+    </select>
+    <p id="language-hint">Your choice is saved in this browser.</p>
+    <p role="status" hidden>Language files could not be loaded. Try again.</p>
+    <button type="button" class="btn" data-done>Done</button>
+  </dialog>
+  <div class="map-credit"><a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">© OpenStreetMap</a> · <button id="map-sources">Sources</button></div>
+  <div id="loading">Surveying the land…</div>
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>

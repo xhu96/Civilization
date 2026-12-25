@@ -1,0 +1,204 @@
+{
+  "employment": {
+    "rows": {
+      "Total": {
+        "2024": {
+          "agriculture": 432544,
+          "industry": 241145,
+          "services": 503556,
+          "total": 1177245
+        },
+        "2025": {
+          "agriculture": 396660,
+          "industry": 237788,
+          "services": 537911,
+          "total": 1172359
+        }
+      },
+      "Berat": {
+        "2024": {
+          "agriculture": 46845,
+          "industry": 12244,
+          "services": 17117,
+          "total": 76206
+        },
+        "2025": {
+          "agriculture": 47647,
+          "industry": 12022,
+          "services": 19675,
+          "total": 79344
+        }
+      },
+      "Dibër": {
+        "2024": {
+          "agriculture": 36488,
+          "industry": 5231,
+          "services": 10861,
+          "total": 52580
+        },
+        "2025": {
+          "agriculture": 30416,
+          "industry": 9128,
+          "services": 11354,
+          "total": 50898
+        }
+      },
+      "Durrës": {
+        "2024": {
+          "agriculture": 33623,
+          "industry": 37728,
+          "services": 46770,
+          "total": 118120
+        },
+        "2025": {
+          "agriculture": 29458,
+          "industry": 37399,
+          "services": 51340,
+          "total": 118197
+        }
+      },
+      "Elbasan": {
+        "2024": {
+          "agriculture": 55076,
+          "industry": 15766,
+          "services": 40033,
+          "total": 110874
+        },
+        "2025": {
+          "agriculture": 46432,
+          "industry": 17020,
+          "services": 39260,
+          "total": 102712
+        }
+      },
+      "Fier": {
+        "2024": {
+          "agriculture": 75024,
+          "industry": 17926,
+          "services": 35677,
+          "total": 128626
+        },
+        "2025": {
+          "agriculture": 74769,
+          "industry": 19413,
+          "services": 34522,
+          "total": 128705
+        }
+      },
+      "Gjirokastër": {
+        "2024": {
+          "agriculture": 14000,
+          "industry": 8684,
+          "services": 12125,
+          "total": 34809
+        },
+        "2025": {
+          "agriculture": 10313,
+          "industry": 5985,
+          "services": 13241,
+          "total": 29540
+        }
+      },
+      "Korçë": {
+        "2024": {
+          "agriculture": 49805,
+          "industry": 10938,
+          "services": 29681,
+          "total": 90424
+        },
+        "2025": {
+          "agriculture": 49269,
+          "industry": 11979,
+          "services": 24439,
+          "total": 85687
+        }
+      },
+      "Kukës": {
+        "2024": {
+          "agriculture": 24922,
+          "industry": 1759,
+          "services": 7940,
+          "total": 34621
+        },
+        "2025": {
+          "agriculture": 19232,
+          "industry": 1964,
+          "services": 7127,
+          "total": 28323
+        }
+      },
+      "Lezhë": {
+        "2024": {
+          "agriculture": 13307,
+          "industry": 9989,
+          "services": 15988,
+          "total": 39284
+        },
+        "2025": {
+          "agriculture": 14989,
+          "industry": 7763,
+          "services": 18363,
+          "total": 41115
+        }
+      },
+      "Shkodër": {
+        "2024": {
+          "agriculture": 31132,
+          "industry": 12676,
+          "services": 30533,
+          "total": 74341
+        },
+        "2025": {
+          "agriculture": 27722,
+          "industry": 12399,
+          "services": 31299,
+          "total": 71420
+        }
+      },
+      "Tiranë": {
+        "2024": {
+          "agriculture": 33197,
+          "industry": 93979,
+          "services": 224489,
+          "total": 351665
+        },
+        "2025": {
+          "agriculture": 27083,
+          "industry": 86777,
+          "services": 255792,
+          "total": 369651
+        }
+      },
+      "Vlorë": {
+        "2024": {
+          "agriculture": 19127,
+          "industry": 14226,
+          "services": 32343,
+          "total": 65695
+        },
+        "2025": {
+          "agriculture": 19328,
+          "industry": 15939,
+          "services": 31498,
+          "total": 66766
+        }
+      }
+    },
+    "url": "https://instat.gov.al/media/z2spcnzy/tregu-i-punes-2025____.pdf#page=51",
+    "sha256": "db21d8bdaad35c00663486d8c1827b5431ac6e56eb70a2b861360a800e4a483a",
+    "bytes": 3758249
+  },
+  "enterprises": {
+    "year": 2024,
+    "counts": {
+      "B": 146,
+      "C": 7010,
+      "D": 83,
+      "E": 168,
+      "F": 5430
+    },
+    "url": "https://askapi.rks-gov.net/Custom/e56df7b5-fe59-4973-b2bd-9f7f47e63648.pdf#page=10",
+    "sha256": "f2cc775732d12dca05b251e4f50f9c0ce817fb7217281e1c5eb0ee05d5d7ebb5",
+    "bytes": 672819
+  }
+}

@@ -1,0 +1,673 @@
+[
+ {
+  "id": "1",
+  "name": "Berat",
+  "municipality": "Berat",
+  "osmNode": 5197045817,
+  "coord": [
+   19.9580758,
+   40.7018636
+  ],
+  "seatSource": "OSM administrative centre"
+ },
+ {
+  "id": "2",
+  "name": "Dimal",
+  "municipality": "Dimal",
+  "osmNode": 728426330,
+  "coord": [
+   19.8760275,
+   40.7719945
+  ],
+  "seatSource": "OSM named settlement"
+ },
+ {
+  "id": "3",
+  "name": "Kuçovë",
+  "municipality": "Kuçovë",
+  "osmNode": 415789950,
+  "coord": [
+   19.9134448,
+   40.804415
+  ],
+  "seatSource": "OSM administrative centre"
+ },
+ {
+  "id": "4",
+  "name": "Çorovodë",
+  "municipality": "Skrapar",
+  "osmNode": 309049893,
+  "coord": [
+   20.2283496,
+   40.5036229
+  ],
+  "seatSource": "OSM named settlement"
+ },
+ {
+  "id": "5",
+  "name": "Poliçan",
+  "municipality": "Poliçan",
+  "osmNode": 728421560,
+  "coord": [
+   20.0989769,
+   40.6122122
+  ],
+  "seatSource": "OSM named settlement"
+ },
+ {
+  "id": "6",
+  "name": "Peshkopi",
+  "municipality": "Dibër",
+  "osmNode": 414638018,
+  "coord": [
+   20.4287139,
+   41.6848768
+  ],
+  "seatSource": "OSM administrative centre"
+ },
+ {
+  "id": "7",
+  "name": "Bulqizë",
+  "municipality": "Bulqizë",
+  "osmNode": 414076827,
+  "coord": [
+   20.2183758,
+   41.4922026
+  ],
+  "seatSource": "OSM named settlement"
+ },
+ {
+  "id": "8",
+  "name": "Burrel",
+  "municipality": "Mat",
+  "osmNode": 414076828,
+  "coord": [
+   20.0130651,
+   41.610429
+  ],
+  "seatSource": "OSM named settlement"
+ },
+ {
+  "id": "9",
+  "name": "Klos",
+  "municipality": "Klos",
+  "osmNode": 728417102,
+  "coord": [
+   20.0850706,
+   41.5072297
+  ],
+  "seatSource": "OSM named settlement"
+ },
+ {
+  "id": "10",
+  "name": "Durrës",
+  "municipality": "Durrës",
+  "osmNode": 1832288053,
+  "coord": [
+   19.4462348,
+   41.313255
+  ],
+  "seatSource": "OSM administrative centre"
+ },
+ {
+  "id": "11",
+  "name": "Shijak",
+  "municipality": "Shijak",
+  "osmNode": 728426328,
+  "coord": [
+   19.5677358,
+   41.3434537
+  ],
+  "seatSource": "OSM named settlement"
+ },
+ {
+  "id": "12",
+  "name": "Krujë",
+  "municipality": "Krujë",
+  "osmNode": 503689082,
+  "coord": [
+   19.792852,
+   41.511251
+  ],
+  "seatSource": "OSM named settlement"
+ },
+ {
+  "id": "13",
+  "name": "Elbasan",
+  "municipality": "Elbasan",
+  "osmNode": 2142698589,
+  "coord": [
+   20.0820858,
+   41.1126792
+  ],
+  "seatSource": "OSM administrative centre"
+ },
+ {
+  "id": "14",
+  "name": "Cërrik",
+  "municipality": "Cërrik",
+  "osmNode": 5195988303,
+  "coord": [
+   19.9887602,
+   41.0266165
+  ],
+  "seatSource": "OSM administrative centre"
+ },
+ {
+  "id": "15",
+  "name": "Belsh",
+  "municipality": "Belsh",
+  "osmNode": 1656612077,
+  "coord": [
+   19.8898836,
+   40.9807661
+  ],
+  "seatSource": "OSM administrative centre"
+ },
+ {
+  "id": "16",
+  "name": "Peqin",
+  "municipality": "Peqin",
+  "osmNode": 5196037939,
+  "coord": [
+   19.7494517,
+   41.0461304
+  ],
+  "seatSource": "OSM administrative centre"
+ },
+ {
+  "id": "17",
+  "name": "Gramsh",
+  "municipality": "Gramsh",
+  "osmNode": 728417066,
+  "coord": [
+   20.1864495,
+   40.8654273
+  ],
+  "seatSource": "OSM administrative centre"
+ },
+ {
+  "id": "18",
+  "name": "Librazhd",
+  "municipality": "Librazhd",
+  "osmNode": 1785762367,
+  "coord": [
+   20.3167518,
+   41.1802251
+  ],
+  "seatSource": "OSM named settlement"
+ },
+ {
+  "id": "19",
+  "name": "Prrenjas",
+  "municipality": "Prrenjas",
+  "osmNode": 5196186465,
+  "coord": [
+   20.5485577,
+   41.0712276
+  ],
+  "seatSource": "OSM named settlement"
+ },
+ {
+  "id": "20",
+  "name": "Fier",
+  "municipality": "Fier",
+  "osmNode": 33208686,
+  "coord": [
+   19.5582079,
+   40.7251118
+  ],
+  "seatSource": "OSM administrative centre"
+ },
+ {
+  "id": "21",
+  "name": "Lushnjë",
+  "municipality": "Lushnjë",
+  "osmNode": 2193240328,
+  "coord": [
+   19.7059724,
+   40.9422038
+  ],
+  "seatSource": "OSM named settlement"
+ },
+ {
+  "id": "22",
+  "name": "Patos",
+  "municipality": "Patos",
+  "osmNode": 728418395,
+  "coord": [
+   19.6159921,
+   40.6843228
+  ],
+  "seatSource": "OSM named settlement"
+ },
+ {
+  "id": "23",
+  "name": "Roskovec",
+  "municipality": "Roskovec",
+  "osmNode": 1912969900,
+  "coord": [
+   19.7034693,
+   40.7381523
+  ],
+  "seatSource": "OSM named settlement"
+ },
+ {
+  "id": "24",
+  "name": "Divjakë",
+  "municipality": "Divjakë",
+  "osmNode": 728427729,
+  "coord": [
+   19.533122,
+   40.9956207
+  ],
+  "seatSource": "OSM named settlement"
+ },
+ {
+  "id": "25",
+  "name": "Ballsh",
+  "municipality": "Mallakastër",
+  "osmNode": 728425994,
+  "coord": [
+   19.7360208,
+   40.5993375
+  ],
+  "seatSource": "OSM named settlement"
+ },
+ {
+  "id": "26",
+  "name": "Gjirokastër",
+  "municipality": "Gjirokastër",
+  "osmNode": 274323115,
+  "coord": [
+   20.1393359,
+   40.0770871
+  ],
+  "seatSource": "OSM administrative centre"
+ },
+ {
+  "id": "27",
+  "name": "Libohovë",
+  "municipality": "Libohovë",
+  "osmNode": 728423040,
+  "coord": [
+   20.2625887,
+   40.0335865
+  ],
+  "seatSource": "OSM named settlement"
+ },
+ {
+  "id": "28",
+  "name": "Përmet",
+  "municipality": "Përmet",
+  "osmNode": 728418058,
+  "coord": [
+   20.3531679,
+   40.2332541
+  ],
+  "seatSource": "OSM named settlement"
+ },
+ {
+  "id": "29",
+  "name": "Këlcyrë",
+  "municipality": "Këlcyrë",
+  "osmNode": 5321908579,
+  "coord": [
+   20.1922837,
+   40.3135075
+  ],
+  "seatSource": "OSM named settlement"
+ },
+ {
+  "id": "30",
+  "name": "Tepelenë",
+  "municipality": "Tepelenë",
+  "osmNode": 728423669,
+  "coord": [
+   20.0208733,
+   40.2982258
+  ],
+  "seatSource": "OSM administrative centre"
+ },
+ {
+  "id": "31",
+  "name": "Memaliaj",
+  "municipality": "Memaliaj",
+  "osmNode": 713605057,
+  "coord": [
+   19.9833859,
+   40.3516573
+  ],
+  "seatSource": "OSM named settlement"
+ },
+ {
+  "id": "32",
+  "name": "Jorgucat",
+  "municipality": "Dropull",
+  "osmNode": 728421391,
+  "coord": [
+   20.2648206,
+   39.9377538
+  ],
+  "seatSource": "OSM named settlement"
+ },
+ {
+  "id": "33",
+  "name": "Korçë",
+  "municipality": "Korçë",
+  "osmNode": 10837737854,
+  "coord": [
+   20.7772187,
+   40.6158967
+  ],
+  "seatSource": "OSM administrative centre"
+ },
+ {
+  "id": "34",
+  "name": "Pogradec",
+  "municipality": "Pogradec",
+  "osmNode": 5313460940,
+  "coord": [
+   20.6573881,
+   40.8998739
+  ],
+  "seatSource": "OSM named settlement"
+ },
+ {
+  "id": "35",
+  "name": "Maliq",
+  "municipality": "Maliq",
+  "osmNode": 5306524829,
+  "coord": [
+   20.6996182,
+   40.7086433
+  ],
+  "seatSource": "OSM named settlement"
+ },
+ {
+  "id": "36",
+  "name": "Pustec",
+  "municipality": "Pustec",
+  "osmNode": 5297308247,
+  "coord": [
+   20.901217,
+   40.7878903
+  ],
+  "seatSource": "OSM administrative centre"
+ },
+ {
+  "id": "37",
+  "name": "Ersekë",
+  "municipality": "Kolonjë",
+  "osmNode": 728418357,
+  "coord": [
+   20.6810024,
+   40.3384368
+  ],
+  "seatSource": "OSM named settlement"
+ },
+ {
+  "id": "38",
+  "name": "Bilisht",
+  "municipality": "Devoll",
+  "osmNode": 712337806,
+  "coord": [
+   20.9866319,
+   40.6240134
+  ],
+  "seatSource": "OSM named settlement"
+ },
+ {
+  "id": "39",
+  "name": "Kukës",
+  "municipality": "Kukës",
+  "osmNode": 470406312,
+  "coord": [
+   20.4163203,
+   42.0768978
+  ],
+  "seatSource": "OSM administrative centre"
+ },
+ {
+  "id": "40",
+  "name": "Bajram Curri",
+  "municipality": "Tropojë",
+  "osmNode": 728422812,
+  "coord": [
+   20.0753026,
+   42.3576482
+  ],
+  "seatSource": "OSM administrative centre"
+ },
+ {
+  "id": "41",
+  "name": "Krumë",
+  "municipality": "Has",
+  "osmNode": 728426346,
+  "coord": [
+   20.4162476,
+   42.1958361
+  ],
+  "seatSource": "OSM named settlement"
+ },
+ {
+  "id": "42",
+  "name": "Lezhë",
+  "municipality": "Lezhë",
+  "osmNode": 4742666358,
+  "coord": [
+   19.6433538,
+   41.7816638
+  ],
+  "seatSource": "OSM administrative centre"
+ },
+ {
+  "id": "43",
+  "name": "Rrëshen",
+  "municipality": "Mirditë",
+  "osmNode": 728419534,
+  "coord": [
+   19.8769608,
+   41.768084
+  ],
+  "seatSource": "OSM named settlement"
+ },
+ {
+  "id": "44",
+  "name": "Laç",
+  "municipality": "Kurbin",
+  "osmNode": 2367041545,
+  "coord": [
+   19.7123916,
+   41.635741
+  ],
+  "seatSource": "OSM named settlement"
+ },
+ {
+  "id": "45",
+  "name": "Shkodër",
+  "municipality": "Shkodër",
+  "osmNode": 274122533,
+  "coord": [
+   19.5121437,
+   42.0681371
+  ],
+  "seatSource": "OSM administrative centre"
+ },
+ {
+  "id": "46",
+  "name": "Vau i Dejës",
+  "municipality": "Vau i Dejës",
+  "osmNode": 728421588,
+  "coord": [
+   19.6399825,
+   42.0074511
+  ],
+  "seatSource": "OSM named settlement"
+ },
+ {
+  "id": "47",
+  "name": "Koplik",
+  "municipality": "Malësi e Madhe",
+  "osmNode": 5386224053,
+  "coord": [
+   19.437214,
+   42.2112922
+  ],
+  "seatSource": "OSM named settlement"
+ },
+ {
+  "id": "48",
+  "name": "Pukë",
+  "municipality": "Pukë",
+  "osmNode": 728422866,
+  "coord": [
+   19.9001376,
+   42.0443192
+  ],
+  "seatSource": "OSM named settlement"
+ },
+ {
+  "id": "49",
+  "name": "Fushë-Arrëz",
+  "municipality": "Fushë-Arrëz",
+  "osmNode": 728419167,
+  "coord": [
+   20.0338708,
+   42.0701304
+  ],
+  "seatSource": "OSM named settlement"
+ },
+ {
+  "id": "50",
+  "name": "Tiranë",
+  "municipality": "Tiranë",
+  "osmNode": 1835254686,
+  "coord": [
+   19.8184435,
+   41.3281482
+  ],
+  "seatSource": "OSM administrative centre"
+ },
+ {
+  "id": "51",
+  "name": "Kamëz",
+  "municipality": "Kamëz",
+  "osmNode": 4340385989,
+  "coord": [
+   19.7604224,
+   41.3835259
+  ],
+  "seatSource": "OSM named settlement"
+ },
+ {
+  "id": "52",
+  "name": "Vorë",
+  "municipality": "Vorë",
+  "coord": [
+   19.655,
+   41.39083
+  ],
+  "seatSource": "GeoNames named settlement",
+  "sourceUrl": "https://www.geonames.org/3183708/vore.html"
+ },
+ {
+  "id": "53",
+  "name": "Kavajë",
+  "municipality": "Kavajë",
+  "osmNode": 347462790,
+  "coord": [
+   19.5599485,
+   41.1834239
+  ],
+  "seatSource": "OSM named settlement"
+ },
+ {
+  "id": "54",
+  "name": "Rrogozhinë",
+  "municipality": "Rrogozhinë",
+  "osmNode": 33150886,
+  "coord": [
+   19.6649775,
+   41.0758988
+  ],
+  "seatSource": "OSM named settlement"
+ },
+ {
+  "id": "55",
+  "name": "Vlorë",
+  "municipality": "Vlorë",
+  "osmNode": 33208756,
+  "coord": [
+   19.4912716,
+   40.4707602
+  ],
+  "seatSource": "OSM administrative centre"
+ },
+ {
+  "id": "56",
+  "name": "Himarë",
+  "municipality": "Himarë",
+  "osmNode": 2357598507,
+  "coord": [
+   19.7472977,
+   40.102163
+  ],
+  "seatSource": "OSM named settlement"
+ },
+ {
+  "id": "57",
+  "name": "Sarandë",
+  "municipality": "Sarandë",
+  "osmNode": 248816615,
+  "coord": [
+   20.0065258,
+   39.8752198
+  ],
+  "seatSource": "OSM administrative centre"
+ },
+ {
+  "id": "58",
+  "name": "Konispol",
+  "municipality": "Konispol",
+  "osmNode": 728417013,
+  "coord": [
+   20.1830111,
+   39.6595303
+  ],
+  "seatSource": "OSM named settlement"
+ },
+ {
+  "id": "59",
+  "name": "Delvinë",
+  "municipality": "Delvinë",
+  "osmNode": 3122825644,
+  "coord": [
+   20.0975332,
+   39.9499249
+  ],
+  "seatSource": "OSM named settlement"
+ },
+ {
+  "id": "60",
+  "name": "Finiq",
+  "municipality": "Finiq",
+  "osmNode": 728424749,
+  "coord": [
+   20.0575582,
+   39.9057546
+  ],
+  "seatSource": "OSM named settlement"
+ },
+ {
+  "id": "61",
+  "name": "Selenicë",
+  "municipality": "Selenicë",
+  "osmNode": 728424474,
+  "coord": [
+   19.6377731,
+   40.5311425
+  ],
+  "seatSource": "OSM named settlement"
+ }
+]

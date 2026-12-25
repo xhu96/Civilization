@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="91 107 500 500">
+  <title>AlvaCiv</title>
+  <desc>Black eagle with a golden eye and outline on red, facing left.</desc>
+  <!-- Heraldic profile redrawn for AlvaCiv. Reference: Albanian State,
+       https://commons.wikimedia.org/wiki/File:Albanian_Eagle.svg
+       https://creativecommons.org/licenses/by/3.0/ -->
+  <defs>
+    <clipPath id="disc"><circle cx="341" cy="357" r="245"/></clipPath>
+    <linearGradient id="red" x2="0" y2="1">
+      <stop stop-color="#b30822"/><stop offset="1" stop-color="#890015"/>
+    </linearGradient>
+    <linearGradient id="gold" x2="0.25" y2="1">
+      <stop stop-color="#ffdf8e"/><stop offset=".68" stop-color="#f0b84f"/><stop offset="1" stop-color="#ffcf6b"/>
+    </linearGradient>
+  </defs>
+  <circle cx="341" cy="357" r="245" fill="url(#red)"/>
+  <g clip-path="url(#disc)" fill="#090e14" stroke="url(#gold)" stroke-width="11" stroke-linejoin="round">
+    <!-- The tongue has its own silhouette so the red gape stays open at 42px. -->
+    <path d="M315 357Q245 369 207 400C179 425 138 411 136 380Q157 412 193 375Q243 324 315 357Z"/>
+    <path d="M201 588C218 517 302 474 315 431C329 381 287 372 239 394L219 397
+      Q254 354 304 357C288 331 241 317 210 312Q175 308 168 344
+      C135 316 161 243 221 251Q235 247 246 250C248 235 306 220 337 221
+      Q390 226 425 221L398 241C439 249 465 277 504 252
+      C535 265 501 318 437 300Q493 353 553 333Q525 395 447 365
+      Q499 431 553 416Q516 475 440 428Q453 483 493 503L483 513
+      C419 475 317 537 297 625Z"/>
+    <path d="M246 250Q247 270 266 273M256 272C253 314 354 331 331 386Q327 391 307 384" fill="none" stroke-linecap="round" stroke-width="9"/>
+    <path d="M218 252Q219 271 239 277L232 268" stroke-width="8" fill="none"/>
+    <path d="M269 273Q334 251 358 261Q338 264 334 276Q313 306 286 278Z" fill="#ffc443" stroke="none"/>
+    <path d="M297 266L309 263Q306 289 297 266" stroke="none"/>
+  </g>
+  <circle cx="341" cy="357" r="244" fill="none" stroke="url(#gold)" stroke-width="12"/>
+</svg>

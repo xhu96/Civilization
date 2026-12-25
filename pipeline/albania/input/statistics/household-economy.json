@@ -1,0 +1,522 @@
+{
+  "municipal": {
+    "1": {
+      "value": 63394,
+      "page": 6
+    },
+    "2": {
+      "value": 63377,
+      "page": 6
+    },
+    "5": {
+      "value": 61592,
+      "page": 6
+    },
+    "4": {
+      "value": 65128,
+      "page": 6
+    },
+    "3": {
+      "value": 61632,
+      "page": 6
+    },
+    "6": {
+      "value": 70606,
+      "page": 7
+    },
+    "7": {
+      "value": 64083,
+      "page": 7
+    },
+    "8": {
+      "value": 70233,
+      "page": 7
+    },
+    "9": {
+      "value": 70907,
+      "page": 7
+    },
+    "10": {
+      "value": 67367,
+      "page": 8
+    },
+    "11": {
+      "value": 67277,
+      "page": 8
+    },
+    "12": {
+      "value": 62282,
+      "page": 8
+    },
+    "13": {
+      "value": 67719,
+      "page": 9
+    },
+    "15": {
+      "value": 66164,
+      "page": 9
+    },
+    "14": {
+      "value": 60932,
+      "page": 9
+    },
+    "17": {
+      "value": 67873,
+      "page": 9
+    },
+    "18": {
+      "value": 66523,
+      "page": 9
+    },
+    "19": {
+      "value": 68808,
+      "page": 9
+    },
+    "16": {
+      "value": 73284,
+      "page": 9
+    },
+    "20": {
+      "value": 72261,
+      "page": 10
+    },
+    "22": {
+      "value": 77119,
+      "page": 10
+    },
+    "23": {
+      "value": 79676,
+      "page": 10
+    },
+    "21": {
+      "value": 58563,
+      "page": 10
+    },
+    "24": {
+      "value": 59665,
+      "page": 10
+    },
+    "25": {
+      "value": 60843,
+      "page": 10
+    },
+    "26": {
+      "value": 78386,
+      "page": 11
+    },
+    "27": {
+      "value": 80536,
+      "page": 11
+    },
+    "32": {
+      "value": 51636,
+      "page": 11
+    },
+    "30": {
+      "value": 73919,
+      "page": 11
+    },
+    "31": {
+      "value": 59173,
+      "page": 11
+    },
+    "28": {
+      "value": 57763,
+      "page": 11
+    },
+    "29": {
+      "value": 54237,
+      "page": 11
+    },
+    "33": {
+      "value": 65586,
+      "page": 12
+    },
+    "35": {
+      "value": 61864,
+      "page": 12
+    },
+    "36": {
+      "value": 64648,
+      "page": 12
+    },
+    "38": {
+      "value": 59473,
+      "page": 12
+    },
+    "37": {
+      "value": 68989,
+      "page": 12
+    },
+    "34": {
+      "value": 59859,
+      "page": 12
+    },
+    "39": {
+      "value": 69954,
+      "page": 13
+    },
+    "41": {
+      "value": 62637,
+      "page": 13
+    },
+    "40": {
+      "value": 68294,
+      "page": 13
+    },
+    "42": {
+      "value": 63984,
+      "page": 14
+    },
+    "44": {
+      "value": 60744,
+      "page": 14
+    },
+    "43": {
+      "value": 64676,
+      "page": 14
+    },
+    "45": {
+      "value": 64087,
+      "page": 15
+    },
+    "46": {
+      "value": 61013,
+      "page": 15
+    },
+    "47": {
+      "value": 61536,
+      "page": 15
+    },
+    "48": {
+      "value": 65014,
+      "page": 15
+    },
+    "49": {
+      "value": 57031,
+      "page": 15
+    },
+    "50": {
+      "value": 89133,
+      "page": 16
+    },
+    "51": {
+      "value": 61513,
+      "page": 16
+    },
+    "52": {
+      "value": 75434,
+      "page": 16
+    },
+    "53": {
+      "value": 58190,
+      "page": 16
+    },
+    "54": {
+      "value": 64107,
+      "page": 16
+    },
+    "55": {
+      "value": 66859,
+      "page": 17
+    },
+    "61": {
+      "value": 67681,
+      "page": 17
+    },
+    "56": {
+      "value": 56274,
+      "page": 17
+    },
+    "57": {
+      "value": 60240,
+      "page": 17
+    },
+    "60": {
+      "value": 61545,
+      "page": 17
+    },
+    "59": {
+      "value": 62809,
+      "page": 17
+    },
+    "58": {
+      "value": 56825,
+      "page": 17
+    }
+  },
+  "declared": {
+    "XK-06": {
+      "value": 549.98,
+      "observed": 46316,
+      "total": 46321
+    },
+    "XK-07": {
+      "value": 493.35,
+      "observed": 29785,
+      "total": 29794
+    },
+    "XK-16": {
+      "value": 499.03,
+      "observed": 46163,
+      "total": 46163
+    },
+    "XK-38": {
+      "value": 658.2,
+      "observed": 9542,
+      "total": 9542
+    },
+    "XK-30": {
+      "value": 479.29,
+      "observed": 48028,
+      "total": 48029
+    },
+    "XK-17": {
+      "value": 603.59,
+      "observed": 188143,
+      "total": 188146
+    },
+    "XK-22": {
+      "value": 507.53,
+      "observed": 26157,
+      "total": 26157
+    },
+    "XK-21": {
+      "value": 546.11,
+      "observed": 36623,
+      "total": 36623
+    },
+    "XK-04": {
+      "value": 538.86,
+      "observed": 164528,
+      "total": 164528
+    },
+    "XK-31": {
+      "value": 491.19,
+      "observed": 1958,
+      "total": 1958
+    },
+    "XK-13": {
+      "value": 600.41,
+      "observed": 71609,
+      "total": 71609
+    },
+    "XK-11": {
+      "value": 558.29,
+      "observed": 129394,
+      "total": 129395
+    },
+    "XK-33": {
+      "value": 776.59,
+      "observed": 12284,
+      "total": 12308
+    },
+    "XK-29": {
+      "value": 419.38,
+      "observed": 2241,
+      "total": 2241
+    },
+    "XK-02": {
+      "value": 545.32,
+      "observed": 125451,
+      "total": 125451
+    },
+    "XK-12": {
+      "value": 446.3,
+      "observed": 3102,
+      "total": 3105
+    },
+    "XK-27": {
+      "value": 553.34,
+      "observed": 84041,
+      "total": 84041
+    },
+    "XK-01": {
+      "value": 567.67,
+      "observed": 26458,
+      "total": 26458
+    },
+    "XK-15": {
+      "value": 694.11,
+      "observed": 47259,
+      "total": 47259
+    },
+    "XK-23": {
+      "value": 359.91,
+      "observed": 5206,
+      "total": 5206
+    },
+    "XK-09": {
+      "value": 668.22,
+      "observed": 131652,
+      "total": 131652
+    },
+    "XK-26": {
+      "value": 464.84,
+      "observed": 42375,
+      "total": 42375
+    },
+    "XK-28": {
+      "value": 433.5,
+      "observed": 2196,
+      "total": 2196
+    },
+    "XK-25": {
+      "value": 533.14,
+      "observed": 282393,
+      "total": 282393
+    },
+    "XK-03": {
+      "value": 571.37,
+      "observed": 66339,
+      "total": 66339
+    },
+    "XK-10": {
+      "value": 460.37,
+      "observed": 19032,
+      "total": 19032
+    },
+    "XK-05": {
+      "value": 473.49,
+      "observed": 11647,
+      "total": 11655
+    },
+    "XK-18": {
+      "value": 474.72,
+      "observed": 64768,
+      "total": 64786
+    },
+    "XK-34": {
+      "value": 776.24,
+      "observed": 170272,
+      "total": 170272
+    },
+    "XK-19": {
+      "value": 871.26,
+      "observed": 2639397,
+      "total": 2639814
+    },
+    "XK-20": {
+      "value": 542.37,
+      "observed": 261231,
+      "total": 261231
+    },
+    "XK-24": {
+      "value": 612.38,
+      "observed": 81369,
+      "total": 81369
+    },
+    "XK-35": {
+      "value": 415.98,
+      "observed": 337,
+      "total": 337
+    },
+    "XK-08": {
+      "value": 519.77,
+      "observed": 37293,
+      "total": 37293
+    },
+    "XK-37": {
+      "value": 525.17,
+      "observed": 3587,
+      "total": 3587
+    },
+    "XK-32": {
+      "value": 525.24,
+      "observed": 5346,
+      "total": 5346
+    },
+    "XK-14": {
+      "value": 438.38,
+      "observed": 2650,
+      "total": 2650
+    },
+    "XK-36": {
+      "value": 415.71,
+      "observed": 1141,
+      "total": 1142
+    }
+  },
+  "qarks": {
+    "berat": {
+      "value": 63250,
+      "page": 6
+    },
+    "diber": {
+      "value": 68811,
+      "page": 7
+    },
+    "durres": {
+      "value": 66492,
+      "page": 8
+    },
+    "elbasan": {
+      "value": 67573,
+      "page": 9
+    },
+    "fier": {
+      "value": 68727,
+      "page": 10
+    },
+    "gjirokaster": {
+      "value": 72168,
+      "page": 11
+    },
+    "korce": {
+      "value": 63626,
+      "page": 12
+    },
+    "kukes": {
+      "value": 68590,
+      "page": 13
+    },
+    "lezhe": {
+      "value": 63263,
+      "page": 14
+    },
+    "shkoder": {
+      "value": 63392,
+      "page": 15
+    },
+    "tirane": {
+      "value": 86575,
+      "page": 16
+    },
+    "vlore": {
+      "value": 64759,
+      "page": 17
+    }
+  },
+  "rent": {
+    "50": {
+      "currency": "ALL",
+      "values": [
+        112850,
+        90300,
+        59850,
+        null,
+        206050
+      ]
+    },
+    "XK-19": {
+      "currency": "EUR",
+      "values": [
+        740,
+        520,
+        370,
+        1050,
+        1500
+      ]
+    }
+  },
+  "national": {
+    "AL": {
+      "wage": 77485,
+      "income": 56487
+    },
+    "XK": {
+      "wage": 713,
+      "income": 2059
+    }
+  }
+}

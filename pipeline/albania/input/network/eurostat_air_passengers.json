@@ -1,0 +1,807 @@
+{
+  "year": 2024,
+  "reports": {
+    "at": {
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/avia_par_at?lang=en&freq=A&unit=PAS&tra_meas=PAS_CRD&time=2024",
+      "updated": "2025-10-22T11:00:00+0200",
+      "sha256": "32d32ae51df9e7ca480caa4161ff516a3f5757a8b54a4600c1e36e409a79d108",
+      "observations": {
+        "AT_LOWW_AL_LATI": {
+          "passengers": 394142,
+          "label": "WIEN-SCHWECHAT airport - TIRANA airport"
+        },
+        "AT_LOWW_XK_BKPR": {
+          "passengers": 247702,
+          "label": "WIEN-SCHWECHAT airport - PRISTINA airport"
+        }
+      }
+    },
+    "be": {
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/avia_par_be?lang=en&freq=A&unit=PAS&tra_meas=PAS_CRD&time=2024",
+      "updated": "2025-10-22T11:00:00+0200",
+      "sha256": "ebd73afb33c8b7e26df6ba3c7815fc918f78807579d5565fad884f4031a59ec4",
+      "observations": {
+        "BE_EBCI_AL_LATI": {
+          "passengers": 319433,
+          "label": "CHARLEROI/BRUSSELS SOUTH airport - TIRANA airport"
+        }
+      }
+    },
+    "ch": {
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/avia_par_ch?lang=en&freq=A&unit=PAS&tra_meas=PAS_CRD&time=2024",
+      "updated": "2025-11-19T23:00:00+0100",
+      "sha256": "f5d516b3d8fd4e7352329b276f8bf23fd0fb4a2d2f183c5905c855b18ffc9870",
+      "observations": {
+        "CH_LFSB_XK_BKPR": {
+          "passengers": 468333,
+          "label": "BALE-MULHOUSE airport - PRISTINA airport"
+        },
+        "CH_LSGG_XK_BKPR": {
+          "passengers": 289587,
+          "label": "GENEVA airport - PRISTINA airport"
+        },
+        "CH_LSZH_XK_BKPR": {
+          "passengers": 485847,
+          "label": "ZURICH airport - PRISTINA airport"
+        }
+      }
+    },
+    "de": {
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/avia_par_de?lang=en&freq=A&unit=PAS&tra_meas=PAS_CRD&time=2024",
+      "updated": "2025-10-22T11:00:00+0200",
+      "sha256": "e3874511a6fa838a3d9a2180fde5aedb30f91552e495cf0940118d1675698caa",
+      "observations": {
+        "DE_EDDB_AL_LATI": {
+          "passengers": 115872,
+          "label": "BERLIN-BRANDENBURG airport - TIRANA airport"
+        },
+        "DE_EDDF_AL_LATI": {
+          "passengers": 202095,
+          "label": "FRANKFURT/MAIN airport - TIRANA airport"
+        },
+        "DE_EDDG_XK_BKPR": {
+          "passengers": 60044,
+          "label": "MUENSTER/OSNABRUECK airport - PRISTINA airport"
+        },
+        "DE_EDDH_AL_LATI": {
+          "passengers": 112784,
+          "label": "HAMBURG airport - TIRANA airport"
+        },
+        "DE_EDDK_AL_LATI": {
+          "passengers": 70083,
+          "label": "KOELN/BONN airport - TIRANA airport"
+        },
+        "DE_EDDL_XK_BKPR": {
+          "passengers": 342155,
+          "label": "DUESSELDORF airport - PRISTINA airport"
+        },
+        "DE_EDDM_AL_LATI": {
+          "passengers": 99860,
+          "label": "MUENCHEN airport - TIRANA airport"
+        },
+        "DE_EDDM_XK_BKPR": {
+          "passengers": 237115,
+          "label": "MUENCHEN airport - PRISTINA airport"
+        },
+        "DE_EDDN_AL_LATI": {
+          "passengers": 58469,
+          "label": "NUERNBERG airport - TIRANA airport"
+        },
+        "DE_EDDN_XK_BKPR": {
+          "passengers": 49135,
+          "label": "NUERNBERG airport - PRISTINA airport"
+        },
+        "DE_EDDS_XK_BKPR": {
+          "passengers": 325740,
+          "label": "STUTTGART airport - PRISTINA airport"
+        },
+        "DE_EDDV_XK_BKPR": {
+          "passengers": 40467,
+          "label": "HANNOVER airport - PRISTINA airport"
+        },
+        "DE_EDFH_AL_LATI": {
+          "passengers": 61318,
+          "label": "FRANKFURT-HAHN airport - TIRANA airport"
+        },
+        "DE_EDJA_AL_LATI": {
+          "passengers": 126629,
+          "label": "MEMMINGEN airport - TIRANA airport"
+        },
+        "DE_EDJA_XK_BKPR": {
+          "passengers": 134723,
+          "label": "MEMMINGEN airport - PRISTINA airport"
+        },
+        "DE_EDLV_AL_LATI": {
+          "passengers": 30513,
+          "label": "NIEDERRHEIN airport - TIRANA airport"
+        },
+        "DE_EDLW_AL_LATI": {
+          "passengers": 139546,
+          "label": "DORTMUND airport - TIRANA airport"
+        },
+        "DE_EDLW_XK_BKPR": {
+          "passengers": 83186,
+          "label": "DORTMUND airport - PRISTINA airport"
+        },
+        "DE_EDSB_AL_LATI": {
+          "passengers": 59211,
+          "label": "KARLSRUHE/BADEN-BADEN airport - TIRANA airport"
+        }
+      }
+    },
+    "el": {
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/avia_par_el?lang=en&freq=A&unit=PAS&tra_meas=PAS_CRD&time=2024",
+      "updated": "2025-10-22T11:00:00+0200",
+      "sha256": "23244fe6d6f7e0082c505880675956d51f9b8a81e1e9134f078160bafeccc235",
+      "observations": {
+        "EL_LGAV_AL_LATI": {
+          "passengers": 311036,
+          "label": "ATHINAI/ELEFTHERIOS VENIZELOS airport - TIRANA airport"
+        }
+      }
+    },
+    "es": {
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/avia_par_es?lang=en&freq=A&unit=PAS&tra_meas=PAS_CRD&time=2024",
+      "updated": "2025-11-19T23:00:00+0100",
+      "sha256": "60a3b7c18344b6f09fd55fb6797de8fc77c5dafbd14269beb154478b6d1aaae3",
+      "observations": {
+        "ES_LEBL_AL_LATI": {
+          "passengers": 160067,
+          "label": "BARCELONA/EL PRAT airport - TIRANA airport"
+        },
+        "ES_LEMD_AL_LATI": {
+          "passengers": 89504,
+          "label": "ADOLFO SUAREZ MADRID-BARAJAS airport - TIRANA airport"
+        }
+      }
+    },
+    "fr": {
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/avia_par_fr?lang=en&freq=A&unit=PAS&tra_meas=PAS_CRD&time=2024",
+      "updated": "2026-09-14T23:00:00+0200",
+      "sha256": "248d9795c1c2cd5230c3efee93dce62812522d6135158357e5f2714071108851",
+      "observations": {
+        "FR_LFOB_AL_LATI": {
+          "passengers": 241118,
+          "label": "BEAUVAIS-TILLE airport - TIRANA airport"
+        },
+        "FR_LFSB_AL_LATI": {
+          "passengers": 72555,
+          "label": "BALE-MULHOUSE airport - TIRANA airport"
+        },
+        "FR_LFSB_XK_BKPR": {
+          "passengers": 200039,
+          "label": "BALE-MULHOUSE airport - PRISTINA airport"
+        }
+      }
+    },
+    "hu": {
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/avia_par_hu?lang=en&freq=A&unit=PAS&tra_meas=PAS_CRD&time=2024",
+      "updated": "2025-10-22T11:00:00+0200",
+      "sha256": "6ce3f3d9aaf34f00248afb08d6cee7be805b3b140d6b232b5c3896fad491959b",
+      "observations": {
+        "HU_LHBP_AL_LATI": {
+          "passengers": 111796,
+          "label": "BUDAPEST/LISZT FERENC INTERNATIONAL airport - TIRANA airport"
+        }
+      }
+    },
+    "it": {
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/avia_par_it?lang=en&freq=A&unit=PAS&tra_meas=PAS_CRD&time=2024",
+      "updated": "2025-10-22T11:00:00+0200",
+      "sha256": "4e86a8e30c33d31a803b44774f207414cd019ab83306bdb9a7e33f0f4c462b47",
+      "observations": {
+        "IT_LIBD_AL_LATI": {
+          "passengers": 345942,
+          "label": "BARI/PALESE airport - TIRANA airport"
+        },
+        "IT_LIBP_AL_LATI": {
+          "passengers": 63967,
+          "label": "PESCARA airport - TIRANA airport"
+        },
+        "IT_LIBR_AL_LATI": {
+          "passengers": 49101,
+          "label": "BRINDISI/CASALE airport - TIRANA airport"
+        },
+        "IT_LICC_AL_LATI": {
+          "passengers": 248975,
+          "label": "CATANIA/FONTANAROSSA airport - TIRANA airport"
+        },
+        "IT_LIMC_AL_LATI": {
+          "passengers": 372934,
+          "label": "MILANO/MALPENSA airport - TIRANA airport"
+        },
+        "IT_LIMC_XK_BKPR": {
+          "passengers": 82598,
+          "label": "MILANO/MALPENSA airport - PRISTINA airport"
+        },
+        "IT_LIME_AL_LATI": {
+          "passengers": 697715,
+          "label": "BERGAMO/ORIO AL SERIO airport - TIRANA airport"
+        },
+        "IT_LIMF_AL_LATI": {
+          "passengers": 158114,
+          "label": "TORINO/CASELLE airport - TIRANA airport"
+        },
+        "IT_LIMJ_AL_LATI": {
+          "passengers": 107822,
+          "label": "GENOVA/SESTRI airport - TIRANA airport"
+        },
+        "IT_LIPE_AL_LATI": {
+          "passengers": 475845,
+          "label": "BOLOGNA/BORGO PANIGALE airport - TIRANA airport"
+        },
+        "IT_LIPH_AL_LATI": {
+          "passengers": 433144,
+          "label": "TREVISO/S.ANGELO airport - TIRANA airport"
+        },
+        "IT_LIPQ_AL_LATI": {
+          "passengers": 35328,
+          "label": "TRIESTE/RONCHI DEI LEGIONARI airport - TIRANA airport"
+        },
+        "IT_LIPR_AL_LATI": {
+          "passengers": 62005,
+          "label": "RIMINI/MIRAMARE airport - TIRANA airport"
+        },
+        "IT_LIPX_AL_LATI": {
+          "passengers": 182492,
+          "label": "VERONA/VILLAFRANCA airport - TIRANA airport"
+        },
+        "IT_LIPY_AL_LATI": {
+          "passengers": 99237,
+          "label": "ANCONA/FALCONARA airport - TIRANA airport"
+        },
+        "IT_LIRA_AL_LATI": {
+          "passengers": 196966,
+          "label": "ROMA/CIAMPINO airport - TIRANA airport"
+        },
+        "IT_LIRF_AL_LATI": {
+          "passengers": 408863,
+          "label": "ROMA/FIUMICINO airport - TIRANA airport"
+        },
+        "IT_LIRP_AL_LATI": {
+          "passengers": 426181,
+          "label": "PISA/S. GIUSTO airport - TIRANA airport"
+        },
+        "IT_LIRZ_AL_LATI": {
+          "passengers": 69706,
+          "label": "PERUGIA/S. FRANCESCO airport - TIRANA airport"
+        }
+      }
+    },
+    "nl": {
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/avia_par_nl?lang=en&freq=A&unit=PAS&tra_meas=PAS_CRD&time=2024",
+      "updated": "2025-10-22T11:00:00+0200",
+      "sha256": "8b96b151a9585160e22768cfde0ebe343ffd9325c6265b59f977b0f6898da283",
+      "observations": {
+        "NL_EHEH_AL_LATI": {
+          "passengers": 132545,
+          "label": "EINDHOVEN airport - TIRANA airport"
+        }
+      }
+    },
+    "no": {
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/avia_par_no?lang=en&freq=A&unit=PAS&tra_meas=PAS_CRD&time=2024",
+      "updated": "2025-11-20T11:00:00+0100",
+      "sha256": "17458e5f7b18978af0fe554ac078c6f20d9a88641c7ef085fab61bb540768a79",
+      "observations": {
+        "NO_ENTO_AL_LATI": {
+          "passengers": 27820,
+          "label": "SANDEFJORD/TORP airport - TIRANA airport"
+        }
+      }
+    },
+    "pl": {
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/avia_par_pl?lang=en&freq=A&unit=PAS&tra_meas=PAS_CRD&time=2024",
+      "updated": "2025-10-22T11:00:00+0200",
+      "sha256": "d7d2e8eb5802ed86c88868cfdb4bab59386d03a46bc0f49c1739acdf8bcac256",
+      "observations": {
+        "PL_EPKK_AL_LATI": {
+          "passengers": 102399,
+          "label": "KRAKOW/BALICE airport - TIRANA airport"
+        },
+        "PL_EPKT_AL_LATI": {
+          "passengers": 83824,
+          "label": "KATOWICE/PYRZOWICE airport - TIRANA airport"
+        },
+        "PL_EPMO_AL_LATI": {
+          "passengers": 48726,
+          "label": "WARSZAWA/MODLIN airport - TIRANA airport"
+        },
+        "PL_EPPO_AL_LATI": {
+          "passengers": 32378,
+          "label": "POZNAN/LAWICA airport - TIRANA airport"
+        },
+        "PL_EPWA_AL_LATI": {
+          "passengers": 155029,
+          "label": "WARSZAWA/CHOPINA airport - TIRANA airport"
+        },
+        "PL_EPWR_AL_LATI": {
+          "passengers": 37479,
+          "label": "WROCLAW/STRACHOWICE airport - TIRANA airport"
+        }
+      }
+    },
+    "ro": {
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/avia_par_ro?lang=en&freq=A&unit=PAS&tra_meas=PAS_CRD&time=2024",
+      "updated": "2025-10-22T11:00:00+0200",
+      "sha256": "c6ba21f3560228f3a184eac1ecd318b88971b75faf342bfee9848bceaf1fa294",
+      "observations": {
+        "RO_LROP_AL_LATI": {
+          "passengers": 105049,
+          "label": "BUCURESTI/HENRI COANDA airport - TIRANA airport"
+        }
+      }
+    },
+    "rs": {
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/avia_par_rs?lang=en&freq=A&unit=PAS&tra_meas=PAS_CRD&time=2024",
+      "updated": "2025-10-22T11:00:00+0200",
+      "sha256": "3181f71f44a2e74b089a9bb604d7d5a9f4a0b7bd3368b80d71fbe3488aff983b",
+      "observations": {
+        "RS_LYBE_AL_LATI": {
+          "passengers": 58855,
+          "label": "BEOGRAD/NIKOLA TESLA airport - TIRANA airport"
+        }
+      }
+    },
+    "se": {
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/avia_par_se?lang=en&freq=A&unit=PAS&tra_meas=PAS_CRD&time=2024",
+      "updated": "2025-10-22T11:00:00+0200",
+      "sha256": "771bacc1fac0e44d28246d8e6048b8f48b7c50b121c0aa0aaa577ab93b1c86fa",
+      "observations": {
+        "SE_ESKN_AL_LATI": {
+          "passengers": 31089,
+          "label": "STOCKHOLM/SKAVSTA airport - TIRANA airport"
+        },
+        "SE_ESMS_AL_LATI": {
+          "passengers": 30411,
+          "label": "MALMO airport - TIRANA airport"
+        },
+        "SE_ESMS_XK_BKPR": {
+          "passengers": 28207,
+          "label": "MALMO airport - PRISTINA airport"
+        }
+      }
+    },
+    "tr": {
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/avia_par_tr?lang=en&freq=A&unit=PAS&tra_meas=PAS_CRD&time=2024",
+      "updated": "2025-12-04T11:00:00+0100",
+      "sha256": "0bd973f1a3c7a69c1a2023cbf5e06ff062fa79db7f0ebb0a5810c42c29ba3609",
+      "observations": {
+        "TR_LTAI_AL_LATI": {
+          "passengers": 104668,
+          "label": "ANTALYA airport - TIRANA airport"
+        },
+        "TR_LTAI_XK_BKPR": {
+          "passengers": 119901,
+          "label": "ANTALYA airport - PRISTINA airport"
+        },
+        "TR_LTFJ_AL_LATI": {
+          "passengers": 192021,
+          "label": "ISTANBUL/SABIHA GOKCEN airport - TIRANA airport"
+        },
+        "TR_LTFJ_XK_BKPR": {
+          "passengers": 244860,
+          "label": "ISTANBUL/SABIHA GOKCEN airport - PRISTINA airport"
+        },
+        "TR_LTFM_AL_LATI": {
+          "passengers": 193059,
+          "label": "ISTANBUL/ISTANBUL HAVALIMANI airport - TIRANA airport"
+        },
+        "TR_LTFM_XK_BKPR": {
+          "passengers": 111413,
+          "label": "ISTANBUL/ISTANBUL HAVALIMANI airport - PRISTINA airport"
+        }
+      }
+    }
+  },
+  "airports": {
+    "EBCI": {
+      "name": "Brussels South Charleroi Airport",
+      "iata": "CRL",
+      "country": "BE",
+      "lon": 4.459562,
+      "lat": 50.461963
+    },
+    "EDDB": {
+      "name": "Berlin Brandenburg Airport",
+      "iata": "BER",
+      "country": "DE",
+      "lon": 13.502341,
+      "lat": 52.361738
+    },
+    "EDDF": {
+      "name": "Frankfurt Main Airport",
+      "iata": "FRA",
+      "country": "DE",
+      "lon": 8.55835,
+      "lat": 50.026706
+    },
+    "EDDG": {
+      "name": "Münster Osnabrück Airport",
+      "iata": "FMO",
+      "country": "DE",
+      "lon": 7.688482,
+      "lat": 52.133816
+    },
+    "EDDH": {
+      "name": "Hamburg Helmut Schmidt Airport",
+      "iata": "HAM",
+      "country": "DE",
+      "lon": 9.98823,
+      "lat": 53.630402
+    },
+    "EDDK": {
+      "name": "Cologne Bonn Airport",
+      "iata": "CGN",
+      "country": "DE",
+      "lon": 7.14274,
+      "lat": 50.865898
+    },
+    "EDDL": {
+      "name": "Düsseldorf Airport",
+      "iata": "DUS",
+      "country": "DE",
+      "lon": 6.76678,
+      "lat": 51.289501
+    },
+    "EDDM": {
+      "name": "Munich Airport",
+      "iata": "MUC",
+      "country": "DE",
+      "lon": 11.7861,
+      "lat": 48.353802
+    },
+    "EDDN": {
+      "name": "Nuremberg Airport",
+      "iata": "NUE",
+      "country": "DE",
+      "lon": 11.078056,
+      "lat": 49.498699
+    },
+    "EDDS": {
+      "name": "Stuttgart Airport",
+      "iata": "STR",
+      "country": "DE",
+      "lon": 9.22196,
+      "lat": 48.689899
+    },
+    "EDDV": {
+      "name": "Hannover Airport",
+      "iata": "HAJ",
+      "country": "DE",
+      "lon": 9.68508,
+      "lat": 52.461102
+    },
+    "EDFH": {
+      "name": "Frankfurt-Hahn Airport",
+      "iata": "HHN",
+      "country": "DE",
+      "lon": 7.261734,
+      "lat": 49.946353
+    },
+    "EDJA": {
+      "name": "Memmingen Allgau Airport",
+      "iata": "FMM",
+      "country": "DE",
+      "lon": 10.238248,
+      "lat": 47.988092
+    },
+    "EDLV": {
+      "name": "Weeze (Niederrhein) Airport",
+      "iata": "NRN",
+      "country": "DE",
+      "lon": 6.141228,
+      "lat": 51.601362
+    },
+    "EDLW": {
+      "name": "Dortmund Airport",
+      "iata": "DTM",
+      "country": "DE",
+      "lon": 7.61224,
+      "lat": 51.518299
+    },
+    "EDSB": {
+      "name": "Karlsruhe Baden-Baden Airport",
+      "iata": "FKB",
+      "country": "DE",
+      "lon": 8.0805,
+      "lat": 48.7794
+    },
+    "EHEH": {
+      "name": "Eindhoven Airport",
+      "iata": "EIN",
+      "country": "NL",
+      "lon": 5.37452983856,
+      "lat": 51.4500999451
+    },
+    "ENTO": {
+      "name": "Sandefjord Airport, Torp",
+      "iata": "TRF",
+      "country": "NO",
+      "lon": 10.2586,
+      "lat": 59.186699
+    },
+    "EPKK": {
+      "name": "Kraków John Paul II International Airport",
+      "iata": "KRK",
+      "country": "PL",
+      "lon": 19.7848,
+      "lat": 50.077702
+    },
+    "EPKT": {
+      "name": "Katowice Wojciech Korfanty International Airport",
+      "iata": "KTW",
+      "country": "PL",
+      "lon": 19.080705,
+      "lat": 50.476015
+    },
+    "EPMO": {
+      "name": "Warsaw Modlin Airport",
+      "iata": "WMI",
+      "country": "PL",
+      "lon": 20.6518,
+      "lat": 52.451099
+    },
+    "EPPO": {
+      "name": "Poznań-Ławica Airport",
+      "iata": "POZ",
+      "country": "PL",
+      "lon": 16.823359,
+      "lat": 52.421598
+    },
+    "EPWA": {
+      "name": "Warsaw Chopin Airport",
+      "iata": "WAW",
+      "country": "PL",
+      "lon": 20.9671,
+      "lat": 52.165699
+    },
+    "EPWR": {
+      "name": "Copernicus Wrocław Airport",
+      "iata": "WRO",
+      "country": "PL",
+      "lon": 16.882096,
+      "lat": 51.103719
+    },
+    "ESKN": {
+      "name": "Stockholm Skavsta Airport",
+      "iata": "NYO",
+      "country": "SE",
+      "lon": 16.911479,
+      "lat": 58.789656
+    },
+    "ESMS": {
+      "name": "Malmö Sturup Airport",
+      "iata": "MMX",
+      "country": "SE",
+      "lon": 13.376327,
+      "lat": 55.535564
+    },
+    "LEBL": {
+      "name": "Josep Tarradellas Barcelona-El Prat Airport",
+      "iata": "BCN",
+      "country": "ES",
+      "lon": 2.07846,
+      "lat": 41.2971
+    },
+    "LEMD": {
+      "name": "Adolfo Suárez Madrid–Barajas Airport",
+      "iata": "MAD",
+      "country": "ES",
+      "lon": -3.572249,
+      "lat": 40.493407
+    },
+    "LFOB": {
+      "name": "Beauvais-Tillé airport",
+      "iata": "BVA",
+      "country": "FR",
+      "lon": 2.11278,
+      "lat": 49.454399
+    },
+    "LFSB": {
+      "name": "EuroAirport Basel–Mulhouse–Freiburg",
+      "iata": "BSL",
+      "country": "FR",
+      "lon": 7.521117,
+      "lat": 47.60068
+    },
+    "LGAV": {
+      "name": "Athens Eleftherios Venizelos International Airport",
+      "iata": "ATH",
+      "country": "GR",
+      "lon": 23.9445,
+      "lat": 37.936401
+    },
+    "LHBP": {
+      "name": "Budapest Liszt Ferenc International Airport",
+      "iata": "BUD",
+      "country": "HU",
+      "lon": 19.262393,
+      "lat": 47.43018
+    },
+    "LIBD": {
+      "name": "Bari Karol Wojtyła International Airport",
+      "iata": "BRI",
+      "country": "IT",
+      "lon": 16.760599,
+      "lat": 41.138901
+    },
+    "LIBP": {
+      "name": "Abruzzo Airport",
+      "iata": "PSR",
+      "country": "IT",
+      "lon": 14.182981,
+      "lat": 42.431079
+    },
+    "LIBR": {
+      "name": "Brindisi Airport",
+      "iata": "BDS",
+      "country": "IT",
+      "lon": 17.947001,
+      "lat": 40.6576
+    },
+    "LICC": {
+      "name": "Catania-Fontanarossa Airport",
+      "iata": "CTA",
+      "country": "IT",
+      "lon": 15.0664,
+      "lat": 37.466801
+    },
+    "LIMC": {
+      "name": "Milan Malpensa International Airport",
+      "iata": "MXP",
+      "country": "IT",
+      "lon": 8.72811,
+      "lat": 45.6306
+    },
+    "LIME": {
+      "name": "Il Caravaggio International Airport",
+      "iata": "BGY",
+      "country": "IT",
+      "lon": 9.708851,
+      "lat": 45.669362
+    },
+    "LIMF": {
+      "name": "Turin Airport",
+      "iata": "TRN",
+      "country": "IT",
+      "lon": 7.64963,
+      "lat": 45.200802
+    },
+    "LIMJ": {
+      "name": "Genoa Cristoforo Colombo Airport",
+      "iata": "GOA",
+      "country": "IT",
+      "lon": 8.840732,
+      "lat": 44.412039
+    },
+    "LIPE": {
+      "name": "Bologna Guglielmo Marconi Airport",
+      "iata": "BLQ",
+      "country": "IT",
+      "lon": 11.2887,
+      "lat": 44.5354
+    },
+    "LIPH": {
+      "name": "Treviso Airport",
+      "iata": "TSF",
+      "country": "IT",
+      "lon": 12.1944,
+      "lat": 45.648399
+    },
+    "LIPQ": {
+      "name": "Trieste Airport",
+      "iata": "TRS",
+      "country": "IT",
+      "lon": 13.466672,
+      "lat": 45.827862
+    },
+    "LIPR": {
+      "name": "Federico Fellini International Airport",
+      "iata": "RMI",
+      "country": "IT",
+      "lon": 12.612198,
+      "lat": 44.020024
+    },
+    "LIPX": {
+      "name": "Verona Villafranca Valerio Catullo Airport",
+      "iata": "VRN",
+      "country": "IT",
+      "lon": 10.887303,
+      "lat": 45.394955
+    },
+    "LIPY": {
+      "name": "Marche Airport",
+      "iata": "AOI",
+      "country": "IT",
+      "lon": 13.3623,
+      "lat": 43.616299
+    },
+    "LIRA": {
+      "name": "Ciampino–G. B. Pastine International Airport",
+      "iata": "CIA",
+      "country": "IT",
+      "lon": 12.595331,
+      "lat": 41.798769
+    },
+    "LIRF": {
+      "name": "Rome–Fiumicino Leonardo da Vinci International Airport",
+      "iata": "FCO",
+      "country": "IT",
+      "lon": 12.251998,
+      "lat": 41.804532
+    },
+    "LIRP": {
+      "name": "Pisa International Airport",
+      "iata": "PSA",
+      "country": "IT",
+      "lon": 10.3927,
+      "lat": 43.683899
+    },
+    "LIRZ": {
+      "name": "Perugia San Francesco d'Assisi – Umbria International Airport",
+      "iata": "PEG",
+      "country": "IT",
+      "lon": 12.5132,
+      "lat": 43.095901
+    },
+    "LOWW": {
+      "name": "Vienna International Airport",
+      "iata": "VIE",
+      "country": "AT",
+      "lon": 16.5697,
+      "lat": 48.110298
+    },
+    "LROP": {
+      "name": "Bucharest Henri Coandă International Airport",
+      "iata": "OTP",
+      "country": "RO",
+      "lon": 26.103285,
+      "lat": 44.571792
+    },
+    "LSGG": {
+      "name": "Geneva International Airport",
+      "iata": "GVA",
+      "country": "CH",
+      "lon": 6.10895,
+      "lat": 46.238098
+    },
+    "LSZH": {
+      "name": "Zürich Airport",
+      "iata": "ZRH",
+      "country": "CH",
+      "lon": 8.548056,
+      "lat": 47.458056
+    },
+    "LTAI": {
+      "name": "Antalya International Airport",
+      "iata": "AYT",
+      "country": "TR",
+      "lon": 30.800501,
+      "lat": 36.898701
+    },
+    "LTFJ": {
+      "name": "Istanbul Sabiha Gökçen International Airport",
+      "iata": "SAW",
+      "country": "TR",
+      "lon": 29.3092,
+      "lat": 40.898602
+    },
+    "LTFM": {
+      "name": "İstanbul Airport",
+      "iata": "IST",
+      "country": "TR",
+      "lon": 28.732136,
+      "lat": 41.274874
+    },
+    "LYBE": {
+      "name": "Belgrade Nikola Tesla Airport",
+      "iata": "BEG",
+      "country": "RS",
+      "lon": 20.309099,
+      "lat": 44.818401
+    }
+  },
+  "airport_file": "https://raw.githubusercontent.com/davidmegginson/ourairports-data/cfd8add57a269660852e1d2e61f198be73f87e64/airports.csv",
+  "airport_sha256": "e58eba02c17ac4eff25b6b08ee15f9185c3eb15c77b7b44023004aee3f3af923"
+}

@@ -1,0 +1,62 @@
+{
+  "avia_gor_at": {
+    "updated": "2025-10-22T11:00:00+0200",
+    "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/avia_gor_at?freq=A&unit=T&tra_meas=FRM_LD_NLD&tra_meas=FRM_LD&tra_meas=FRM_NLD&airp_pr=AT_LOWW_AL_LATI&sinceTimePeriod=2019",
+    "observations": {
+      "AT_LOWW_AL_LATI": {
+        "year": 2019,
+        "FRM_LD_NLD": 637.4,
+        "FRM_LD": 485.8,
+        "FRM_NLD": 151.6
+      }
+    }
+  },
+  "avia_gor_rs": {
+    "updated": "2025-10-22T11:00:00+0200",
+    "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/avia_gor_rs?freq=A&unit=T&tra_meas=FRM_LD_NLD&tra_meas=FRM_LD&tra_meas=FRM_NLD&airp_pr=RS_LYBE_AL_LATI&sinceTimePeriod=2019",
+    "observations": {
+      "RS_LYBE_AL_LATI": {
+        "year": 2023,
+        "FRM_LD_NLD": 103.6,
+        "FRM_LD": 98.3,
+        "FRM_NLD": 5.3
+      }
+    }
+  },
+  "avia_gor_si": {
+    "updated": "2025-10-22T11:00:00+0200",
+    "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/avia_gor_si?freq=A&unit=T&tra_meas=FRM_LD_NLD&tra_meas=FRM_LD&tra_meas=FRM_NLD&airp_pr=SI_LJLJ_AL_LATI&airp_pr=SI_LJLJ_XK_BKPR&sinceTimePeriod=2019",
+    "observations": {
+      "SI_LJLJ_AL_LATI": {
+        "year": 2019,
+        "FRM_LD_NLD": 139.9,
+        "FRM_LD": 127,
+        "FRM_NLD": 12.8
+      },
+      "SI_LJLJ_XK_BKPR": {
+        "year": 2019,
+        "FRM_LD_NLD": 114.5,
+        "FRM_LD": 98.1,
+        "FRM_NLD": 16.4
+      }
+    }
+  },
+  "avia_gor_tr": {
+    "updated": "2025-12-04T11:00:00+0100",
+    "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/avia_gor_tr?freq=A&unit=T&tra_meas=FRM_LD_NLD&tra_meas=FRM_LD&tra_meas=FRM_NLD&airp_pr=TR_LTFJ_XK_BKPR&airp_pr=TR_LTBU_XK_BKPR&sinceTimePeriod=2019",
+    "observations": {
+      "TR_LTFJ_XK_BKPR": {
+        "year": 2024,
+        "FRM_LD_NLD": 188.8,
+        "FRM_LD": 188.8,
+        "FRM_NLD": 0
+      },
+      "TR_LTBU_XK_BKPR": {
+        "year": 2023,
+        "FRM_LD_NLD": 61.4,
+        "FRM_LD": 61.4,
+        "FRM_NLD": null
+      }
+    }
+  }
+}

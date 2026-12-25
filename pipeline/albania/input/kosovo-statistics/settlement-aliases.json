@@ -1,0 +1,17 @@
+{
+  "1907509126": {"municipality": "XK-12", "name": "Bello Brdë", "source": "https://gzk.rks-gov.net/ActDocumentDetail.aspx?ActID=2518"},
+  "2380337836": {"municipality": "XK-34", "name": "Preoc", "source": "https://kqz-ks.org/wp-content/uploads/2024/11/Qendrat-e-Votimit-Zgjedhjet-per-Kuvendin-e-Kosoves-09.02.2025-2.pdf"},
+  "2401263433": {"municipality": "XK-37", "name": "Vërboc", "source": "https://kqz-ks.org/wp-content/uploads/2024/11/Qendrat-e-Votimit-Zgjedhjet-per-Kuvendin-e-Kosoves-09.02.2025-2.pdf"},
+  "4057251933": {"municipality": "XK-22", "name": "Vojnovc", "source": "https://cdn.osce.org/sites/default/files/f/documents/3/5/17786.pdf"},
+  "4539408294": {
+    "municipality": "XK-10",
+    "name": "Tugjec",
+    "source": "https://kamenice.rks-gov.net/wp-content/uploads/2024/11/Projekt-PLANI-ZHVILLIMOR-KOMUNAL-2024-2032.pdf#page=69",
+    "locationNode": 5022684000,
+    "cadastreZone": "71107076"
+  },
+  "4704330387": {"municipality": "XK-11", "name": "Rrzhanë", "source": "https://gzk.rks-gov.net/ActDocumentDetail.aspx?ActID=2518"},
+  "4990273444": {"municipality": "XK-28", "name": "Vojmislliq", "source": "https://gzk.rks-gov.net/ActDocumentDetail.aspx?ActID=2518"},
+  "5001699866": {"municipality": "XK-35", "name": "Rajnoc", "source": "https://cdn.osce.org/sites/default/files/f/documents/3/5/17786.pdf"},
+  "5022712316": {"municipality": "XK-26", "name": "Goden i Madh", "source": "https://viti.rks-gov.net/numri-i-banoreve/"}
+}

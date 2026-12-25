@@ -1,0 +1,374 @@
+{
+  "year": 2025,
+  "source": "https://www.instat.gov.al/media/bcdfoosw/vjetari-statistikor-ne-bujqesi-_2025_final_20260612_4.xlsx",
+  "sha256": "5b4b81e3669b2b63397b042e53588bb2f2894ceef367a7c6ecc5d27364793a13",
+  "workbookBytes": 333004,
+  "municipalities": {
+    "berat": {
+      "cereals": 6628,
+      "vegetables": 18259.4,
+      "olives": 9370,
+      "vineyard_grapes": 5200
+    },
+    "dimal": {
+      "cereals": 7036,
+      "vegetables": 91927,
+      "olives": 6610,
+      "vineyard_grapes": 1240
+    },
+    "kucove": {
+      "cereals": 8024,
+      "vegetables": 24846,
+      "olives": 5710,
+      "vineyard_grapes": 1702
+    },
+    "skrapar": {
+      "cereals": 3023,
+      "vegetables": 855.3,
+      "olives": 322,
+      "vineyard_grapes": 1815
+    },
+    "polican": {
+      "cereals": 2981,
+      "vegetables": 6453.5,
+      "olives": 1980,
+      "vineyard_grapes": 1905
+    },
+    "bulqize": {
+      "cereals": 7804,
+      "vegetables": 7277,
+      "olives": 0,
+      "vineyard_grapes": 330
+    },
+    "diber": {
+      "cereals": 27334,
+      "vegetables": 16716,
+      "olives": 0,
+      "vineyard_grapes": 758
+    },
+    "mat": {
+      "cereals": 7714,
+      "vegetables": 15297,
+      "olives": 0,
+      "vineyard_grapes": 499
+    },
+    "klos": {
+      "cereals": 7548,
+      "vegetables": 16069,
+      "olives": 0,
+      "vineyard_grapes": 830
+    },
+    "durres": {
+      "cereals": 20014,
+      "vegetables": 53437.06,
+      "olives": 3706,
+      "vineyard_grapes": 7839
+    },
+    "shijak": {
+      "cereals": 5590,
+      "vegetables": 26828.2,
+      "olives": 2849,
+      "vineyard_grapes": 2563
+    },
+    "kruje": {
+      "cereals": 14983,
+      "vegetables": 27462.5,
+      "olives": 1763,
+      "vineyard_grapes": 884
+    },
+    "peqin": {
+      "cereals": 7384,
+      "vegetables": 20267,
+      "olives": 4611.75,
+      "vineyard_grapes": 3218
+    },
+    "belsh": {
+      "cereals": 14300,
+      "vegetables": 8850,
+      "olives": 5433.3,
+      "vineyard_grapes": 4000
+    },
+    "elbasan": {
+      "cereals": 19822.2,
+      "vegetables": 39070.8,
+      "olives": 10017.6,
+      "vineyard_grapes": 3187.56
+    },
+    "gramsh": {
+      "cereals": 10850,
+      "vegetables": 4407,
+      "olives": 1140,
+      "vineyard_grapes": 1460
+    },
+    "librazhd": {
+      "cereals": 6978,
+      "vegetables": 4592,
+      "olives": 50,
+      "vineyard_grapes": 530
+    },
+    "prrenjas": {
+      "cereals": 7766.35,
+      "vegetables": 3486,
+      "olives": 0,
+      "vineyard_grapes": 1012
+    },
+    "cerrik": {
+      "cereals": 17296.6,
+      "vegetables": 31160.1,
+      "olives": 4830,
+      "vineyard_grapes": 4812.2
+    },
+    "fier": {
+      "cereals": 58048,
+      "vegetables": 100274.56,
+      "olives": 11035.2,
+      "vineyard_grapes": 7311.7
+    },
+    "patos": {
+      "cereals": 3999,
+      "vegetables": 13267.9,
+      "olives": 3500,
+      "vineyard_grapes": 1035
+    },
+    "roskovec": {
+      "cereals": 10086,
+      "vegetables": 49882.1,
+      "olives": 3800,
+      "vineyard_grapes": 1866
+    },
+    "mallakaster": {
+      "cereals": 3505,
+      "vegetables": 4386,
+      "olives": 13400,
+      "vineyard_grapes": 2800
+    },
+    "divjake": {
+      "cereals": 26840,
+      "vegetables": 195796.88,
+      "olives": 3000,
+      "vineyard_grapes": 3090
+    },
+    "lushnje": {
+      "cereals": 41926.1,
+      "vegetables": 217070.8,
+      "olives": 13850,
+      "vineyard_grapes": 15440.85
+    },
+    "gjirokaster": {
+      "cereals": 1084,
+      "vegetables": 1497,
+      "olives": 55.3,
+      "vineyard_grapes": 1107
+    },
+    "dropull": {
+      "cereals": 5889,
+      "vegetables": 735,
+      "olives": 3.535,
+      "vineyard_grapes": 340
+    },
+    "kelcyre": {
+      "cereals": 1234,
+      "vegetables": 2172,
+      "olives": 39,
+      "vineyard_grapes": 540
+    },
+    "libohove": {
+      "cereals": 2851,
+      "vegetables": 1175,
+      "olives": 18.2,
+      "vineyard_grapes": 240
+    },
+    "memaliaj": {
+      "cereals": 1888,
+      "vegetables": 1860,
+      "olives": 1484,
+      "vineyard_grapes": 489
+    },
+    "permet": {
+      "cereals": 985,
+      "vegetables": 1878,
+      "olives": 89.1,
+      "vineyard_grapes": 1520
+    },
+    "tepelene": {
+      "cereals": 653,
+      "vegetables": 1887,
+      "olives": 325.5,
+      "vineyard_grapes": 552
+    },
+    "korce": {
+      "cereals": 18628.16,
+      "vegetables": 25866,
+      "olives": 0,
+      "vineyard_grapes": 509.6
+    },
+    "maliq": {
+      "cereals": 29304,
+      "vegetables": 35766.5,
+      "olives": 0,
+      "vineyard_grapes": 601.1
+    },
+    "pustec": {
+      "cereals": 852,
+      "vegetables": 804,
+      "olives": 0,
+      "vineyard_grapes": 360
+    },
+    "pogradec": {
+      "cereals": 11299,
+      "vegetables": 15179,
+      "olives": 0,
+      "vineyard_grapes": 2727.7
+    },
+    "kolonje": {
+      "cereals": 5562,
+      "vegetables": 2503,
+      "olives": 0,
+      "vineyard_grapes": 595
+    },
+    "devoll": {
+      "cereals": 9627.75,
+      "vegetables": 11139,
+      "olives": 0,
+      "vineyard_grapes": 263.5
+    },
+    "has": {
+      "cereals": 2250,
+      "vegetables": 5526,
+      "olives": 0,
+      "vineyard_grapes": 200
+    },
+    "kukes": {
+      "cereals": 4641,
+      "vegetables": 5103,
+      "olives": 0,
+      "vineyard_grapes": 481
+    },
+    "tropoje": {
+      "cereals": 4044,
+      "vegetables": 2975,
+      "olives": 0,
+      "vineyard_grapes": 180
+    },
+    "kurbin": {
+      "cereals": 7923,
+      "vegetables": 14165.3,
+      "olives": 1626.3,
+      "vineyard_grapes": 1380
+    },
+    "lezhe": {
+      "cereals": 22471,
+      "vegetables": 25474.8,
+      "olives": 1629.6,
+      "vineyard_grapes": 830
+    },
+    "mirdite": {
+      "cereals": 2536,
+      "vegetables": 3962,
+      "olives": 7,
+      "vineyard_grapes": 1030
+    },
+    "malesiemadhe": {
+      "cereals": 2090,
+      "vegetables": 7324,
+      "olives": 46,
+      "vineyard_grapes": 1210
+    },
+    "puke": {
+      "cereals": 3536,
+      "vegetables": 2549,
+      "olives": 0,
+      "vineyard_grapes": 62
+    },
+    "shkoder": {
+      "cereals": 18689,
+      "vegetables": 29793,
+      "olives": 820,
+      "vineyard_grapes": 795
+    },
+    "vauidejes": {
+      "cereals": 19127,
+      "vegetables": 28823,
+      "olives": 520,
+      "vineyard_grapes": 635
+    },
+    "fushearrez": {
+      "cereals": 2534,
+      "vegetables": 1901,
+      "olives": 0,
+      "vineyard_grapes": 28
+    },
+    "tirane": {
+      "cereals": 11009.9,
+      "vegetables": 65607.4,
+      "olives": 4234.754,
+      "vineyard_grapes": 3865.56
+    },
+    "vore": {
+      "cereals": 1596,
+      "vegetables": 10973.02,
+      "olives": 1244.2,
+      "vineyard_grapes": 662.8
+    },
+    "kamez": {
+      "cereals": 171,
+      "vegetables": 1560.5,
+      "olives": 116,
+      "vineyard_grapes": 36.05
+    },
+    "kavaje": {
+      "cereals": 13592,
+      "vegetables": 38117.2,
+      "olives": 1638.169,
+      "vineyard_grapes": 2774.29
+    },
+    "rrogozhine": {
+      "cereals": 16786.2,
+      "vegetables": 52532.8,
+      "olives": 1921.213,
+      "vineyard_grapes": 3079.952
+    },
+    "vlore": {
+      "cereals": 14915,
+      "vegetables": 21697.6,
+      "olives": 7390,
+      "vineyard_grapes": 4351.2
+    },
+    "selenice": {
+      "cereals": 9807,
+      "vegetables": 13105,
+      "olives": 4439,
+      "vineyard_grapes": 780.39
+    },
+    "himare": {
+      "cereals": 647,
+      "vegetables": 2354,
+      "olives": 4038,
+      "vineyard_grapes": 48.99
+    },
+    "sarande": {
+      "cereals": 9686,
+      "vegetables": 995,
+      "olives": 364,
+      "vineyard_grapes": 1.38
+    },
+    "delvine": {
+      "cereals": 877,
+      "vegetables": 1823,
+      "olives": 680,
+      "vineyard_grapes": 583.74
+    },
+    "konispol": {
+      "cereals": 2553,
+      "vegetables": 3475,
+      "olives": 2056,
+      "vineyard_grapes": 120.06
+    },
+    "finiq": {
+      "cereals": 15139,
+      "vegetables": 5049,
+      "olives": 1620,
+      "vineyard_grapes": 400
+    }
+  }
+}

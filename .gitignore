@@ -1,0 +1,47 @@
+# Downloaded inputs, working data, and local challenge saves.
+/data/raw/
+/data/interim/
+/data/local/
+*.sqlite
+*.sqlite-*
+*.sqlite3
+*.sqlite3-*
+/pipeline/albania/cache/
+/pipeline/albania/input/statistics/*.xls
+/pipeline/albania/input/statistics/*.xlsx
+/.atlas-build-*/
+
+# Local media, capture outputs, and the unmodified upstream comparison copy.
+/docs/media/
+/evidence/
+/reference/usaciv/
+/web/dev/
+/docs/images/
+
+# Local tooling, credentials, and build outputs.
+/.venv/
+/node_modules/
+/.ruff_cache/
+/.pytest_cache/
+/.playwright/
+/playwright-report/
+/test-results/
+.env
+.env.*
+__pycache__/
+*.pyc
+*.part
+*.log
+*.tmp
+.coverage
+/htmlcov/
+.DS_Store
+/out/
+/dist/
+/usaciv.zip
+*.asd
+*.bak
+*.swp
+
+# Local production masters. Only the complete web encode belongs in Git.
+/promo/trailer/masters/

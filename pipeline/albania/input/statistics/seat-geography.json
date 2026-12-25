@@ -1,0 +1,70 @@
+{
+  "728421391": {
+    "name": "Jorgucat",
+    "municipalityId": "32",
+    "role": "municipal",
+    "label": "Municipal seat",
+    "note": "Dropull municipality identifies Jorgucat as its seat. The annex to Law 100/2026 names Sofratikë for the authorities taking office after the 2027 local elections.",
+    "sources": [
+      {
+        "label": "Dropull municipality · 2024 monitoring report, p. 3",
+        "url": "https://www.bashkiadropull.gov.al/wp-content/uploads/2024/10/RAP.MONITORIMIT-8-MUJ.2024.pdf#page=3"
+      },
+      {
+        "label": "Law 100/2026 · annex, p. 13",
+        "url": "https://www.qbz.gov.al/pdf/491983b5a5b7102b5739d8a0a141cbc3b2e3d5004eac9f8ea63d648de1ec4888.pdf#page=13"
+      }
+    ]
+  },
+  "728427924": {
+    "name": "Sofratikë",
+    "municipalityId": "32",
+    "role": "administrative_unit",
+    "label": "Administrative unit seat",
+    "note": "Dropull municipality identifies Sofratikë as the seat of the Dropull i Poshtëm administrative unit. The annex to Law 100/2026 names it as the municipal seat for the authorities taking office after the 2027 local elections.",
+    "sources": [
+      {
+        "label": "Dropull municipality · 2024 monitoring report, p. 3",
+        "url": "https://www.bashkiadropull.gov.al/wp-content/uploads/2024/10/RAP.MONITORIMIT-8-MUJ.2024.pdf#page=3"
+      },
+      {
+        "label": "Law 100/2026 · annex, p. 13",
+        "url": "https://www.qbz.gov.al/pdf/491983b5a5b7102b5739d8a0a141cbc3b2e3d5004eac9f8ea63d648de1ec4888.pdf#page=13"
+      }
+    ]
+  },
+  "728424749": {
+    "name": "Finiq",
+    "municipalityId": "60",
+    "role": "provisional",
+    "label": "Provisional municipal seat",
+    "note": "Finiq municipality identifies Finiq as its provisional seat. The annex to Law 100/2026 designates Dermish for the authorities taking office after the 2027 local elections.",
+    "sources": [
+      {
+        "label": "Finiq municipality · administrative offices",
+        "url": "https://bfiniq.gov.al/organizimi-dhe-funksionimi-i-bashkise/"
+      },
+      {
+        "label": "Law 100/2026 · annex, p. 27",
+        "url": "https://www.qbz.gov.al/pdf/491983b5a5b7102b5739d8a0a141cbc3b2e3d5004eac9f8ea63d648de1ec4888.pdf#page=27"
+      }
+    ]
+  },
+  "728425275": {
+    "name": "Dermish",
+    "municipalityId": "60",
+    "role": "statutory",
+    "label": "Statutory municipal seat",
+    "note": "The annex to Law 100/2026 names Dermish as the municipal seat for the authorities taking office after the 2027 local elections. The municipality identifies Finiq as its provisional seat.",
+    "sources": [
+      {
+        "label": "Finiq municipality · administrative offices",
+        "url": "https://bfiniq.gov.al/organizimi-dhe-funksionimi-i-bashkise/"
+      },
+      {
+        "label": "Law 100/2026 · annex, p. 27",
+        "url": "https://www.qbz.gov.al/pdf/491983b5a5b7102b5739d8a0a141cbc3b2e3d5004eac9f8ea63d648de1ec4888.pdf#page=27"
+      }
+    ]
+  }
+}

@@ -1,0 +1,43 @@
+name: Checks
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.14"
+      - uses: actions/setup-node@v6
+        with:
+          node-version: "22"
+          cache: npm
+      - run: python -m pipeline check
+      - run: python -m unittest discover -s tests
+      - run: python -m pipeline package
+      - run: npm ci
+      - run: npx playwright install --with-deps chromium webkit
+      - name: Check browser flows
+        run: |
+          python -m pipeline serve --port 8770 > "$RUNNER_TEMP/alvaciv.log" 2>&1 &
+          atlas_pid=$!
+          trap 'status=$?; kill "$atlas_pid" 2>/dev/null || true; if [ "$status" -ne 0 ]; then cat "$RUNNER_TEMP/alvaciv.log"; fi' EXIT
+          curl --fail --silent --show-error --retry 15 --retry-delay 1 --retry-connrefused http://127.0.0.1:8770/ > /dev/null
+          npm run test:browser
+      - name: Check the static challenge under a project path
+        run: |
+          python -m http.server 8771 --bind 127.0.0.1 --directory dist > "$RUNNER_TEMP/static.log" 2>&1 &
+          site_pid=$!
+          trap 'kill "$site_pid" 2>/dev/null || true' EXIT
+          curl --fail --silent --show-error --retry 15 --retry-delay 1 --retry-connrefused http://127.0.0.1:8771/site/ > /dev/null
+          npm run test:static

@@ -1,0 +1,24 @@
+{
+  "reports": [
+    {
+      "file": "Culture Statistics 2024 · table 2, p. 11",
+      "url": "https://askapi.rks-gov.net/Custom/08e8ec22-2896-4e05-a65f-9edbd0f29bb0.pdf#page=11",
+      "retrieved": "2026-12-01",
+      "bytes": 670235,
+      "sha256": "4e953d23e306ac82787d8e637170be2e8eeca8634c2363fac355390e22de3410"
+    },
+    {
+      "file": "Culture Statistics 2025 · table 2, p. 11",
+      "url": "https://askapi.rks-gov.net/Custom/b1f3e631-903b-4533-aded-76be97b757d0.pdf#page=11",
+      "retrieved": "2026-12-01",
+      "bytes": 778089,
+      "sha256": "e12173ae32cf9e8fb0791787b90bb22fff9ecafd3859c538d799197dbad9e258"
+    }
+  ],
+  "pxWebLastUpdated": "2025-10-21",
+  "revised2024": {
+    "Hani i 2 Robertëve": 1000,
+    "Qahili": 1100,
+    "total": 42600
+  }
+}

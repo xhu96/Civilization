@@ -1,0 +1,443 @@
+{
+  "census": {
+    "file": "census.json",
+    "url": "https://askdata.rks-gov.net/pxweb/en/ASKdata/ASKdata__Census%20population__1_Demographic_Characteristics/tab04census.px/",
+    "api": "https://askdata.rks-gov.net/api/v1/en/ASKdata/Census%20population/1_Demographic_Characteristics/tab04census.px",
+    "sha256": "cd959b7353ea78adbb24d6613dac0d875494a5c9b9f1ca7f1fe6f9fa6c146e1d",
+    "bytes": 5340,
+    "retrieved": "2026-11-28",
+    "copyright": "Yes"
+  },
+  "education": {
+    "file": "education.json",
+    "url": "https://askdata.rks-gov.net/pxweb/en/ASKdata/ASKdata__Census%20population__2_Education/tabcensusedu3.px/",
+    "api": "https://askdata.rks-gov.net/api/v1/en/ASKdata/Census%20population/2_Education/tabcensusedu3.px",
+    "sha256": "bb9fce9ea383e3590076113cac8d012a71189c696fd3f37bde0df12801800f93",
+    "bytes": 3819,
+    "retrieved": "2026-11-28",
+    "copyright": "Yes"
+  },
+  "housing": {
+    "file": "housing.json",
+    "url": "https://askdata.rks-gov.net/pxweb/en/ASKdata/ASKdata__Census%20population__5_Nd%C3%ABrtesat%2C%20banesat%20dhe%20ekonomit%C3%AB%20familjare/tab01ncensus.px/",
+    "api": "https://askdata.rks-gov.net/api/v1/en/ASKdata/Census%20population/5_Nd%C3%ABrtesat%2C%20banesat%20dhe%20ekonomit%C3%AB%20familjare/tab01ncensus.px",
+    "sha256": "d45e6684e90863b7c152df3236469c2d58b3671eef3cf1447daaf187baf194ee",
+    "bytes": 2790,
+    "retrieved": "2026-11-28",
+    "copyright": "Yes"
+  },
+  "cereals": {
+    "file": "cereals.json",
+    "url": "https://askdata.rks-gov.net/pxweb/en/ASKdata/ASKdata__Agriculture__Agricultural%20Household%20Survey/aeb02.px/",
+    "api": "https://askdata.rks-gov.net/api/v1/en/ASKdata/Agriculture/Agricultural%20Household%20Survey/aeb02.px",
+    "sha256": "09798bf9f8b4833a8748fa26c86067a0e42d428b0a645b58a01f0210fd97d142",
+    "bytes": 838,
+    "retrieved": "2026-11-28",
+    "copyright": "No"
+  },
+  "production": {
+    "file": "production.json",
+    "url": "https://askdata.rks-gov.net/pxweb/en/ASKdata/ASKdata__Structural%20business%20statistics/asn01.px/",
+    "api": "https://askdata.rks-gov.net/api/v1/en/ASKdata/Structural%20business%20statistics/asn01.px",
+    "sha256": "7ea2c8f9d7c07079822ad2bf9bd147c4f939dd74bbeccc0d39a69a64dbfbe143",
+    "bytes": 1236,
+    "retrieved": "2026-11-28",
+    "copyright": "No"
+  },
+  "culture": {
+    "file": "culture.json",
+    "url": "https://askdata.rks-gov.net/pxweb/en/ASKdata/ASKdata__Culture%20and%20sport__Culture%20Statistics/cultura02.px/",
+    "copyright": "No",
+    "api": "https://askdata.rks-gov.net/api/v1/en/ASKdata/Culture%20and%20sport/Culture%20Statistics/cultura02.px",
+    "sha256": "deaaa3ae47fdd1d2823d9a39cb9f82f4350118ba8de8c63a25eb0d968b5e04d7",
+    "bytes": 940,
+    "retrieved": "2026-12-01"
+  },
+  "gdp": {
+    "file": "gdp.json",
+    "url": "https://askdata.rks-gov.net/pxweb/en/ASKdata/ASKdata__National%20and%20government%20accounts__National%20accounts__Annual%20national%20accounts/gdp09.px/",
+    "api": "https://askdata.rks-gov.net/api/v1/en/ASKdata/National%20and%20government%20accounts/National%20accounts/Annual%20national%20accounts/gdp09.px",
+    "sha256": "d0e2c2bb38bff23c708af6cab9c3b561fbda710a0ae7116687faab189fd79a83",
+    "bytes": 870,
+    "retrieved": "2026-11-28",
+    "copyright": "No"
+  },
+  "settlements-01": {
+    "file": "settlements-01.json",
+    "url": "https://askdata.rks-gov.net/pxweb/en/ASKdata/ASKdata__Census%20population__6_Sipas%20vendbanimeve__1%20Popullsia%20e%20komun%C3%ABs%20s%C3%AB%20De%C3%A7anit%20sipas%20vendbanimit/PopSex01.px/",
+    "api": "https://askdata.rks-gov.net/api/v1/en/ASKdata/Census%20population/6_Sipas%20vendbanimeve/1%20Popullsia%20e%20komun%C3%ABs%20s%C3%AB%20De%C3%A7anit%20sipas%20vendbanimit/PopSex01.px",
+    "sha256": "f26d3dd7e9475a50b2b527d91b5255d804ff1e293b08cbda33a0c2c3de4532a1",
+    "bytes": 1674,
+    "retrieved": "2026-11-28",
+    "copyright": "No"
+  },
+  "settlements-05": {
+    "file": "settlements-05.json",
+    "url": "https://askdata.rks-gov.net/pxweb/en/ASKdata/ASKdata__Census%20population__6_Sipas%20vendbanimeve__5%20Popullsia%20e%20komun%C3%ABs%20s%C3%AB%20Dragashit%20sipas%20vendbanimit/PopSex05.px/",
+    "api": "https://askdata.rks-gov.net/api/v1/en/ASKdata/Census%20population/6_Sipas%20vendbanimeve/5%20Popullsia%20e%20komun%C3%ABs%20s%C3%AB%20Dragashit%20sipas%20vendbanimit/PopSex05.px",
+    "sha256": "96adc031a17ac757852ea9520840e43bccb68459a6562c07ea13628485f43b70",
+    "bytes": 1580,
+    "retrieved": "2026-11-28",
+    "copyright": "No"
+  },
+  "settlements-25": {
+    "file": "settlements-25.json",
+    "url": "https://askdata.rks-gov.net/pxweb/en/ASKdata/ASKdata__Census%20population__6_Sipas%20vendbanimeve__25%20Popullsia%20e%20komun%C3%ABs%20s%C3%AB%20Ferizajit%20sipas%20vendbanimit/PopSex25.px/",
+    "api": "https://askdata.rks-gov.net/api/v1/en/ASKdata/Census%20population/6_Sipas%20vendbanimeve/25%20Popullsia%20e%20komun%C3%ABs%20s%C3%AB%20Ferizajit%20sipas%20vendbanimit/PopSex25.px",
+    "sha256": "092c745ccff076a150ba186b2e19781360ea8d5a358edc8418fb56168e02f5a0",
+    "bytes": 1889,
+    "retrieved": "2026-11-28",
+    "copyright": "No"
+  },
+  "settlements-09": {
+    "file": "settlements-09.json",
+    "url": "https://askdata.rks-gov.net/pxweb/en/ASKdata/ASKdata__Census%20population__6_Sipas%20vendbanimeve__9%20Popullsia%20e%20komun%C3%ABs%20s%C3%AB%20Fush%C3%AB%20Kosov%C3%ABs%20sipas%20vendbanimit/PopSex09.px/",
+    "api": "https://askdata.rks-gov.net/api/v1/en/ASKdata/Census%20population/6_Sipas%20vendbanimeve/9%20Popullsia%20e%20komun%C3%ABs%20s%C3%AB%20Fush%C3%AB%20Kosov%C3%ABs%20sipas%20vendbanimit/PopSex09.px",
+    "sha256": "071a42169b4fb0255c881084d71c972a4d6eaf89f204ad9fbfaf876259b554e7",
+    "bytes": 1110,
+    "retrieved": "2026-11-28",
+    "copyright": "No"
+  },
+  "settlements-02": {
+    "file": "settlements-02.json",
+    "url": "https://askdata.rks-gov.net/pxweb/en/ASKdata/ASKdata__Census%20population__6_Sipas%20vendbanimeve__2%20Popullsia%20e%20komun%C3%ABs%20s%C3%AB%20Gjakov%C3%ABs%20sipas%20vendbanimit/PopSex02.px/",
+    "api": "https://askdata.rks-gov.net/api/v1/en/ASKdata/Census%20population/6_Sipas%20vendbanimeve/2%20Popullsia%20e%20komun%C3%ABs%20s%C3%AB%20Gjakov%C3%ABs%20sipas%20vendbanimit/PopSex02.px",
+    "sha256": "8139aca165ec0f0cbc9982eb03d411d7d3985602e397e64c3310d2965ee0662b",
+    "bytes": 2983,
+    "retrieved": "2026-11-28",
+    "copyright": "No"
+  },
+  "settlements-04": {
+    "file": "settlements-04.json",
+    "url": "https://askdata.rks-gov.net/pxweb/en/ASKdata/ASKdata__Census%20population__6_Sipas%20vendbanimeve__4%20Popullsia%20e%20komun%C3%ABs%20s%C3%AB%20Gjilanit%20sipas%20vendbanimit/PopSex04.px/",
+    "api": "https://askdata.rks-gov.net/api/v1/en/ASKdata/Census%20population/6_Sipas%20vendbanimeve/4%20Popullsia%20e%20komun%C3%ABs%20s%C3%AB%20Gjilanit%20sipas%20vendbanimit/PopSex04.px",
+    "sha256": "062130516a306a897a292524d3b1263149847b7f2e59378b9081a9c0fc54e29f",
+    "bytes": 1997,
+    "retrieved": "2026-11-28",
+    "copyright": "No"
+  },
+  "settlements-03": {
+    "file": "settlements-03.json",
+    "url": "https://askdata.rks-gov.net/pxweb/en/ASKdata/ASKdata__Census%20population__6_Sipas%20vendbanimeve__3%20Popullsia%20e%20komun%C3%ABs%20s%C3%AB%20Gllogocit%20sipas%20vendbanimit/PopSex03.px/",
+    "api": "https://askdata.rks-gov.net/api/v1/en/ASKdata/Census%20population/6_Sipas%20vendbanimeve/3%20Popullsia%20e%20komun%C3%ABs%20s%C3%AB%20Gllogocit%20sipas%20vendbanimit/PopSex03.px",
+    "sha256": "a38eb8c48c9e8215f7161b75bb76ab473c6005bf103d6108ec5abe68d21c4713",
+    "bytes": 1670,
+    "retrieved": "2026-11-28",
+    "copyright": "No"
+  },
+  "settlements-34": {
+    "file": "settlements-34.json",
+    "url": "https://askdata.rks-gov.net/pxweb/en/ASKdata/ASKdata__Census%20population__6_Sipas%20vendbanimeve__34%20Popullsia%20e%20komun%C3%ABs%20s%C3%AB%20Gra%C3%A7anic%C3%ABs%20sipas%20vendbanimit/PopSex34.px/",
+    "api": "https://askdata.rks-gov.net/api/v1/en/ASKdata/Census%20population/6_Sipas%20vendbanimeve/34%20Popullsia%20e%20komun%C3%ABs%20s%C3%AB%20Gra%C3%A7anic%C3%ABs%20sipas%20vendbanimit/PopSex34.px",
+    "sha256": "9120aa4d9f4a0b696bb3902782bac54ae4030284b0b1cbe29792250e79754581",
+    "bytes": 1099,
+    "retrieved": "2026-11-28",
+    "copyright": "No"
+  },
+  "settlements-33": {
+    "file": "settlements-33.json",
+    "url": "https://askdata.rks-gov.net/pxweb/en/ASKdata/ASKdata__Census%20population__6_Sipas%20vendbanimeve__33%20Popullsia%20e%20komun%C3%ABs%20s%C3%AB%20Hanit%20t%C3%AB%20Elezit%20sipas%20vendbanimit/PopSex33.px/",
+    "api": "https://askdata.rks-gov.net/api/v1/en/ASKdata/Census%20population/6_Sipas%20vendbanimeve/33%20Popullsia%20e%20komun%C3%ABs%20s%C3%AB%20Hanit%20t%C3%AB%20Elezit%20sipas%20vendbanimit/PopSex33.px",
+    "sha256": "ffba3a0a3d101174ea709ea67e6b96eb4cbce84c4c25b73cafaea9d7c919cdee",
+    "bytes": 917,
+    "retrieved": "2026-11-28",
+    "copyright": "No"
+  },
+  "settlements-06": {
+    "file": "settlements-06.json",
+    "url": "https://askdata.rks-gov.net/pxweb/en/ASKdata/ASKdata__Census%20population__6_Sipas%20vendbanimeve__6%20Popullsia%20e%20komun%C3%ABs%20s%C3%AB%20Istogut%20sipas%20vendbanimit/PopSex06.px/",
+    "api": "https://askdata.rks-gov.net/api/v1/en/ASKdata/Census%20population/6_Sipas%20vendbanimeve/6%20Popullsia%20e%20komun%C3%ABs%20s%C3%AB%20Istogut%20sipas%20vendbanimit/PopSex06.px",
+    "sha256": "47ed784f2008dfaa67e30ebf587ed3b6b6489947077c97ea0b84dd3ffb0c2bf6",
+    "bytes": 2015,
+    "retrieved": "2026-11-28",
+    "copyright": "No"
+  },
+  "settlements-31": {
+    "file": "settlements-31.json",
+    "url": "https://askdata.rks-gov.net/pxweb/en/ASKdata/ASKdata__Census%20population__6_Sipas%20vendbanimeve__31%20Popullsia%20e%20komun%C3%ABs%20s%C3%AB%20Junikut%20sipas%20vendbanimit/PopSex31.px/",
+    "api": "https://askdata.rks-gov.net/api/v1/en/ASKdata/Census%20population/6_Sipas%20vendbanimeve/31%20Popullsia%20e%20komun%C3%ABs%20s%C3%AB%20Junikut%20sipas%20vendbanimit/PopSex31.px",
+    "sha256": "c03e5a3586aa6bfa5a8aa835869501093cfd16784bb23c586fb1df841878b475",
+    "bytes": 683,
+    "retrieved": "2026-11-28",
+    "copyright": "No"
+  },
+  "settlements-07": {
+    "file": "settlements-07.json",
+    "url": "https://askdata.rks-gov.net/pxweb/en/ASKdata/ASKdata__Census%20population__6_Sipas%20vendbanimeve__7%20Popullsia%20e%20komun%C3%ABs%20s%C3%AB%20Ka%C3%A7anikut%20sipas%20vendbanimit/PopSex07.px/",
+    "api": "https://askdata.rks-gov.net/api/v1/en/ASKdata/Census%20population/6_Sipas%20vendbanimeve/7%20Popullsia%20e%20komun%C3%ABs%20s%C3%AB%20Ka%C3%A7anikut%20sipas%20vendbanimit/PopSex07.px",
+    "sha256": "37ef9ff1c2a52b2e1c4c441f7c621620089b786b0aecb5ac4ed0583bc67bfbd1",
+    "bytes": 1468,
+    "retrieved": "2026-11-28",
+    "copyright": "No"
+  },
+  "settlements-10": {
+    "file": "settlements-10.json",
+    "url": "https://askdata.rks-gov.net/pxweb/en/ASKdata/ASKdata__Census%20population__6_Sipas%20vendbanimeve__10%20Popullsia%20e%20komun%C3%ABs%20s%C3%AB%20Kamenic%C3%ABs%20sipas%20vendbanimit/PopSex10.px/",
+    "api": "https://askdata.rks-gov.net/api/v1/en/ASKdata/Census%20population/6_Sipas%20vendbanimeve/10%20Popullsia%20e%20komun%C3%ABs%20s%C3%AB%20Kamenic%C3%ABs%20sipas%20vendbanimit/PopSex10.px",
+    "sha256": "e696145f358d7036c7f001c14a3fc3caffc4c41e582b606246269f3fa2c0247d",
+    "bytes": 2267,
+    "retrieved": "2026-11-28",
+    "copyright": "No"
+  },
+  "settlements-08": {
+    "file": "settlements-08.json",
+    "url": "https://askdata.rks-gov.net/pxweb/en/ASKdata/ASKdata__Census%20population__6_Sipas%20vendbanimeve__8%20Popullsia%20e%20komun%C3%ABs%20s%C3%AB%20Klin%C3%ABs%20sipas%20vendbanimit/PopSex08.px/",
+    "api": "https://askdata.rks-gov.net/api/v1/en/ASKdata/Census%20population/6_Sipas%20vendbanimeve/8%20Popullsia%20e%20komun%C3%ABs%20s%C3%AB%20Klin%C3%ABs%20sipas%20vendbanimit/PopSex08.px",
+    "sha256": "420c00f6d8ebfd554c83ebb65bc14425000247fe02ad55d2303a35140022a454",
+    "bytes": 2129,
+    "retrieved": "2026-11-28",
+    "copyright": "No"
+  },
+  "settlements-37": {
+    "file": "settlements-37.json",
+    "url": "https://askdata.rks-gov.net/pxweb/en/ASKdata/ASKdata__Census%20population__6_Sipas%20vendbanimeve__37%20Popullsia%20e%20komun%C3%ABs%20s%C3%AB%20Kllokotit%20sipas%20vendbanimit/PopEF37.px/",
+    "api": "https://askdata.rks-gov.net/api/v1/en/ASKdata/Census%20population/6_Sipas%20vendbanimeve/37%20Popullsia%20e%20komun%C3%ABs%20s%C3%AB%20Kllokotit%20sipas%20vendbanimit/PopEF37.px",
+    "sha256": "08acbb8e26f601f103554817c680e07366c9695d31011fbed5f416a033d9bfc9",
+    "bytes": 743,
+    "retrieved": "2026-11-28",
+    "copyright": "No"
+  },
+  "settlements-12": {
+    "file": "settlements-12.json",
+    "url": "https://askdata.rks-gov.net/pxweb/en/ASKdata/ASKdata__Census%20population__6_Sipas%20vendbanimeve__12%20Popullsia%20e%20komun%C3%ABs%20s%C3%AB%20Leposaviqit%20sipas%20vendbanimit/PopSex12.px/",
+    "api": "https://askdata.rks-gov.net/api/v1/en/ASKdata/Census%20population/6_Sipas%20vendbanimeve/12%20Popullsia%20e%20komun%C3%ABs%20s%C3%AB%20Leposaviqit%20sipas%20vendbanimit/PopSex12.px",
+    "sha256": "8bc0520bd1b4947e551051803c74b8937e9732416e13126fe68bb88b5ad5225f",
+    "bytes": 2640,
+    "retrieved": "2026-11-28",
+    "copyright": "No"
+  },
+  "settlements-13": {
+    "file": "settlements-13.json",
+    "url": "https://askdata.rks-gov.net/pxweb/en/ASKdata/ASKdata__Census%20population__6_Sipas%20vendbanimeve__13%20Popullsia%20e%20komun%C3%ABs%20s%C3%AB%20Lipjanit%20sipas%20vendbanimit/PopSex13.px/",
+    "api": "https://askdata.rks-gov.net/api/v1/en/ASKdata/Census%20population/6_Sipas%20vendbanimeve/13%20Popullsia%20e%20komun%C3%ABs%20s%C3%AB%20Lipjanit%20sipas%20vendbanimit/PopSex13.px",
+    "sha256": "d95f469c93ebea9bb1f32917b46d5c2af483e4bba8c5818bcdaa827912548ad9",
+    "bytes": 2402,
+    "retrieved": "2026-11-28",
+    "copyright": "No"
+  },
+  "settlements-30": {
+    "file": "settlements-30.json",
+    "url": "https://askdata.rks-gov.net/pxweb/en/ASKdata/ASKdata__Census%20population__6_Sipas%20vendbanimeve__30%20Popullsia%20e%20komun%C3%ABs%20s%C3%AB%20Malishev%C3%ABs%20sipas%20vendbanimit/PopSex30.px/",
+    "api": "https://askdata.rks-gov.net/api/v1/en/ASKdata/Census%20population/6_Sipas%20vendbanimeve/30%20Popullsia%20e%20komun%C3%ABs%20s%C3%AB%20Malishev%C3%ABs%20sipas%20vendbanimit/PopSex30.px",
+    "sha256": "45b2d1121e8bcaf306c19fe7a1280a973afe4b878aae918de329aa73ab6f79f7",
+    "bytes": 1863,
+    "retrieved": "2026-11-28",
+    "copyright": "No"
+  },
+  "settlements-32": {
+    "file": "settlements-32.json",
+    "url": "https://askdata.rks-gov.net/pxweb/en/ASKdata/ASKdata__Census%20population__6_Sipas%20vendbanimeve__32%20Popullsia%20e%20komun%C3%ABs%20s%C3%AB%20Mamush%C3%ABs%20sipas%20vendbanimit/PopSex32.px/",
+    "api": "https://askdata.rks-gov.net/api/v1/en/ASKdata/Census%20population/6_Sipas%20vendbanimeve/32%20Popullsia%20e%20komun%C3%ABs%20s%C3%AB%20Mamush%C3%ABs%20sipas%20vendbanimit/PopSex32.px",
+    "sha256": "156022153da380a0873c2d89536870ab44465b91abf86b8d338d7c7b66c250df",
+    "bytes": 647,
+    "retrieved": "2026-11-28",
+    "copyright": "No"
+  },
+  "settlements-11": {
+    "file": "settlements-11.json",
+    "url": "https://askdata.rks-gov.net/pxweb/en/ASKdata/ASKdata__Census%20population__6_Sipas%20vendbanimeve__11%20Popullsia%20e%20komun%C3%ABs%20s%C3%AB%20Mitrovic%C3%ABs%20sipas%20vendbanimit/PopSex11.px/",
+    "api": "https://askdata.rks-gov.net/api/v1/en/ASKdata/Census%20population/6_Sipas%20vendbanimeve/11%20Popullsia%20e%20komun%C3%ABs%20s%C3%AB%20Mitrovic%C3%ABs%20sipas%20vendbanimit/PopSex11.px",
+    "sha256": "e68e99d31628476320c24cdb54090cea43147d6cb2838871f04926ce7d05d4a1",
+    "bytes": 1900,
+    "retrieved": "2026-11-28",
+    "copyright": "No"
+  },
+  "settlements-38": {
+    "file": "settlements-38.json",
+    "url": "https://askdata.rks-gov.net/pxweb/en/ASKdata/ASKdata__Census%20population__6_Sipas%20vendbanimeve__38%20Popullsia%20e%20komun%C3%ABs%20s%C3%AB%20Mitrovic%C3%ABs%20s%C3%AB%20Veriut%20sipas%20vendbanimit/PopEF38.px/",
+    "api": "https://askdata.rks-gov.net/api/v1/en/ASKdata/Census%20population/6_Sipas%20vendbanimeve/38%20Popullsia%20e%20komun%C3%ABs%20s%C3%AB%20Mitrovic%C3%ABs%20s%C3%AB%20Veriut%20sipas%20vendbanimit/PopEF38.px",
+    "sha256": "93cf9bdccb0ec1a0e3b5c833faef7e88b59086d0f62c087f631fb94fe5190a51",
+    "bytes": 755,
+    "retrieved": "2026-11-28",
+    "copyright": "No"
+  },
+  "settlements-14": {
+    "file": "settlements-14.json",
+    "url": "https://askdata.rks-gov.net/pxweb/en/ASKdata/ASKdata__Census%20population__6_Sipas%20vendbanimeve__14%20Popullsia%20e%20komun%C3%ABs%20s%C3%AB%20Novob%C3%ABrd%C3%ABs%20sipas%20vendbanimit/PopSex14.px/",
+    "api": "https://askdata.rks-gov.net/api/v1/en/ASKdata/Census%20population/6_Sipas%20vendbanimeve/14%20Popullsia%20e%20komun%C3%ABs%20s%C3%AB%20Novob%C3%ABrd%C3%ABs%20sipas%20vendbanimit/PopSex14.px",
+    "sha256": "15b37a7437a0622f33f163561d937f55ee7a35bd1a4c1da91ebb777c05ce6827",
+    "bytes": 1325,
+    "retrieved": "2026-11-28",
+    "copyright": "No"
+  },
+  "settlements-15": {
+    "file": "settlements-15.json",
+    "url": "https://askdata.rks-gov.net/pxweb/en/ASKdata/ASKdata__Census%20population__6_Sipas%20vendbanimeve__15%20Popullsia%20e%20komun%C3%ABs%20s%C3%AB%20Obiliqit%20sipas%20vendbanimit/PopSex15.px/",
+    "api": "https://askdata.rks-gov.net/api/v1/en/ASKdata/Census%20population/6_Sipas%20vendbanimeve/15%20Popullsia%20e%20komun%C3%ABs%20s%C3%AB%20Obiliqit%20sipas%20vendbanimit/PopSex15.px",
+    "sha256": "22269b0cfa5e6b1ebd90978027d99b3a79deda5c931a11e7bf4abee46591ce86",
+    "bytes": 1171,
+    "retrieved": "2026-11-28",
+    "copyright": "No"
+  },
+  "settlements-36": {
+    "file": "settlements-36.json",
+    "url": "https://askdata.rks-gov.net/pxweb/en/ASKdata/ASKdata__Census%20population__6_Sipas%20vendbanimeve__36%20Popullsia%20e%20komun%C3%ABs%20s%C3%AB%20Parteshit%20sipas%20vendbanimit/PopSex36.px/",
+    "api": "https://askdata.rks-gov.net/api/v1/en/ASKdata/Census%20population/6_Sipas%20vendbanimeve/36%20Popullsia%20e%20komun%C3%ABs%20s%C3%AB%20Parteshit%20sipas%20vendbanimit/PopSex36.px",
+    "sha256": "cf733069ba65e2d5b1c55de735ae7f55c9a5982b6c041eeb1f8f26c08d82f060",
+    "bytes": 704,
+    "retrieved": "2026-11-28",
+    "copyright": "No"
+  },
+  "settlements-17": {
+    "file": "settlements-17.json",
+    "url": "https://askdata.rks-gov.net/pxweb/en/ASKdata/ASKdata__Census%20population__6_Sipas%20vendbanimeve__17%20Popullsia%20e%20komun%C3%ABs%20s%C3%AB%20Pej%C3%ABs%20sipas%20vendbanimit/PopSex17.px/",
+    "api": "https://askdata.rks-gov.net/api/v1/en/ASKdata/Census%20population/6_Sipas%20vendbanimeve/17%20Popullsia%20e%20komun%C3%ABs%20s%C3%AB%20Pej%C3%ABs%20sipas%20vendbanimit/PopSex17.px",
+    "sha256": "0321d692868e3738ee4de49b35f9e50b1b98cd9c7c9db0efdf734b3fc33219f4",
+    "bytes": 2809,
+    "retrieved": "2026-11-28",
+    "copyright": "No"
+  },
+  "settlements-18": {
+    "file": "settlements-18.json",
+    "url": "https://askdata.rks-gov.net/pxweb/en/ASKdata/ASKdata__Census%20population__6_Sipas%20vendbanimeve__18%20Popullsia%20e%20komun%C3%ABs%20s%C3%AB%20Podujev%C3%ABs%20sipas%20vendbanimit/PopSex18.px/",
+    "api": "https://askdata.rks-gov.net/api/v1/en/ASKdata/Census%20population/6_Sipas%20vendbanimeve/18%20Popullsia%20e%20komun%C3%ABs%20s%C3%AB%20Podujev%C3%ABs%20sipas%20vendbanimit/PopSex18.px",
+    "sha256": "21c25f3b531f37d6a1cdc9650d46759e7c0f1ebf95a39038a7504f58bfba0768",
+    "bytes": 2820,
+    "retrieved": "2026-11-28",
+    "copyright": "No"
+  },
+  "settlements-19": {
+    "file": "settlements-19.json",
+    "url": "https://askdata.rks-gov.net/pxweb/en/ASKdata/ASKdata__Census%20population__6_Sipas%20vendbanimeve__19%20Popullsia%20e%20komun%C3%ABs%20s%C3%AB%20Prishtin%C3%ABs%20sipas%20vendbanimit/PopSex19.px/",
+    "api": "https://askdata.rks-gov.net/api/v1/en/ASKdata/Census%20population/6_Sipas%20vendbanimeve/19%20Popullsia%20e%20komun%C3%ABs%20s%C3%AB%20Prishtin%C3%ABs%20sipas%20vendbanimit/PopSex19.px",
+    "sha256": "071d294b58f3e114fa44a0030d75a04594fe65f55379e040cb2b7307b5efa691",
+    "bytes": 1826,
+    "retrieved": "2026-11-28",
+    "copyright": "No"
+  },
+  "settlements-20": {
+    "file": "settlements-20.json",
+    "url": "https://askdata.rks-gov.net/pxweb/en/ASKdata/ASKdata__Census%20population__6_Sipas%20vendbanimeve__20%20Popullsia%20e%20komun%C3%ABs%20s%C3%AB%20Prizrenit%20sipas%20vendbanimit/PopSex20.px/",
+    "api": "https://askdata.rks-gov.net/api/v1/en/ASKdata/Census%20population/6_Sipas%20vendbanimeve/20%20Popullsia%20e%20komun%C3%ABs%20s%C3%AB%20Prizrenit%20sipas%20vendbanimit/PopSex20.px",
+    "sha256": "7ff330369892e9ed2b9962075b9a5143787ed3084b56d44177243732e369b79d",
+    "bytes": 2811,
+    "retrieved": "2026-11-28",
+    "copyright": "No"
+  },
+  "settlements-16": {
+    "file": "settlements-16.json",
+    "url": "https://askdata.rks-gov.net/pxweb/en/ASKdata/ASKdata__Census%20population__6_Sipas%20vendbanimeve__16%20Popullsia%20e%20komun%C3%ABs%20s%C3%AB%20Rahovecit%20sipas%20vendbanimit/PopSex16.px/",
+    "api": "https://askdata.rks-gov.net/api/v1/en/ASKdata/Census%20population/6_Sipas%20vendbanimeve/16%20Popullsia%20e%20komun%C3%ABs%20s%C3%AB%20Rahovecit%20sipas%20vendbanimit/PopSex16.px",
+    "sha256": "f30df3ff4e74daf8b17429991bac4e94d022c756917791a913c5f3f09dff0305",
+    "bytes": 1633,
+    "retrieved": "2026-11-28",
+    "copyright": "No"
+  },
+  "settlements-35": {
+    "file": "settlements-35.json",
+    "url": "https://askdata.rks-gov.net/pxweb/en/ASKdata/ASKdata__Census%20population__6_Sipas%20vendbanimeve__35%20Popullsia%20e%20komun%C3%ABs%20s%C3%AB%20Ranillugut%20sipas%20vendbanimit/PopSex35.px/",
+    "api": "https://askdata.rks-gov.net/api/v1/en/ASKdata/Census%20population/6_Sipas%20vendbanimeve/35%20Popullsia%20e%20komun%C3%ABs%20s%C3%AB%20Ranillugut%20sipas%20vendbanimit/PopSex35.px",
+    "sha256": "2f1c117b5f0ae3e2d3437ae3c7c45e32d02d1ac15cc3e6d2921522bade9fd9d3",
+    "bytes": 982,
+    "retrieved": "2026-11-28",
+    "copyright": "No"
+  },
+  "settlements-23": {
+    "file": "settlements-23.json",
+    "url": "https://askdata.rks-gov.net/pxweb/en/ASKdata/ASKdata__Census%20population__6_Sipas%20vendbanimeve__23%20Popullsia%20e%20komun%C3%ABs%20s%C3%AB%20Sht%C3%ABrp%C3%ABs%20sipas%20vendbanimit/PopSex23.px/",
+    "api": "https://askdata.rks-gov.net/api/v1/en/ASKdata/Census%20population/6_Sipas%20vendbanimeve/23%20Popullsia%20e%20komun%C3%ABs%20s%C3%AB%20Sht%C3%ABrp%C3%ABs%20sipas%20vendbanimit/PopSex23.px",
+    "sha256": "6a42f38ff65fe92ccd9234dd66062818cd92b692a27f2ada7e1b53a817ed96cf",
+    "bytes": 1054,
+    "retrieved": "2026-11-28",
+    "copyright": "No"
+  },
+  "settlements-22": {
+    "file": "settlements-22.json",
+    "url": "https://askdata.rks-gov.net/pxweb/en/ASKdata/ASKdata__Census%20population__6_Sipas%20vendbanimeve__22%20Popullsia%20e%20komun%C3%ABs%20s%C3%AB%20Shtimes%20sipas%20vendbanimit/PopSex22.px/",
+    "api": "https://askdata.rks-gov.net/api/v1/en/ASKdata/Census%20population/6_Sipas%20vendbanimeve/22%20Popullsia%20e%20komun%C3%ABs%20s%C3%AB%20Shtimes%20sipas%20vendbanimit/PopSex22.px",
+    "sha256": "b215174437b3230784d64e5c753a5b307457249b8bc811e15e57e8177bac4e38",
+    "bytes": 1254,
+    "retrieved": "2026-11-28",
+    "copyright": "No"
+  },
+  "settlements-21": {
+    "file": "settlements-21.json",
+    "url": "https://askdata.rks-gov.net/pxweb/en/ASKdata/ASKdata__Census%20population__6_Sipas%20vendbanimeve__21%20Popullsia%20e%20komun%C3%ABs%20s%C3%AB%20Sk%C3%ABnderajit%20sipas%20vendbanimit/PopSex21.px/",
+    "api": "https://askdata.rks-gov.net/api/v1/en/ASKdata/Census%20population/6_Sipas%20vendbanimeve/21%20Popullsia%20e%20komun%C3%ABs%20s%C3%AB%20Sk%C3%ABnderajit%20sipas%20vendbanimit/PopSex21.px",
+    "sha256": "930ef98c15f5e61f2878ff1c88d90f2469d9c6a6dfb8787781b11dcda282c2f2",
+    "bytes": 2017,
+    "retrieved": "2026-11-28",
+    "copyright": "No"
+  },
+  "settlements-24": {
+    "file": "settlements-24.json",
+    "url": "https://askdata.rks-gov.net/pxweb/en/ASKdata/ASKdata__Census%20population__6_Sipas%20vendbanimeve__24%20Popullsia%20e%20komun%C3%ABs%20s%C3%AB%20Suharek%C3%ABs%20sipas%20vendbanimit/PopSex24.px/",
+    "api": "https://askdata.rks-gov.net/api/v1/en/ASKdata/Census%20population/6_Sipas%20vendbanimeve/24%20Popullsia%20e%20komun%C3%ABs%20s%C3%AB%20Suharek%C3%ABs%20sipas%20vendbanimit/PopSex24.px",
+    "sha256": "b7a4994fbe9ea3e21e144d9ff27c94a78043c107278f7d0403d24695db242e79",
+    "bytes": 1768,
+    "retrieved": "2026-11-28",
+    "copyright": "No"
+  },
+  "settlements-26": {
+    "file": "settlements-26.json",
+    "url": "https://askdata.rks-gov.net/pxweb/en/ASKdata/ASKdata__Census%20population__6_Sipas%20vendbanimeve__26%20Popullsia%20e%20komun%C3%ABs%20s%C3%AB%20Vitis%C3%AB%20sipas%20vendbanimit/PopSex26.px/",
+    "api": "https://askdata.rks-gov.net/api/v1/en/ASKdata/Census%20population/6_Sipas%20vendbanimeve/26%20Popullsia%20e%20komun%C3%ABs%20s%C3%AB%20Vitis%C3%AB%20sipas%20vendbanimit/PopSex26.px",
+    "sha256": "10e170247e07118720780d2c499cc9449973009366e99d5a37d1a2def173a2e4",
+    "bytes": 1752,
+    "retrieved": "2026-11-28",
+    "copyright": "No"
+  },
+  "settlements-27": {
+    "file": "settlements-27.json",
+    "url": "https://askdata.rks-gov.net/pxweb/en/ASKdata/ASKdata__Census%20population__6_Sipas%20vendbanimeve__27%20Popullsia%20e%20komun%C3%ABs%20s%C3%AB%20Vushtrris%C3%AB%20sipas%20vendbanimit/PopSex27.px/",
+    "api": "https://askdata.rks-gov.net/api/v1/en/ASKdata/Census%20population/6_Sipas%20vendbanimeve/27%20Popullsia%20e%20komun%C3%ABs%20s%C3%AB%20Vushtrris%C3%AB%20sipas%20vendbanimit/PopSex27.px",
+    "sha256": "0cc86dc1a3795a512105b7da373c1cd458a4dc11a83d191ad2d71506e8dc0119",
+    "bytes": 2559,
+    "retrieved": "2026-11-28",
+    "copyright": "No"
+  },
+  "settlements-28": {
+    "file": "settlements-28.json",
+    "url": "https://askdata.rks-gov.net/pxweb/en/ASKdata/ASKdata__Census%20population__6_Sipas%20vendbanimeve__28%20Popullsia%20e%20komun%C3%ABs%20s%C3%AB%20Zubin%20Potokut%20sipas%20vendbanimit/PopSex28.px/",
+    "api": "https://askdata.rks-gov.net/api/v1/en/ASKdata/Census%20population/6_Sipas%20vendbanimeve/28%20Popullsia%20e%20komun%C3%ABs%20s%C3%AB%20Zubin%20Potokut%20sipas%20vendbanimit/PopSex28.px",
+    "sha256": "c074bb3dafd84897a2da8b13f0a4e5586de942d3cc43d741d11ef176dd68c6ab",
+    "bytes": 2275,
+    "retrieved": "2026-11-28",
+    "copyright": "No"
+  },
+  "settlements-29": {
+    "file": "settlements-29.json",
+    "url": "https://askdata.rks-gov.net/pxweb/en/ASKdata/ASKdata__Census%20population__6_Sipas%20vendbanimeve__29%20Popullsia%20e%20komun%C3%ABs%20s%C3%AB%20Zve%C3%A7anit%20sipas%20vendbanimit/PopSex29.px/",
+    "api": "https://askdata.rks-gov.net/api/v1/en/ASKdata/Census%20population/6_Sipas%20vendbanimeve/29%20Popullsia%20e%20komun%C3%ABs%20s%C3%AB%20Zve%C3%A7anit%20sipas%20vendbanimit/PopSex29.px",
+    "sha256": "e2c1c7df13fd91cb7a528bf14d051e695c61825b5ef1f9fd8fac07c88656d8e8",
+    "bytes": 1541,
+    "retrieved": "2026-11-28",
+    "copyright": "No"
+  },
+  "labour_activity": {
+    "file": "labour_activity.json",
+    "url": "https://askdata.rks-gov.net/pxweb/en/ASKdata/ASKdata__Census%20population__4_Labour%20market/lc02ensus.px/",
+    "copyright": "Yes",
+    "api": "https://askdata.rks-gov.net/api/v1/en/ASKdata/Census%20population/4_Labour%20market/lc02ensus.px",
+    "sha256": "7a06f9e63760ee8e307f066b17d1391da01092154cd247cfa2158f2f488b75d5",
+    "bytes": 2412,
+    "retrieved": "2026-11-29"
+  },
+  "labour_status": {
+    "file": "labour_status.json",
+    "url": "https://askdata.rks-gov.net/pxweb/en/ASKdata/ASKdata__Census%20population__4_Labour%20market/lc03ensus.px/",
+    "copyright": "Yes",
+    "api": "https://askdata.rks-gov.net/api/v1/en/ASKdata/Census%20population/4_Labour%20market/lc03ensus.px",
+    "sha256": "204d8ef72b41ec50afcb76f328a301f5e5ad9c5d603b612409b3bf3bd36c1eb7",
+    "bytes": 2376,
+    "retrieved": "2026-11-29"
+  },
+  "labour_industries": {
+    "file": "labour_industries.json",
+    "url": "https://askdata.rks-gov.net/pxweb/en/ASKdata/ASKdata__Census%20population__4_Labour%20market/lc13ensus.px/",
+    "copyright": "Yes",
+    "api": "https://askdata.rks-gov.net/api/v1/en/ASKdata/Census%20population/4_Labour%20market/lc13ensus.px",
+    "sha256": "9ea47359dd344cf2deb0da8c6bce704c7014392c5a314d70ac09c66e8e96a985",
+    "bytes": 6130,
+    "retrieved": "2026-11-29"
+  },
+  "agricultural_land": {
+    "file": "agricultural_land.json",
+    "url": "https://askdata.rks-gov.net/pxweb/en/ASKdata/ASKdata__Census%20population__Agriculture/agri02.px/",
+    "copyright": "Yes",
+    "api": "https://askdata.rks-gov.net/api/v1/en/ASKdata/Census%20population/Agriculture/agri02.px",
+    "sha256": "5c51422006d3f6c4225ada34a9821405b485b4c6d53c7adab6ea8a689d1625eb",
+    "bytes": 3380,
+    "retrieved": "2026-11-29"
+  }
+}

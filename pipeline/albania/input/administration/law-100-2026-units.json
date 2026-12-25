@@ -1,0 +1,1918 @@
+[
+  {
+    "name": "Berat",
+    "region": "Berat",
+    "seat": "Berat",
+    "page": 3,
+    "units": [
+      {
+        "name": "Berat",
+        "page": 3
+      },
+      {
+        "name": "Velabisht",
+        "page": 3
+      },
+      {
+        "name": "Otllak",
+        "page": 3
+      },
+      {
+        "name": "Sinjë",
+        "page": 3
+      },
+      {
+        "name": "Roshnik",
+        "page": 3
+      },
+      {
+        "name": "Dimal",
+        "page": 3
+      },
+      {
+        "name": "Poshnje",
+        "page": 3
+      },
+      {
+        "name": "Kutalli",
+        "page": 3
+      },
+      {
+        "name": "Cukalat",
+        "page": 3
+      },
+      {
+        "name": "Poliçan",
+        "page": 3
+      },
+      {
+        "name": "Tërpan",
+        "page": 3
+      },
+      {
+        "name": "Vërtop",
+        "page": 3
+      }
+    ]
+  },
+  {
+    "name": "Kuçovë",
+    "region": "Berat",
+    "seat": "Kuçovë",
+    "page": 3,
+    "units": [
+      {
+        "name": "Kuçovë",
+        "page": 3
+      },
+      {
+        "name": "Kozare",
+        "page": 3
+      },
+      {
+        "name": "Perondi",
+        "page": 3
+      },
+      {
+        "name": "Lumas",
+        "page": 3
+      }
+    ]
+  },
+  {
+    "name": "Skrapar",
+    "region": "Berat",
+    "seat": "Çorovodë",
+    "page": 3,
+    "units": [
+      {
+        "name": "Çorovodë",
+        "page": 3
+      },
+      {
+        "name": "Qendër",
+        "page": 4
+      },
+      {
+        "name": "Bogovë",
+        "page": 4
+      },
+      {
+        "name": "Vëndreshë",
+        "page": 4
+      },
+      {
+        "name": "Çepan",
+        "page": 4
+      },
+      {
+        "name": "Potom",
+        "page": 4
+      },
+      {
+        "name": "Leshnje",
+        "page": 4
+      },
+      {
+        "name": "Gjerbës",
+        "page": 4
+      },
+      {
+        "name": "Zhepë",
+        "page": 4
+      }
+    ]
+  },
+  {
+    "name": "Bulqizë",
+    "region": "Dibër",
+    "seat": "Bulqizë",
+    "page": 5,
+    "units": [
+      {
+        "name": "Bulqizë",
+        "page": 5
+      },
+      {
+        "name": "Fushë- Bulqizë",
+        "page": 5
+      },
+      {
+        "name": "Zerqan",
+        "page": 5
+      },
+      {
+        "name": "Ostren",
+        "page": 5
+      },
+      {
+        "name": "Trebisht",
+        "page": 5
+      },
+      {
+        "name": "Shupenzë",
+        "page": 5
+      },
+      {
+        "name": "Gjoricë",
+        "page": 5
+      },
+      {
+        "name": "Krastë",
+        "page": 5
+      }
+    ]
+  },
+  {
+    "name": "Dibër",
+    "region": "Dibër",
+    "seat": "Peshkopi",
+    "page": 5,
+    "units": [
+      {
+        "name": "Peshkopi",
+        "page": 5
+      },
+      {
+        "name": "Tomin",
+        "page": 5
+      },
+      {
+        "name": "Melan",
+        "page": 5
+      },
+      {
+        "name": "Lurë",
+        "page": 5
+      },
+      {
+        "name": "Muhurr",
+        "page": 5
+      },
+      {
+        "name": "Luzni",
+        "page": 5
+      },
+      {
+        "name": "Selishtë",
+        "page": 5
+      },
+      {
+        "name": "Kastriot",
+        "page": 5
+      },
+      {
+        "name": "Sllovë",
+        "page": 6
+      },
+      {
+        "name": "Kala e Dodës",
+        "page": 6
+      },
+      {
+        "name": "Zall-Dardhë",
+        "page": 6
+      },
+      {
+        "name": "Zall-Reç",
+        "page": 6
+      },
+      {
+        "name": "Fushë Çidhën",
+        "page": 6
+      },
+      {
+        "name": "Arras",
+        "page": 6
+      },
+      {
+        "name": "Maqellarë",
+        "page": 6
+      }
+    ]
+  },
+  {
+    "name": "Mat",
+    "region": "Dibër",
+    "seat": "Burrel",
+    "page": 6,
+    "units": [
+      {
+        "name": "Burrel",
+        "page": 6
+      },
+      {
+        "name": "Baz",
+        "page": 6
+      },
+      {
+        "name": "Derjan",
+        "page": 6
+      },
+      {
+        "name": "Rukaj",
+        "page": 6
+      },
+      {
+        "name": "Macukull",
+        "page": 6
+      },
+      {
+        "name": "Komsi",
+        "page": 6
+      },
+      {
+        "name": "Lis",
+        "page": 6
+      },
+      {
+        "name": "Klos",
+        "page": 6
+      },
+      {
+        "name": "Xibër",
+        "page": 6
+      },
+      {
+        "name": "Suç",
+        "page": 6
+      },
+      {
+        "name": "Gurrë",
+        "page": 6
+      },
+      {
+        "name": "Ulëz",
+        "page": 6
+      }
+    ]
+  },
+  {
+    "name": "Durrës",
+    "region": "Durrës",
+    "seat": "Durrës",
+    "page": 7,
+    "units": [
+      {
+        "name": "Durrës",
+        "page": 7
+      },
+      {
+        "name": "Sukth",
+        "page": 7
+      },
+      {
+        "name": "Ishëm",
+        "page": 7
+      },
+      {
+        "name": "Katundi i Ri",
+        "page": 7
+      },
+      {
+        "name": "Rrashbull",
+        "page": 7
+      },
+      {
+        "name": "Manzë",
+        "page": 7
+      }
+    ]
+  },
+  {
+    "name": "Krujë",
+    "region": "Durrës",
+    "seat": "Krujë",
+    "page": 7,
+    "units": [
+      {
+        "name": "Krujë",
+        "page": 7
+      },
+      {
+        "name": "Thumanë",
+        "page": 7
+      },
+      {
+        "name": "Cudhi",
+        "page": 7
+      },
+      {
+        "name": "Fushë-Krujë",
+        "page": 7
+      },
+      {
+        "name": "Bubq",
+        "page": 7
+      },
+      {
+        "name": "Nikël",
+        "page": 7
+      }
+    ]
+  },
+  {
+    "name": "Shijak",
+    "region": "Durrës",
+    "seat": "Shijak",
+    "page": 7,
+    "units": [
+      {
+        "name": "Shijak",
+        "page": 7
+      },
+      {
+        "name": "Maminas",
+        "page": 7
+      },
+      {
+        "name": "Xhafzotaj",
+        "page": 7
+      },
+      {
+        "name": "Gjepalaj",
+        "page": 7
+      }
+    ]
+  },
+  {
+    "name": "Elbasan",
+    "region": "Elbasan",
+    "seat": "Elbasan",
+    "page": 8,
+    "units": [
+      {
+        "name": "Elbasan",
+        "page": 8
+      },
+      {
+        "name": "Labinot- Fushë",
+        "page": 8
+      },
+      {
+        "name": "Labinot-Mal",
+        "page": 8
+      },
+      {
+        "name": "Gjinar",
+        "page": 8
+      },
+      {
+        "name": "Shushicë",
+        "page": 8
+      },
+      {
+        "name": "Gjergjan",
+        "page": 8
+      },
+      {
+        "name": "Funar",
+        "page": 8
+      },
+      {
+        "name": "Shirgjan",
+        "page": 8
+      },
+      {
+        "name": "Tregan",
+        "page": 8
+      },
+      {
+        "name": "Gracen",
+        "page": 8
+      },
+      {
+        "name": "Bradashesh",
+        "page": 8
+      },
+      {
+        "name": "Zavalinë",
+        "page": 8
+      },
+      {
+        "name": "Papër",
+        "page": 8
+      },
+      {
+        "name": "Cërrik",
+        "page": 8
+      },
+      {
+        "name": "Gostimë",
+        "page": 8
+      },
+      {
+        "name": "Mollas",
+        "page": 8
+      },
+      {
+        "name": "Shalës",
+        "page": 8
+      },
+      {
+        "name": "Klos",
+        "page": 8
+      },
+      {
+        "name": "Belsh",
+        "page": 9
+      },
+      {
+        "name": "Grekan",
+        "page": 9
+      },
+      {
+        "name": "Kajan",
+        "page": 9
+      },
+      {
+        "name": "Fierzë",
+        "page": 9
+      },
+      {
+        "name": "Rrasë",
+        "page": 9
+      }
+    ]
+  },
+  {
+    "name": "Gramsh",
+    "region": "Elbasan",
+    "seat": "Gramsh",
+    "page": 9,
+    "units": [
+      {
+        "name": "Gramsh",
+        "page": 9
+      },
+      {
+        "name": "Pishaj",
+        "page": 9
+      },
+      {
+        "name": "Kodovjat",
+        "page": 9
+      },
+      {
+        "name": "Kukur",
+        "page": 9
+      },
+      {
+        "name": "Kushovë",
+        "page": 9
+      },
+      {
+        "name": "Lenie",
+        "page": 9
+      },
+      {
+        "name": "Poroçan",
+        "page": 9
+      },
+      {
+        "name": "Skënderbegas",
+        "page": 9
+      },
+      {
+        "name": "Sult",
+        "page": 9
+      },
+      {
+        "name": "Tunjë",
+        "page": 9
+      }
+    ]
+  },
+  {
+    "name": "Librazhd",
+    "region": "Elbasan",
+    "seat": "Librazhd",
+    "page": 9,
+    "units": [
+      {
+        "name": "Librazhd",
+        "page": 9
+      },
+      {
+        "name": "Qendër Librazhd",
+        "page": 9
+      },
+      {
+        "name": "Hotolisht",
+        "page": 9
+      },
+      {
+        "name": "Lunik",
+        "page": 9
+      },
+      {
+        "name": "Stëblevë",
+        "page": 10
+      },
+      {
+        "name": "Polis",
+        "page": 10
+      },
+      {
+        "name": "Orenjë",
+        "page": 10
+      },
+      {
+        "name": "Përrenjas",
+        "page": 10
+      },
+      {
+        "name": "Qukës",
+        "page": 10
+      },
+      {
+        "name": "Rrajcë",
+        "page": 10
+      },
+      {
+        "name": "Stravaj",
+        "page": 10
+      }
+    ]
+  },
+  {
+    "name": "Peqin",
+    "region": "Elbasan",
+    "seat": "Peqin",
+    "page": 10,
+    "units": [
+      {
+        "name": "Peqin",
+        "page": 10
+      },
+      {
+        "name": "Pajovë",
+        "page": 10
+      },
+      {
+        "name": "Karinë",
+        "page": 10
+      },
+      {
+        "name": "Përparim",
+        "page": 10
+      },
+      {
+        "name": "Gjocaj",
+        "page": 10
+      },
+      {
+        "name": "Shezë",
+        "page": 10
+      }
+    ]
+  },
+  {
+    "name": "Fier",
+    "region": "Fier",
+    "seat": "Fier",
+    "page": 11,
+    "units": [
+      {
+        "name": "Fier",
+        "page": 11
+      },
+      {
+        "name": "Cakran",
+        "page": 11
+      },
+      {
+        "name": "Mbrostar Ura",
+        "page": 11
+      },
+      {
+        "name": "Libofshë",
+        "page": 11
+      },
+      {
+        "name": "Qendër",
+        "page": 11
+      },
+      {
+        "name": "Dërmenas",
+        "page": 11
+      },
+      {
+        "name": "Topojë",
+        "page": 11
+      },
+      {
+        "name": "Levan",
+        "page": 11
+      },
+      {
+        "name": "Frakull",
+        "page": 11
+      },
+      {
+        "name": "Portëz",
+        "page": 11
+      },
+      {
+        "name": "Patos",
+        "page": 11
+      },
+      {
+        "name": "Zharëz",
+        "page": 11
+      },
+      {
+        "name": "Ruzhdie",
+        "page": 11
+      }
+    ]
+  },
+  {
+    "name": "Lushnjë",
+    "region": "Fier",
+    "seat": "Lushnjë",
+    "page": 11,
+    "units": [
+      {
+        "name": "Lushnjë",
+        "page": 11
+      },
+      {
+        "name": "Allkaj",
+        "page": 11
+      },
+      {
+        "name": "Bubullimë",
+        "page": 11
+      },
+      {
+        "name": "Hysgjokaj",
+        "page": 11
+      },
+      {
+        "name": "Golem",
+        "page": 11
+      },
+      {
+        "name": "Dushk",
+        "page": 11
+      },
+      {
+        "name": "Karbunarë",
+        "page": 11
+      },
+      {
+        "name": "Ballagat",
+        "page": 12
+      },
+      {
+        "name": "Fier Shegan",
+        "page": 12
+      },
+      {
+        "name": "Kolonjë",
+        "page": 12
+      },
+      {
+        "name": "Krutje",
+        "page": 12
+      },
+      {
+        "name": "Divjakë",
+        "page": 12
+      },
+      {
+        "name": "Tërbuf",
+        "page": 12
+      },
+      {
+        "name": "Grabjan",
+        "page": 12
+      },
+      {
+        "name": "Gradishtë",
+        "page": 12
+      },
+      {
+        "name": "Remas",
+        "page": 12
+      }
+    ]
+  },
+  {
+    "name": "Mallakastër",
+    "region": "Fier",
+    "seat": "Ballsh",
+    "page": 12,
+    "units": [
+      {
+        "name": "Ballsh",
+        "page": 12
+      },
+      {
+        "name": "Qendër Dukas",
+        "page": 12
+      },
+      {
+        "name": "Greshicë",
+        "page": 12
+      },
+      {
+        "name": "Aranitas",
+        "page": 12
+      },
+      {
+        "name": "Hekal",
+        "page": 12
+      },
+      {
+        "name": "Ngraçan",
+        "page": 12
+      },
+      {
+        "name": "Kutë",
+        "page": 12
+      },
+      {
+        "name": "Fratar",
+        "page": 12
+      },
+      {
+        "name": "Selitë",
+        "page": 12
+      }
+    ]
+  },
+  {
+    "name": "Roskovec",
+    "region": "Fier",
+    "seat": "Roskovec",
+    "page": 12,
+    "units": [
+      {
+        "name": "Roskovec",
+        "page": 12
+      },
+      {
+        "name": "Kuman",
+        "page": 12
+      },
+      {
+        "name": "Kurjan",
+        "page": 12
+      },
+      {
+        "name": "Strum",
+        "page": 12
+      }
+    ]
+  },
+  {
+    "name": "Dropull",
+    "region": "Gjirokastër",
+    "seat": "Fshati Sofratikë",
+    "page": 13,
+    "units": [
+      {
+        "name": "Dropull i Poshtëm",
+        "page": 13
+      },
+      {
+        "name": "Dropull i Sipërm",
+        "page": 13
+      },
+      {
+        "name": "Pogon",
+        "page": 13
+      }
+    ]
+  },
+  {
+    "name": "Gjirokastër",
+    "region": "Gjirokastër",
+    "seat": "Gjirokastër",
+    "page": 13,
+    "units": [
+      {
+        "name": "Gjirokastër",
+        "page": 13
+      },
+      {
+        "name": "Cepo",
+        "page": 13
+      },
+      {
+        "name": "Lazarat",
+        "page": 13
+      },
+      {
+        "name": "Picar",
+        "page": 13
+      },
+      {
+        "name": "Lunxhëri",
+        "page": 13
+      },
+      {
+        "name": "Odrie",
+        "page": 13
+      },
+      {
+        "name": "Antigonë",
+        "page": 13
+      },
+      {
+        "name": "Libohovë",
+        "page": 13
+      },
+      {
+        "name": "Qëndër Libohovë",
+        "page": 13
+      },
+      {
+        "name": "Zagorie",
+        "page": 13
+      }
+    ]
+  },
+  {
+    "name": "Përmet",
+    "region": "Gjirokastër",
+    "seat": "Përmet",
+    "page": 13,
+    "units": [
+      {
+        "name": "Përmet",
+        "page": 13
+      },
+      {
+        "name": "Çarçovë",
+        "page": 13
+      },
+      {
+        "name": "Frashër",
+        "page": 13
+      },
+      {
+        "name": "Petran",
+        "page": 13
+      },
+      {
+        "name": "Qendër Piskovë",
+        "page": 13
+      },
+      {
+        "name": "Këlcyrë",
+        "page": 14
+      },
+      {
+        "name": "Ballaban",
+        "page": 14
+      },
+      {
+        "name": "Sukë",
+        "page": 14
+      },
+      {
+        "name": "Dëshnicë",
+        "page": 14
+      }
+    ]
+  },
+  {
+    "name": "Tepelenë",
+    "region": "Gjirokastër",
+    "seat": "Tepelenë",
+    "page": 14,
+    "units": [
+      {
+        "name": "Tepelenë",
+        "page": 14
+      },
+      {
+        "name": "Qendër Tepelenë",
+        "page": 14
+      },
+      {
+        "name": "Lopës",
+        "page": 14
+      },
+      {
+        "name": "Kurvelesh",
+        "page": 14
+      },
+      {
+        "name": "Memaliaj",
+        "page": 14
+      },
+      {
+        "name": "Memaliaj Fshat",
+        "page": 14
+      },
+      {
+        "name": "Luftinjë",
+        "page": 14
+      },
+      {
+        "name": "Buz",
+        "page": 14
+      },
+      {
+        "name": "Krahës",
+        "page": 14
+      },
+      {
+        "name": "Qesarat",
+        "page": 14
+      }
+    ]
+  },
+  {
+    "name": "Devoll",
+    "region": "Korçë",
+    "seat": "Bilisht",
+    "page": 15,
+    "units": [
+      {
+        "name": "Bilisht",
+        "page": 15
+      },
+      {
+        "name": "Qendër Bilisht",
+        "page": 15
+      },
+      {
+        "name": "Hoçisht",
+        "page": 15
+      },
+      {
+        "name": "Progër",
+        "page": 15
+      },
+      {
+        "name": "Miras",
+        "page": 15
+      }
+    ]
+  },
+  {
+    "name": "Kolonjë",
+    "region": "Korçë",
+    "seat": "Ersekë",
+    "page": 15,
+    "units": [
+      {
+        "name": "Ersekë",
+        "page": 15
+      },
+      {
+        "name": "Qendër Ersekë",
+        "page": 15
+      },
+      {
+        "name": "Leskovik",
+        "page": 15
+      },
+      {
+        "name": "Qendër Leskovik",
+        "page": 15
+      },
+      {
+        "name": "Novoselë",
+        "page": 15
+      },
+      {
+        "name": "Barmash",
+        "page": 15
+      },
+      {
+        "name": "Mollas",
+        "page": 15
+      },
+      {
+        "name": "Çlirim",
+        "page": 15
+      }
+    ]
+  },
+  {
+    "name": "Korçë",
+    "region": "Korçë",
+    "seat": "Korçë",
+    "page": 15,
+    "units": [
+      {
+        "name": "Korçë",
+        "page": 15
+      },
+      {
+        "name": "Qendër Bulgarec",
+        "page": 15
+      },
+      {
+        "name": "Voskop",
+        "page": 15
+      },
+      {
+        "name": "Voskopojë",
+        "page": 15
+      },
+      {
+        "name": "Lekas",
+        "page": 15
+      },
+      {
+        "name": "Vithkuq",
+        "page": 16
+      },
+      {
+        "name": "Mollaj",
+        "page": 16
+      },
+      {
+        "name": "Drenovë",
+        "page": 16
+      },
+      {
+        "name": "Maliq",
+        "page": 16
+      },
+      {
+        "name": "Libonik",
+        "page": 16
+      },
+      {
+        "name": "Gorë",
+        "page": 16
+      },
+      {
+        "name": "Moglicë",
+        "page": 16
+      },
+      {
+        "name": "Vreshtas",
+        "page": 16
+      },
+      {
+        "name": "Pirg",
+        "page": 16
+      },
+      {
+        "name": "Pojan",
+        "page": 16
+      }
+    ]
+  },
+  {
+    "name": "Pogradec",
+    "region": "Korçë",
+    "seat": "Pogradec",
+    "page": 16,
+    "units": [
+      {
+        "name": "Pogradec",
+        "page": 16
+      },
+      {
+        "name": "Udenisht",
+        "page": 16
+      },
+      {
+        "name": "Buçimas",
+        "page": 16
+      },
+      {
+        "name": "Çërravë",
+        "page": 16
+      },
+      {
+        "name": "Dardhas",
+        "page": 16
+      },
+      {
+        "name": "Trebinjë",
+        "page": 16
+      },
+      {
+        "name": "Proptisht",
+        "page": 17
+      },
+      {
+        "name": "Velçan",
+        "page": 17
+      }
+    ]
+  },
+  {
+    "name": "Pustec",
+    "region": "Korçë",
+    "seat": "Fshati Pustec",
+    "page": 17,
+    "units": [
+      {
+        "name": "Pustec",
+        "page": 17
+      }
+    ]
+  },
+  {
+    "name": "Has",
+    "region": "Kukës",
+    "seat": "Krumë",
+    "page": 18,
+    "units": [
+      {
+        "name": "Krumë",
+        "page": 18
+      },
+      {
+        "name": "Fajza",
+        "page": 18
+      },
+      {
+        "name": "Gjinaj",
+        "page": 18
+      },
+      {
+        "name": "Golaj",
+        "page": 18
+      }
+    ]
+  },
+  {
+    "name": "Kukës",
+    "region": "Kukës",
+    "seat": "Kukës",
+    "page": 18,
+    "units": [
+      {
+        "name": "Kukës",
+        "page": 18
+      },
+      {
+        "name": "Malzi",
+        "page": 18
+      },
+      {
+        "name": "Bicaj",
+        "page": 18
+      },
+      {
+        "name": "Ujmisht",
+        "page": 18
+      },
+      {
+        "name": "Tërthore",
+        "page": 18
+      },
+      {
+        "name": "Shtiqën",
+        "page": 18
+      },
+      {
+        "name": "Zapod",
+        "page": 18
+      },
+      {
+        "name": "Shishtavec",
+        "page": 18
+      },
+      {
+        "name": "Topojan",
+        "page": 18
+      },
+      {
+        "name": "Bushtricë",
+        "page": 18
+      },
+      {
+        "name": "Gryk-Çajë",
+        "page": 18
+      },
+      {
+        "name": "Kalis",
+        "page": 18
+      },
+      {
+        "name": "Surroj",
+        "page": 18
+      },
+      {
+        "name": "Arrën",
+        "page": 18
+      },
+      {
+        "name": "Kolsh",
+        "page": 18
+      }
+    ]
+  },
+  {
+    "name": "Tropojë",
+    "region": "Kukës",
+    "seat": "Bajram Curri",
+    "page": 18,
+    "units": [
+      {
+        "name": "Bajram Curri",
+        "page": 18
+      },
+      {
+        "name": "Fierzë",
+        "page": 18
+      },
+      {
+        "name": "Lekbibaj",
+        "page": 18
+      },
+      {
+        "name": "Margegaj",
+        "page": 18
+      },
+      {
+        "name": "Llugaj",
+        "page": 19
+      },
+      {
+        "name": "Bujan",
+        "page": 19
+      },
+      {
+        "name": "Bytyç",
+        "page": 19
+      },
+      {
+        "name": "Tropojë",
+        "page": 19
+      }
+    ]
+  },
+  {
+    "name": "Kurbin",
+    "region": "Lezhë",
+    "seat": "Laç",
+    "page": 20,
+    "units": [
+      {
+        "name": "Laç",
+        "page": 20
+      },
+      {
+        "name": "Fushë-Kuqe",
+        "page": 20
+      },
+      {
+        "name": "Mamurras",
+        "page": 20
+      },
+      {
+        "name": "Milot",
+        "page": 20
+      }
+    ]
+  },
+  {
+    "name": "Lezhë",
+    "region": "Lezhë",
+    "seat": "Lezhë",
+    "page": 20,
+    "units": [
+      {
+        "name": "Lezhë",
+        "page": 20
+      },
+      {
+        "name": "Zejmen",
+        "page": 20
+      },
+      {
+        "name": "Shënkoll",
+        "page": 20
+      },
+      {
+        "name": "Balldren",
+        "page": 20
+      },
+      {
+        "name": "Kallmet",
+        "page": 20
+      },
+      {
+        "name": "Blinisht",
+        "page": 20
+      },
+      {
+        "name": "Dajç",
+        "page": 20
+      },
+      {
+        "name": "Ungrej",
+        "page": 20
+      },
+      {
+        "name": "Kolsh",
+        "page": 20
+      },
+      {
+        "name": "Shëngjin",
+        "page": 20
+      }
+    ]
+  },
+  {
+    "name": "Mirditë",
+    "region": "Lezhë",
+    "seat": "Rrëshen",
+    "page": 20,
+    "units": [
+      {
+        "name": "Rrëshen",
+        "page": 20
+      },
+      {
+        "name": "Selitë",
+        "page": 20
+      },
+      {
+        "name": "Kthellë",
+        "page": 20
+      },
+      {
+        "name": "Fan",
+        "page": 20
+      },
+      {
+        "name": "Orosh",
+        "page": 21
+      },
+      {
+        "name": "Kaçinar",
+        "page": 21
+      },
+      {
+        "name": "Rubik",
+        "page": 21
+      }
+    ]
+  },
+  {
+    "name": "Malësi e Madhe",
+    "region": "Shkodër",
+    "seat": "Koplik",
+    "page": 22,
+    "units": [
+      {
+        "name": "Koplik",
+        "page": 22
+      },
+      {
+        "name": "Gruemirë",
+        "page": 22
+      },
+      {
+        "name": "Kelmend",
+        "page": 22
+      },
+      {
+        "name": "Qendër",
+        "page": 22
+      },
+      {
+        "name": "Shkrel",
+        "page": 22
+      },
+      {
+        "name": "Kastrat",
+        "page": 22
+      }
+    ]
+  },
+  {
+    "name": "Pukë",
+    "region": "Shkodër",
+    "seat": "Pukë",
+    "page": 22,
+    "units": [
+      {
+        "name": "Pukë",
+        "page": 22
+      },
+      {
+        "name": "Gjegjan",
+        "page": 22
+      },
+      {
+        "name": "Rrapë",
+        "page": 22
+      },
+      {
+        "name": "Qelëz",
+        "page": 22
+      },
+      {
+        "name": "Qerret",
+        "page": 22
+      },
+      {
+        "name": "Fushë-Arrëz",
+        "page": 22
+      },
+      {
+        "name": "Fierzë",
+        "page": 22
+      },
+      {
+        "name": "Blerim",
+        "page": 22
+      },
+      {
+        "name": "Qafë-Mali",
+        "page": 22
+      },
+      {
+        "name": "Iballë",
+        "page": 22
+      }
+    ]
+  },
+  {
+    "name": "Shkodër",
+    "region": "Shkodër",
+    "seat": "Shkodër",
+    "page": 22,
+    "units": [
+      {
+        "name": "Shkodër",
+        "page": 22
+      },
+      {
+        "name": "Ana e Malit",
+        "page": 22
+      },
+      {
+        "name": "Bërdicë",
+        "page": 23
+      },
+      {
+        "name": "Dajç",
+        "page": 23
+      },
+      {
+        "name": "Guri i Zi",
+        "page": 23
+      },
+      {
+        "name": "Rrethinat",
+        "page": 23
+      },
+      {
+        "name": "Postribë",
+        "page": 23
+      },
+      {
+        "name": "Pult",
+        "page": 23
+      },
+      {
+        "name": "Shalë",
+        "page": 23
+      },
+      {
+        "name": "Shosh",
+        "page": 23
+      },
+      {
+        "name": "Velipojë",
+        "page": 23
+      }
+    ]
+  },
+  {
+    "name": "Vau-Dejës",
+    "region": "Shkodër",
+    "seat": "Vau-Dejës",
+    "page": 23,
+    "units": [
+      {
+        "name": "Vau-Dejës",
+        "page": 23
+      },
+      {
+        "name": "Vig-Mnelë",
+        "page": 23
+      },
+      {
+        "name": "Hajmel",
+        "page": 23
+      },
+      {
+        "name": "Temal",
+        "page": 23
+      },
+      {
+        "name": "Shllak",
+        "page": 23
+      },
+      {
+        "name": "Bushat",
+        "page": 23
+      }
+    ]
+  },
+  {
+    "name": "Kamëz",
+    "region": "Tiranë",
+    "seat": "Kamëz",
+    "page": 24,
+    "units": [
+      {
+        "name": "Kamzë",
+        "page": 24
+      },
+      {
+        "name": "Paskuqan",
+        "page": 24
+      }
+    ]
+  },
+  {
+    "name": "Kavajë",
+    "region": "Tiranë",
+    "seat": "Kavajë",
+    "page": 24,
+    "units": [
+      {
+        "name": "Kavajë",
+        "page": 24
+      },
+      {
+        "name": "Synej",
+        "page": 24
+      },
+      {
+        "name": "Luz i Vogël",
+        "page": 24
+      },
+      {
+        "name": "Helmas",
+        "page": 24
+      },
+      {
+        "name": "Rrogozhinë",
+        "page": 24
+      },
+      {
+        "name": "Kryevidh",
+        "page": 24
+      },
+      {
+        "name": "Sinaballaj",
+        "page": 24
+      },
+      {
+        "name": "Lekaj",
+        "page": 24
+      },
+      {
+        "name": "Gosë",
+        "page": 24
+      },
+      {
+        "name": "Golem",
+        "page": 24
+      }
+    ]
+  },
+  {
+    "name": "Tiranë",
+    "region": "Tiranë",
+    "seat": "Tiranë",
+    "page": 24,
+    "units": [
+      {
+        "name": "Njësia Administrative nr. 1",
+        "page": 24
+      },
+      {
+        "name": "Njësia Administrative nr. 2",
+        "page": 24
+      },
+      {
+        "name": "Njësia Administrative nr. 3",
+        "page": 24
+      },
+      {
+        "name": "Njësia Administrative nr. 4",
+        "page": 24
+      },
+      {
+        "name": "Njësia Administrative nr. 5",
+        "page": 24
+      },
+      {
+        "name": "Njësia Administrative nr. 6",
+        "page": 24
+      },
+      {
+        "name": "Njësia Administrative nr. 7",
+        "page": 25
+      },
+      {
+        "name": "Njësia Administrative nr. 8",
+        "page": 25
+      },
+      {
+        "name": "Njësia Administrative nr. 9",
+        "page": 25
+      },
+      {
+        "name": "Njësia Administrative nr. 10",
+        "page": 25
+      },
+      {
+        "name": "Njësia Administrative nr. 11",
+        "page": 25
+      },
+      {
+        "name": "Njësia Administrative nr. 12",
+        "page": 25
+      },
+      {
+        "name": "Njësia Administrative nr. 13",
+        "page": 25
+      },
+      {
+        "name": "Njësia Administrative nr. 14",
+        "page": 25
+      },
+      {
+        "name": "Rinas",
+        "page": 25
+      },
+      {
+        "name": "Petrelë",
+        "page": 25
+      },
+      {
+        "name": "Farkë",
+        "page": 25
+      },
+      {
+        "name": "Dajt",
+        "page": 25
+      },
+      {
+        "name": "Zall-Bastar",
+        "page": 25
+      },
+      {
+        "name": "Bërzhitë",
+        "page": 25
+      },
+      {
+        "name": "Kërrabë",
+        "page": 25
+      },
+      {
+        "name": "Baldushk",
+        "page": 25
+      },
+      {
+        "name": "Shëngjergj",
+        "page": 26
+      },
+      {
+        "name": "Vaqarr",
+        "page": 26
+      },
+      {
+        "name": "Kashar",
+        "page": 26
+      },
+      {
+        "name": "Pezë",
+        "page": 26
+      },
+      {
+        "name": "Ndroq",
+        "page": 26
+      },
+      {
+        "name": "Zall-Herr",
+        "page": 26
+      }
+    ]
+  },
+  {
+    "name": "Vorë",
+    "region": "Tiranë",
+    "seat": "Vorë",
+    "page": 26,
+    "units": [
+      {
+        "name": "Vorë",
+        "page": 26
+      },
+      {
+        "name": "Prezë",
+        "page": 26
+      },
+      {
+        "name": "Bërxullë",
+        "page": 26
+      }
+    ]
+  },
+  {
+    "name": "Delvinë",
+    "region": "Vlorë",
+    "seat": "Delvinë",
+    "page": 27,
+    "units": [
+      {
+        "name": "Delvinë",
+        "page": 27
+      },
+      {
+        "name": "Vergo",
+        "page": 27
+      }
+    ]
+  },
+  {
+    "name": "Finiq",
+    "region": "Vlorë",
+    "seat": "Fshati Dermish",
+    "page": 27,
+    "units": [
+      {
+        "name": "Livadhja",
+        "page": 27
+      },
+      {
+        "name": "Dhivër",
+        "page": 27
+      },
+      {
+        "name": "Aliko",
+        "page": 27
+      },
+      {
+        "name": "Finiq",
+        "page": 27
+      },
+      {
+        "name": "Mesopotam",
+        "page": 27
+      }
+    ]
+  },
+  {
+    "name": "Himarë",
+    "region": "Vlorë",
+    "seat": "Himarë",
+    "page": 27,
+    "units": [
+      {
+        "name": "Himarë",
+        "page": 27
+      },
+      {
+        "name": "Lukovë",
+        "page": 27
+      },
+      {
+        "name": "Horë- Vranisht",
+        "page": 27
+      }
+    ]
+  },
+  {
+    "name": "Konispol",
+    "region": "Vlorë",
+    "seat": "Konispol",
+    "page": 27,
+    "units": [
+      {
+        "name": "Konispol",
+        "page": 27
+      },
+      {
+        "name": "Xarrë",
+        "page": 27
+      },
+      {
+        "name": "Markat",
+        "page": 27
+      }
+    ]
+  },
+  {
+    "name": "Sarandë",
+    "region": "Vlorë",
+    "seat": "Sarandë",
+    "page": 27,
+    "units": [
+      {
+        "name": "Sarandë",
+        "page": 27
+      },
+      {
+        "name": "Ksamil",
+        "page": 27
+      }
+    ]
+  },
+  {
+    "name": "Vlorë",
+    "region": "Vlorë",
+    "seat": "Vlorë",
+    "page": 27,
+    "units": [
+      {
+        "name": "Vlorë",
+        "page": 27
+      },
+      {
+        "name": "Qendër Vlorë",
+        "page": 27
+      },
+      {
+        "name": "Novoselë",
+        "page": 27
+      },
+      {
+        "name": "Shushicë",
+        "page": 27
+      },
+      {
+        "name": "Orikum",
+        "page": 28
+      },
+      {
+        "name": "Selenicë",
+        "page": 28
+      },
+      {
+        "name": "Armen",
+        "page": 28
+      },
+      {
+        "name": "Vllahinë",
+        "page": 28
+      },
+      {
+        "name": "Kotë",
+        "page": 28
+      },
+      {
+        "name": "Sevaster",
+        "page": 28
+      },
+      {
+        "name": "Brataj",
+        "page": 28
+      }
+    ]
+  }
+]

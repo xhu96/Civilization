@@ -1,0 +1,503 @@
+[
+  {
+    "id": "esa_worldcover",
+    "title": "ESA WorldCover 10 m 2021 v200",
+    "publisher": "ESA WorldCover Consortium",
+    "homepage": "https://doi.org/10.5281/zenodo.7254221",
+    "license": "CC BY 4.0",
+    "vintage": "2021 · v200",
+    "description": "© ESA WorldCover project 2021 / Contains modified Copernicus Sentinel data (2021) processed by ESA WorldCover consortium. Zanaga et al. (2022). Each hex has a radius of 1.5625 km. Native land-cover classes are sampled on a 3 arc-second mosaic (1/1200°) and a 150 m lattice inside each hex. Fractions count land samples only. Tree cover includes all tree types. Built-up land takes priority at 30%. A 50% water majority, or water at the centre and ≥28% water, identifies water hexes. Three narrow Drin reservoirs use the surveyed OSM polygons at all scales, over the observed land samples in mixed shoreline hexes. Wetlands are distinct from permanent water. Species, plantation type and pasture use are unavailable.",
+    "used_for": [
+      "Terrain illustrations",
+      "Crop, tree and built-up shares",
+      "Lake and reservoir surfaces"
+    ],
+    "files": [
+      {
+        "file": "ESA_WorldCover_10m_2021_v200_N39E015_Map.tif",
+        "url": "https://esa-worldcover.s3.eu-central-1.amazonaws.com/v200/2021/map/ESA_WorldCover_10m_2021_v200_N39E015_Map.tif",
+        "sha256": "5f5adf574916d94891b32a0237dca0493d354ba898840c87daf915499b14a16d",
+        "bytes": 66637135
+      },
+      {
+        "file": "ESA_WorldCover_10m_2021_v200_N39E018_Map.tif",
+        "url": "https://esa-worldcover.s3.eu-central-1.amazonaws.com/v200/2021/map/ESA_WorldCover_10m_2021_v200_N39E018_Map.tif",
+        "sha256": "221cd99d48e0066bae1df97c3221f2fa6e02fc3e38122d8aedb9726dc20915cf",
+        "bytes": 60148624
+      },
+      {
+        "file": "ESA_WorldCover_10m_2021_v200_N39E021_Map.tif",
+        "url": "https://esa-worldcover.s3.eu-central-1.amazonaws.com/v200/2021/map/ESA_WorldCover_10m_2021_v200_N39E021_Map.tif",
+        "sha256": "ab3f8cd2b984deb530e53100ab97ec7e4801e3a3b96ebb3bb764332bb64fcf30",
+        "bytes": 87399010
+      },
+      {
+        "file": "ESA_WorldCover_10m_2021_v200_N39E024_Map.tif",
+        "url": "https://esa-worldcover.s3.eu-central-1.amazonaws.com/v200/2021/map/ESA_WorldCover_10m_2021_v200_N39E024_Map.tif",
+        "sha256": "4b4b07af608fdac2c0b632a00e65a6bb64f0a024aa5ade38d8b7351a2cb69b5d",
+        "bytes": 55602696
+      },
+      {
+        "file": "ESA_WorldCover_10m_2021_v200_N42E015_Map.tif",
+        "url": "https://esa-worldcover.s3.eu-central-1.amazonaws.com/v200/2021/map/ESA_WorldCover_10m_2021_v200_N42E015_Map.tif",
+        "sha256": "e18286cbd06ea220b8ebdecea3922ad7b6ca64e63bdbc7a7b39b6b216d5e8ee3",
+        "bytes": 54463449
+      },
+      {
+        "file": "ESA_WorldCover_10m_2021_v200_N42E018_Map.tif",
+        "url": "https://esa-worldcover.s3.eu-central-1.amazonaws.com/v200/2021/map/ESA_WorldCover_10m_2021_v200_N42E018_Map.tif",
+        "sha256": "29dc9f517b44e00c705d210bd9e3d50dc90edffa69dacf19285af717576bfa0c",
+        "bytes": 92152214
+      },
+      {
+        "file": "ESA_WorldCover_10m_2021_v200_N42E021_Map.tif",
+        "url": "https://esa-worldcover.s3.eu-central-1.amazonaws.com/v200/2021/map/ESA_WorldCover_10m_2021_v200_N42E021_Map.tif",
+        "sha256": "abd79b6b7ded84268d43cf5fcd320e391397415c5983a677db64578efa76aa6b",
+        "bytes": 84628979
+      },
+      {
+        "file": "ESA_WorldCover_10m_2021_v200_N42E024_Map.tif",
+        "url": "https://esa-worldcover.s3.eu-central-1.amazonaws.com/v200/2021/map/ESA_WorldCover_10m_2021_v200_N42E024_Map.tif",
+        "sha256": "89148a8977fd7ca35f1b89a7f49f659156a4ec0cb813630d5f58ba03246348f4",
+        "bytes": 73278657
+      }
+    ]
+  },
+  {
+    "id": "cop_dem",
+    "title": "Copernicus DEM GLO-90",
+    "publisher": "European Union and ESA",
+    "homepage": "https://registry.opendata.aws/copernicus-dem/",
+    "license": "Copernicus DEM instance licence, free and open GLO-90",
+    "vintage": "2021 AWS release · 90 m",
+    "description": "Produced using Copernicus WorldDEM-90 © DLR e.V. 2010–2014 and © Airbus Defence and Space GmbH 2014–2018 provided under COPERNICUS by the European Union and ESA; all rights reserved. Median surface elevation and highest land sample (metres). Local relief is the difference between the 95th and 5th percentiles, sampled on a 150 m lattice. Hills begin at 85 m local relief. Mountain hexes have ≥340 m relief, or a median ≥1,450 m and ≥160 m relief. A peak must reach 2,050 m with a median ≥1,500 m and ≥250 m relief.",
+    "used_for": [
+      "Hill shading",
+      "Relief classes",
+      "Alpine peaks"
+    ],
+    "files": [
+      {
+        "file": "Copernicus_DSM_COG_30_N39_00_E015_00_DEM.tif",
+        "url": "https://copernicus-dem-90m.s3.amazonaws.com/Copernicus_DSM_COG_30_N39_00_E015_00_DEM/Copernicus_DSM_COG_30_N39_00_E015_00_DEM.tif",
+        "sha256": "1e1c000347b32aa054ceb302ea75c8d024d4045d98f9174a8681aae6d91c9e3a",
+        "bytes": 644810
+      },
+      {
+        "file": "Copernicus_DSM_COG_30_N39_00_E016_00_DEM.tif",
+        "url": "https://copernicus-dem-90m.s3.amazonaws.com/Copernicus_DSM_COG_30_N39_00_E016_00_DEM/Copernicus_DSM_COG_30_N39_00_E016_00_DEM.tif",
+        "sha256": "40f6a8535e58bd7ca6ce141e2d870ca576587b7eb25a256ea1d2864e191e54a3",
+        "bytes": 4406967
+      },
+      {
+        "file": "Copernicus_DSM_COG_30_N39_00_E017_00_DEM.tif",
+        "url": "https://copernicus-dem-90m.s3.amazonaws.com/Copernicus_DSM_COG_30_N39_00_E017_00_DEM/Copernicus_DSM_COG_30_N39_00_E017_00_DEM.tif",
+        "sha256": "c1c27a0f7cd2a7d3539afb9f3414015ddb4cc1a32f70965f10b569db1c355e51",
+        "bytes": 426787
+      },
+      {
+        "file": "Copernicus_DSM_COG_30_N39_00_E018_00_DEM.tif",
+        "url": "https://copernicus-dem-90m.s3.amazonaws.com/Copernicus_DSM_COG_30_N39_00_E018_00_DEM/Copernicus_DSM_COG_30_N39_00_E018_00_DEM.tif",
+        "sha256": "7dbdcee3c0ba5daf8806f77c2e6034d2ad8a523a6acb92067f6754b878a74aaf",
+        "bytes": 375875
+      },
+      {
+        "file": "Copernicus_DSM_COG_30_N39_00_E019_00_DEM.tif",
+        "url": "https://copernicus-dem-90m.s3.amazonaws.com/Copernicus_DSM_COG_30_N39_00_E019_00_DEM/Copernicus_DSM_COG_30_N39_00_E019_00_DEM.tif",
+        "sha256": "bae57a760977b54eccc41e34a4a3766f009993c67c0ece47d6eef37040c78e26",
+        "bytes": 511084
+      },
+      {
+        "file": "Copernicus_DSM_COG_30_N39_00_E020_00_DEM.tif",
+        "url": "https://copernicus-dem-90m.s3.amazonaws.com/Copernicus_DSM_COG_30_N39_00_E020_00_DEM/Copernicus_DSM_COG_30_N39_00_E020_00_DEM.tif",
+        "sha256": "108d87a9158c9da3a0028ed6769b84e274b643f6252ccbf41100c01103304120",
+        "bytes": 4282829
+      },
+      {
+        "file": "Copernicus_DSM_COG_30_N39_00_E021_00_DEM.tif",
+        "url": "https://copernicus-dem-90m.s3.amazonaws.com/Copernicus_DSM_COG_30_N39_00_E021_00_DEM/Copernicus_DSM_COG_30_N39_00_E021_00_DEM.tif",
+        "sha256": "44a22edf88e528f73d4820410842d70371e22552e63192d0e120e799a9ad0262",
+        "bytes": 5420104
+      },
+      {
+        "file": "Copernicus_DSM_COG_30_N39_00_E022_00_DEM.tif",
+        "url": "https://copernicus-dem-90m.s3.amazonaws.com/Copernicus_DSM_COG_30_N39_00_E022_00_DEM/Copernicus_DSM_COG_30_N39_00_E022_00_DEM.tif",
+        "sha256": "1de8ee08a2b0b54dc3ef2678ade7f9f17507ba86ff69abab47510e0e9d5795a2",
+        "bytes": 4846503
+      },
+      {
+        "file": "Copernicus_DSM_COG_30_N39_00_E023_00_DEM.tif",
+        "url": "https://copernicus-dem-90m.s3.amazonaws.com/Copernicus_DSM_COG_30_N39_00_E023_00_DEM/Copernicus_DSM_COG_30_N39_00_E023_00_DEM.tif",
+        "sha256": "ca3b6b01b300fe80b47fa2ad06785b67eeaf5230b29e98dbf66c62a13e704fe5",
+        "bytes": 828873
+      },
+      {
+        "file": "Copernicus_DSM_COG_30_N39_00_E024_00_DEM.tif",
+        "url": "https://copernicus-dem-90m.s3.amazonaws.com/Copernicus_DSM_COG_30_N39_00_E024_00_DEM/Copernicus_DSM_COG_30_N39_00_E024_00_DEM.tif",
+        "sha256": "b76e0193893172713bac62ca230536b7cf502e901308168b02d5400d39b4b4bc",
+        "bytes": 118448
+      },
+      {
+        "file": "Copernicus_DSM_COG_30_N40_00_E015_00_DEM.tif",
+        "url": "https://copernicus-dem-90m.s3.amazonaws.com/Copernicus_DSM_COG_30_N40_00_E015_00_DEM/Copernicus_DSM_COG_30_N40_00_E015_00_DEM.tif",
+        "sha256": "94c439f1c47e9dd74f6f9ccd2960a9607b4b41023d2a3430989e876669ca038f",
+        "bytes": 5162759
+      },
+      {
+        "file": "Copernicus_DSM_COG_30_N40_00_E016_00_DEM.tif",
+        "url": "https://copernicus-dem-90m.s3.amazonaws.com/Copernicus_DSM_COG_30_N40_00_E016_00_DEM/Copernicus_DSM_COG_30_N40_00_E016_00_DEM.tif",
+        "sha256": "622ff0af4b287495f692fbe95f3c9ffa330b4973eb3b3429c32da4e2e5e334c8",
+        "bytes": 4808374
+      },
+      {
+        "file": "Copernicus_DSM_COG_30_N40_00_E017_00_DEM.tif",
+        "url": "https://copernicus-dem-90m.s3.amazonaws.com/Copernicus_DSM_COG_30_N40_00_E017_00_DEM/Copernicus_DSM_COG_30_N40_00_E017_00_DEM.tif",
+        "sha256": "f9192fc4b93452b7dd0641ec62c9d6cb2de26759d4a0dc70225c3f43672b9b32",
+        "bytes": 2725153
+      },
+      {
+        "file": "Copernicus_DSM_COG_30_N40_00_E018_00_DEM.tif",
+        "url": "https://copernicus-dem-90m.s3.amazonaws.com/Copernicus_DSM_COG_30_N40_00_E018_00_DEM/Copernicus_DSM_COG_30_N40_00_E018_00_DEM.tif",
+        "sha256": "1127e8d3c2c94a312f5783cd5e86fdb512a9c1c67eb352707abf3aa8af93b7ff",
+        "bytes": 1221092
+      },
+      {
+        "file": "Copernicus_DSM_COG_30_N40_00_E019_00_DEM.tif",
+        "url": "https://copernicus-dem-90m.s3.amazonaws.com/Copernicus_DSM_COG_30_N40_00_E019_00_DEM/Copernicus_DSM_COG_30_N40_00_E019_00_DEM.tif",
+        "sha256": "f082896b86ec7fe4917578c6e91d263fcd490263f2c0dee2c0d59d7f8dcd0c5a",
+        "bytes": 3155651
+      },
+      {
+        "file": "Copernicus_DSM_COG_30_N40_00_E020_00_DEM.tif",
+        "url": "https://copernicus-dem-90m.s3.amazonaws.com/Copernicus_DSM_COG_30_N40_00_E020_00_DEM/Copernicus_DSM_COG_30_N40_00_E020_00_DEM.tif",
+        "sha256": "2374405be73fa7f40f3e8bc42a7b251849fe1500018af21aea7254eece1d7fdf",
+        "bytes": 5272913
+      },
+      {
+        "file": "Copernicus_DSM_COG_30_N40_00_E021_00_DEM.tif",
+        "url": "https://copernicus-dem-90m.s3.amazonaws.com/Copernicus_DSM_COG_30_N40_00_E021_00_DEM/Copernicus_DSM_COG_30_N40_00_E021_00_DEM.tif",
+        "sha256": "eac82565afdbe6ff2bf6f9caf276168c6da67cfc06d7157194ea96b9ffab85e9",
+        "bytes": 5023019
+      },
+      {
+        "file": "Copernicus_DSM_COG_30_N40_00_E022_00_DEM.tif",
+        "url": "https://copernicus-dem-90m.s3.amazonaws.com/Copernicus_DSM_COG_30_N40_00_E022_00_DEM/Copernicus_DSM_COG_30_N40_00_E022_00_DEM.tif",
+        "sha256": "4a48737e6f8461010728f26ba9b0b4a9980a97d0743947bddd454d51977bb095",
+        "bytes": 4532535
+      },
+      {
+        "file": "Copernicus_DSM_COG_30_N40_00_E023_00_DEM.tif",
+        "url": "https://copernicus-dem-90m.s3.amazonaws.com/Copernicus_DSM_COG_30_N40_00_E023_00_DEM/Copernicus_DSM_COG_30_N40_00_E023_00_DEM.tif",
+        "sha256": "f6e3c9973a4178f63b1e30fc652927902e341689ea05fdfd550275db4eb12ddc",
+        "bytes": 3988415
+      },
+      {
+        "file": "Copernicus_DSM_COG_30_N40_00_E024_00_DEM.tif",
+        "url": "https://copernicus-dem-90m.s3.amazonaws.com/Copernicus_DSM_COG_30_N40_00_E024_00_DEM/Copernicus_DSM_COG_30_N40_00_E024_00_DEM.tif",
+        "sha256": "7b484491e39bdad3d903d08f88ebc35a3fcf307071fac19aaeff84753401cf6c",
+        "bytes": 1400043
+      },
+      {
+        "file": "Copernicus_DSM_COG_30_N41_00_E015_00_DEM.tif",
+        "url": "https://copernicus-dem-90m.s3.amazonaws.com/Copernicus_DSM_COG_30_N41_00_E015_00_DEM/Copernicus_DSM_COG_30_N41_00_E015_00_DEM.tif",
+        "sha256": "ff94a8336ee776cdc9a40b88378d4b163ba62543252b397e8955f3cb20ebf844",
+        "bytes": 4850859
+      },
+      {
+        "file": "Copernicus_DSM_COG_30_N41_00_E016_00_DEM.tif",
+        "url": "https://copernicus-dem-90m.s3.amazonaws.com/Copernicus_DSM_COG_30_N41_00_E016_00_DEM/Copernicus_DSM_COG_30_N41_00_E016_00_DEM.tif",
+        "sha256": "a4f3781ace4f0c3bd388073c4cb08201acde307d0b6b26d6b6d0adf8603de410",
+        "bytes": 1640719
+      },
+      {
+        "file": "Copernicus_DSM_COG_30_N41_00_E017_00_DEM.tif",
+        "url": "https://copernicus-dem-90m.s3.amazonaws.com/Copernicus_DSM_COG_30_N41_00_E017_00_DEM/Copernicus_DSM_COG_30_N41_00_E017_00_DEM.tif",
+        "sha256": "7be0252a6792d02cb8c509c1c249598ba36e13e296882b18a3f3d66a5bc9a01e",
+        "bytes": 119677
+      },
+      {
+        "file": "Copernicus_DSM_COG_30_N41_00_E019_00_DEM.tif",
+        "url": "https://copernicus-dem-90m.s3.amazonaws.com/Copernicus_DSM_COG_30_N41_00_E019_00_DEM/Copernicus_DSM_COG_30_N41_00_E019_00_DEM.tif",
+        "sha256": "dd5c6573613706a0453c40558d2d249739f9b66111028558001e52ce1e8a9cc6",
+        "bytes": 3240529
+      },
+      {
+        "file": "Copernicus_DSM_COG_30_N41_00_E020_00_DEM.tif",
+        "url": "https://copernicus-dem-90m.s3.amazonaws.com/Copernicus_DSM_COG_30_N41_00_E020_00_DEM/Copernicus_DSM_COG_30_N41_00_E020_00_DEM.tif",
+        "sha256": "507aa9a7a00337fcaf6ee77ba1f6dd6acee5eab607b62c397c68be274429c342",
+        "bytes": 5210728
+      },
+      {
+        "file": "Copernicus_DSM_COG_30_N41_00_E021_00_DEM.tif",
+        "url": "https://copernicus-dem-90m.s3.amazonaws.com/Copernicus_DSM_COG_30_N41_00_E021_00_DEM/Copernicus_DSM_COG_30_N41_00_E021_00_DEM.tif",
+        "sha256": "d8372f53d787fe677398c86f8c36db1ba9fd2a70abfb8b5e4a66c4ca5974ce69",
+        "bytes": 5271722
+      },
+      {
+        "file": "Copernicus_DSM_COG_30_N41_00_E022_00_DEM.tif",
+        "url": "https://copernicus-dem-90m.s3.amazonaws.com/Copernicus_DSM_COG_30_N41_00_E022_00_DEM/Copernicus_DSM_COG_30_N41_00_E022_00_DEM.tif",
+        "sha256": "5692b2c74afbb15d06d23fa78de757bf4c2a00159087b4b14779ff1102909659",
+        "bytes": 5418575
+      },
+      {
+        "file": "Copernicus_DSM_COG_30_N41_00_E023_00_DEM.tif",
+        "url": "https://copernicus-dem-90m.s3.amazonaws.com/Copernicus_DSM_COG_30_N41_00_E023_00_DEM/Copernicus_DSM_COG_30_N41_00_E023_00_DEM.tif",
+        "sha256": "b5dfa2e5ed2ef0494605dbb68f4928679a3ffc9027b6d5c247552b3de7ee6269",
+        "bytes": 5382675
+      },
+      {
+        "file": "Copernicus_DSM_COG_30_N41_00_E024_00_DEM.tif",
+        "url": "https://copernicus-dem-90m.s3.amazonaws.com/Copernicus_DSM_COG_30_N41_00_E024_00_DEM/Copernicus_DSM_COG_30_N41_00_E024_00_DEM.tif",
+        "sha256": "a0fc646494d97f5353858136448fb0d951f6471befbc3ab2964387eb6d5c6070",
+        "bytes": 5385595
+      },
+      {
+        "file": "Copernicus_DSM_COG_30_N42_00_E015_00_DEM.tif",
+        "url": "https://copernicus-dem-90m.s3.amazonaws.com/Copernicus_DSM_COG_30_N42_00_E015_00_DEM/Copernicus_DSM_COG_30_N42_00_E015_00_DEM.tif",
+        "sha256": "5eff509452b24444f825fa53dd53b079babb61b64c5b5d46ff7926e3909f4d2e",
+        "bytes": 55671
+      },
+      {
+        "file": "Copernicus_DSM_COG_30_N42_00_E016_00_DEM.tif",
+        "url": "https://copernicus-dem-90m.s3.amazonaws.com/Copernicus_DSM_COG_30_N42_00_E016_00_DEM/Copernicus_DSM_COG_30_N42_00_E016_00_DEM.tif",
+        "sha256": "2472c62da495bfe154b189d940ae371db27b084c319c1f1261f61806b624fad1",
+        "bytes": 247336
+      },
+      {
+        "file": "Copernicus_DSM_COG_30_N42_00_E017_00_DEM.tif",
+        "url": "https://copernicus-dem-90m.s3.amazonaws.com/Copernicus_DSM_COG_30_N42_00_E017_00_DEM/Copernicus_DSM_COG_30_N42_00_E017_00_DEM.tif",
+        "sha256": "435708b70685251296cdb9c013a205318d5dcb628f674895740f71bac08b335d",
+        "bytes": 919056
+      },
+      {
+        "file": "Copernicus_DSM_COG_30_N42_00_E018_00_DEM.tif",
+        "url": "https://copernicus-dem-90m.s3.amazonaws.com/Copernicus_DSM_COG_30_N42_00_E018_00_DEM/Copernicus_DSM_COG_30_N42_00_E018_00_DEM.tif",
+        "sha256": "bdca35026aea0314b1a13a880692deecc931419b5f194e8ed35d773947001520",
+        "bytes": 3053267
+      },
+      {
+        "file": "Copernicus_DSM_COG_30_N42_00_E019_00_DEM.tif",
+        "url": "https://copernicus-dem-90m.s3.amazonaws.com/Copernicus_DSM_COG_30_N42_00_E019_00_DEM/Copernicus_DSM_COG_30_N42_00_E019_00_DEM.tif",
+        "sha256": "a87b010e5031000e54845fa561b5e700685a263654d7315faada267ddf9cf965",
+        "bytes": 5186615
+      },
+      {
+        "file": "Copernicus_DSM_COG_30_N42_00_E020_00_DEM.tif",
+        "url": "https://copernicus-dem-90m.s3.amazonaws.com/Copernicus_DSM_COG_30_N42_00_E020_00_DEM/Copernicus_DSM_COG_30_N42_00_E020_00_DEM.tif",
+        "sha256": "bfd182b3fbbecf9b5b380c3d2b7aa92944f246b1102b7aa338841524492a0319",
+        "bytes": 5272883
+      },
+      {
+        "file": "Copernicus_DSM_COG_30_N42_00_E021_00_DEM.tif",
+        "url": "https://copernicus-dem-90m.s3.amazonaws.com/Copernicus_DSM_COG_30_N42_00_E021_00_DEM/Copernicus_DSM_COG_30_N42_00_E021_00_DEM.tif",
+        "sha256": "e3a873239cb6862a9e5189ea11e71225eb680b168e8c6843982d65b6b4f06740",
+        "bytes": 5299715
+      },
+      {
+        "file": "Copernicus_DSM_COG_30_N42_00_E022_00_DEM.tif",
+        "url": "https://copernicus-dem-90m.s3.amazonaws.com/Copernicus_DSM_COG_30_N42_00_E022_00_DEM/Copernicus_DSM_COG_30_N42_00_E022_00_DEM.tif",
+        "sha256": "6c018c9f1bd2ca811927e5489adfd91ec720f51c24926790f4c1e3bfe7068e57",
+        "bytes": 5292764
+      },
+      {
+        "file": "Copernicus_DSM_COG_30_N42_00_E023_00_DEM.tif",
+        "url": "https://copernicus-dem-90m.s3.amazonaws.com/Copernicus_DSM_COG_30_N42_00_E023_00_DEM/Copernicus_DSM_COG_30_N42_00_E023_00_DEM.tif",
+        "sha256": "47cd6cfc6fe056f41312ee97688e561bced806e5f731553e223b7a3eb3218edf",
+        "bytes": 5148230
+      },
+      {
+        "file": "Copernicus_DSM_COG_30_N42_00_E024_00_DEM.tif",
+        "url": "https://copernicus-dem-90m.s3.amazonaws.com/Copernicus_DSM_COG_30_N42_00_E024_00_DEM/Copernicus_DSM_COG_30_N42_00_E024_00_DEM.tif",
+        "sha256": "148793aab9d2003f62e333f335d7746f878079cebc2abd5543bf1d676ca8fa7f",
+        "bytes": 5168748
+      },
+      {
+        "file": "Copernicus_DSM_COG_30_N43_00_E015_00_DEM.tif",
+        "url": "https://copernicus-dem-90m.s3.amazonaws.com/Copernicus_DSM_COG_30_N43_00_E015_00_DEM/Copernicus_DSM_COG_30_N43_00_E015_00_DEM.tif",
+        "sha256": "d26f3c3a4cdeba90afb16c2d2f91303239c6dcf49b7cd552fa6d3d1fa96b74d9",
+        "bytes": 1089707
+      },
+      {
+        "file": "Copernicus_DSM_COG_30_N43_00_E016_00_DEM.tif",
+        "url": "https://copernicus-dem-90m.s3.amazonaws.com/Copernicus_DSM_COG_30_N43_00_E016_00_DEM/Copernicus_DSM_COG_30_N43_00_E016_00_DEM.tif",
+        "sha256": "00e61d56f17deaa56bf7d603a2cce1eb1346d25b4f3c0e58ba955e02b23e902d",
+        "bytes": 3455530
+      },
+      {
+        "file": "Copernicus_DSM_COG_30_N43_00_E017_00_DEM.tif",
+        "url": "https://copernicus-dem-90m.s3.amazonaws.com/Copernicus_DSM_COG_30_N43_00_E017_00_DEM/Copernicus_DSM_COG_30_N43_00_E017_00_DEM.tif",
+        "sha256": "f2aa16180a75f00701311d7d31038aaf6149e6ffa75779fda0a6297739a7f132",
+        "bytes": 5003892
+      },
+      {
+        "file": "Copernicus_DSM_COG_30_N43_00_E018_00_DEM.tif",
+        "url": "https://copernicus-dem-90m.s3.amazonaws.com/Copernicus_DSM_COG_30_N43_00_E018_00_DEM/Copernicus_DSM_COG_30_N43_00_E018_00_DEM.tif",
+        "sha256": "20493efe8f15d589ab53bdcc41658c26f309577303a20075a468a818fd3ce065",
+        "bytes": 5252305
+      },
+      {
+        "file": "Copernicus_DSM_COG_30_N43_00_E019_00_DEM.tif",
+        "url": "https://copernicus-dem-90m.s3.amazonaws.com/Copernicus_DSM_COG_30_N43_00_E019_00_DEM/Copernicus_DSM_COG_30_N43_00_E019_00_DEM.tif",
+        "sha256": "ddba5b9b2619455e620481e9829f476638f08098e694c8394477d33daeb2cca7",
+        "bytes": 5311238
+      },
+      {
+        "file": "Copernicus_DSM_COG_30_N43_00_E020_00_DEM.tif",
+        "url": "https://copernicus-dem-90m.s3.amazonaws.com/Copernicus_DSM_COG_30_N43_00_E020_00_DEM/Copernicus_DSM_COG_30_N43_00_E020_00_DEM.tif",
+        "sha256": "412740a24ae546be66b83d12d3eb8886f50e9164ea7a92e2fb79a7526c92de51",
+        "bytes": 5394499
+      },
+      {
+        "file": "Copernicus_DSM_COG_30_N43_00_E021_00_DEM.tif",
+        "url": "https://copernicus-dem-90m.s3.amazonaws.com/Copernicus_DSM_COG_30_N43_00_E021_00_DEM/Copernicus_DSM_COG_30_N43_00_E021_00_DEM.tif",
+        "sha256": "33430bbcdde0db4c160b8f3b0297d92db6af999b816c893586874d5f5d23b0b1",
+        "bytes": 5409214
+      },
+      {
+        "file": "Copernicus_DSM_COG_30_N43_00_E022_00_DEM.tif",
+        "url": "https://copernicus-dem-90m.s3.amazonaws.com/Copernicus_DSM_COG_30_N43_00_E022_00_DEM/Copernicus_DSM_COG_30_N43_00_E022_00_DEM.tif",
+        "sha256": "bc29b3421c9561eb512b075f60ec139998fc58e0068a78406737a73e99f27020",
+        "bytes": 5380328
+      },
+      {
+        "file": "Copernicus_DSM_COG_30_N43_00_E023_00_DEM.tif",
+        "url": "https://copernicus-dem-90m.s3.amazonaws.com/Copernicus_DSM_COG_30_N43_00_E023_00_DEM/Copernicus_DSM_COG_30_N43_00_E023_00_DEM.tif",
+        "sha256": "d016d864118f44fb1b45c9ceea15b8907a2ba8ba02fd1f90b990586a79fa7140",
+        "bytes": 5195401
+      },
+      {
+        "file": "Copernicus_DSM_COG_30_N43_00_E024_00_DEM.tif",
+        "url": "https://copernicus-dem-90m.s3.amazonaws.com/Copernicus_DSM_COG_30_N43_00_E024_00_DEM/Copernicus_DSM_COG_30_N43_00_E024_00_DEM.tif",
+        "sha256": "134b1980d6fe8af3123348bc66a5eeaf6fdca5311957990fd831221ffd2669ce",
+        "bytes": 5179038
+      }
+    ]
+  },
+  {
+    "id": "etopo",
+    "title": "ETOPO1 global relief model",
+    "publisher": "NOAA National Centers for Environmental Information",
+    "homepage": "https://doi.org/10.7289/V5C8276M",
+    "license": "Public domain (U.S. Government work)",
+    "vintage": "2009 · 1 arc-minute",
+    "description": "Amante and Eakins (2009). Marine depths are sampled at hex centres from the ETOPO1 ice-surface model. Coastal cells adjoin land or have a measured bottom above −200 m. Lake depths are unknown.",
+    "used_for": [
+      "Marine depth",
+      "Coastal water"
+    ],
+    "files": [
+      {
+        "file": "bathymetry-extended.csv",
+        "url": "https://coastwatch.pfeg.noaa.gov/erddap/griddap/etopo180.csv?altitude%5B(39.3):1:(43.6)%5D%5B(15.8):1:(24.4)%5D",
+        "sha256": "1ecd24a67f79d13939f5708cafb16c4c1f78e8eeacf531668a281c74b03c1cfc",
+        "bytes": 5293354
+      }
+    ]
+  },
+  {
+    "id": "natural_earth",
+    "title": "Natural Earth · ocean, 1:10 million",
+    "publisher": "Natural Earth",
+    "homepage": "https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-ocean/",
+    "license": "Public domain",
+    "vintage": "v5.1.2",
+    "description": "Made with Natural Earth. Marine polygons distinguish ocean cells from inland permanent water and fill areas outside the WorldCover offshore mask.",
+    "used_for": [
+      "Marine and inland water distinction"
+    ],
+    "files": [
+      {
+        "file": "ne_10m_ocean.geojson",
+        "url": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_10m_ocean.geojson",
+        "sha256": "f9696a1337c746a0f6c8c13bc60d0f230d2ef8d105198d5657726c8f8e763fc2",
+        "bytes": 10151895
+      }
+    ]
+  },
+  {
+    "id": "osm_hydro",
+    "title": "Albanian municipal boundaries and river courses",
+    "publisher": "© OpenStreetMap contributors, Geofabrik",
+    "homepage": "https://www.openstreetmap.org/copyright",
+    "license": "Open Database License 1.0 (ODbL)",
+    "vintage": "1 January 2026",
+    "description": "Mapped municipal relations are joined to INSTAT administrative codes. Municipalities grouped by qark define the 12 qark territories. Hex ownership uses land cell centres. River lines come from waterway=river in the same Albania extract, merged by name and simplified. The display hierarchy follows segment length. Short unnamed reaches and reaches inside lake hexes are omitted. OSM-derived data are available under ODbL.",
+    "used_for": [
+      "Qark and municipality ownership",
+      "River courses"
+    ],
+    "files": [
+      {
+        "file": "albania-260101.osm.pbf",
+        "url": "https://download.geofabrik.de/europe/albania/albania-260101.osm.pbf",
+        "sha256": "fc4b49bc43dcfe771f64f67673edfc061a79d6bd13cd59821ca6e2f3466a0697",
+        "bytes": 51455502
+      }
+    ]
+  },
+  {
+    "id": "osm_kosovo_admin",
+    "title": "Kosovo districts, municipalities and rivers",
+    "publisher": "© OpenStreetMap contributors, Geofabrik",
+    "homepage": "https://download.geofabrik.de/europe/kosovo.html",
+    "license": "Open Database License 1.0 (ODbL)",
+    "vintage": "1 January 2026",
+    "description": "All 38 municipal relations and their administrative centres were extracted from the dated Kosovo PBF. Membership in seven districts is taken from the subarea roles of the corresponding district relations. County areas are geodesic areas of the full polygons. Rivers are joined by name and deduplicated by OSM way identifier across both extracts.",
+    "used_for": [
+      "Municipal territories",
+      "Districts",
+      "Administrative centres",
+      "River courses"
+    ],
+    "files": [
+      {
+        "file": "kosovo-260101.osm.pbf",
+        "url": "https://download.geofabrik.de/europe/kosovo/kosovo-260101.osm.pbf",
+        "sha256": "dfbfb8a7225b0c7c176d13b270cec062326fdf89d28fca98bfa32b527c0710fe",
+        "bytes": 30292194
+      }
+    ]
+  },
+  {
+    "id": "ask_geo_codes",
+    "title": "Kosovo census municipal identifiers",
+    "publisher": "Kosovo Agency of Statistics (ASK)",
+    "homepage": "https://askdata.rks-gov.net/api/v1/en/ASKdata/Census%20population/1_Demographic_Characteristics/tab04census.px",
+    "license": "© Kosovo Agency of Statistics · official census classifications",
+    "vintage": "2024 census",
+    "description": "The municipality dimension of ASKdata's demographic census table gives codes 1–38 and the Albanian municipality names, including separate southern and northern Mitrovicë municipalities. Atlas identifiers retain the code with a two-digit XK- prefix.",
+    "used_for": [
+      "Administrative identifiers",
+      "Municipal joins"
+    ],
+    "files": [
+      {
+        "file": "ask-municipality-codebook.json",
+        "url": "https://askdata.rks-gov.net/api/v1/en/ASKdata/Census%20population/1_Demographic_Characteristics/tab04census.px",
+        "sha256": "193e811342316b80dcb9276f387950d003d0b0edc478b1420902417e1c1e58fe",
+        "bytes": 1172
+      }
+    ]
+  },
+  {
+    "id": "kepa_water",
+    "title": "Status report of water in Kosovo 2020",
+    "publisher": "Kosovo Environmental Protection Agency (KEPA)",
+    "homepage": "https://ammk-rks.net/assets/cms/uploads/files/Publikime-raporte/ANGLISHT_WEB.pdf",
+    "license": "Published report, © KEPA. Citation of hydrological facts.",
+    "vintage": "2020",
+    "description": "Figure 11 and table 4 identify the drainage basins, including Sitnica and Ibër, and the tributaries of Drini i Bardhë. The reservoir inventory includes Ujmani/Gazivoda, Batllava, Badovc, Radoniq and Përlepnica. The map uses the geometry observed in OpenStreetMap, without imputing lake depths, reservoir volumes or river discharge to individual cells.",
+    "used_for": [
+      "River basins",
+      "Reservoir identification"
+    ],
+    "files": [
+      {
+        "file": "kepa-status-of-water-2020.pdf",
+        "url": "https://ammk-rks.net/assets/cms/uploads/files/Publikime-raporte/ANGLISHT_WEB.pdf",
+        "sha256": "93c29dc656f2e8dcfee1a3a4da32fbc065eebcf5dc3b2adc96003dbef04cfda5",
+        "bytes": 3933772
+      }
+    ]
+  }
+]

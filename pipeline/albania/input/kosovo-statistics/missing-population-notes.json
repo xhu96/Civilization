@@ -1,0 +1,46 @@
+{
+  "2193329645": {
+    "text": "Suharekë’s development plan lists 365 for Bërshanc without giving a reference year or counting method. The municipality says ASK includes Bërshanc in Nishor.",
+    "sources": [
+      {"label": "Suharekë development plan", "url": "https://suhareke.rks-gov.net/wp-content/uploads/2021/11/PZHK_Suhareka_-2021-2029-Pjesa-Tekstuale.pdf#page=93"},
+      {"label": "Suharekë statistical-area note", "url": "https://suhareke.rks-gov.net/wp-content/uploads/2021/07/VSM-i-HZK-Suhareke-2.pdf#page=29"}
+    ]
+  },
+  "3431449335": {
+    "text": "The 1913 count recorded 397 people for Arllat and Gjurgjicë combined. ASK publishes a single entry for Arllat. Both sources leave Gjurgjicë’s own population unknown.",
+    "sources": [
+      {"label": "1913 count · printed page 94", "url": "https://publikacije.stat.gov.rs/G1914/Pdf/G191411001.pdf#page=102"},
+      {"label": "ASK · Gllogoc, 1948–2024", "url": "https://askdata.rks-gov.net/pxweb/en/ASKdata/ASKdata__Census%20population__6_Sipas%20vendbanimeve__3%20Popullsia%20e%20komun%C3%ABs%20s%C3%AB%20Gllogocit%20sipas%20vendbanimit/PopEF03.px/"}
+    ]
+  },
+  "3990083346": {
+    "text": "Deçan’s development strategy identifies Roshkodol as a mountain locality. It lies in the Isniq cadastral area. ASK publishes no separate resident count for Roshkodol.",
+    "sources": [
+      {"label": "Deçan local development strategy", "url": "https://decan.rks-gov.net/wp-content/uploads/2025/06/Strategjia-Zhvillimore-Lokale-2024-2029-GLV-Gjeravica.pdf#page=23"},
+      {"label": "Kosovo cadastral map", "url": "https://geoportal.rks-gov.net/"},
+      {"label": "ASK · Deçan, 1948–2024", "url": "https://askdata.rks-gov.net/pxweb/en/ASKdata/ASKdata__Census%20population__6_Sipas%20vendbanimeve__1%20Popullsia%20e%20komun%C3%ABs%20s%C3%AB%20De%C3%A7anit%20sipas%20vendbanimit/PopEF01.px/"}
+    ]
+  },
+  "5319231230": {
+    "text": "Dashiq lies in the Dobërdol cadastral area. ASK publishes a count for Dobërdol without a separate figure for Dashiq.",
+    "sources": [
+      {"label": "Kosovo cadastral map", "url": "https://geoportal.rks-gov.net/"},
+      {"label": "ASK · Pejë, 1948–2024", "url": "https://askdata.rks-gov.net/pxweb/en/ASKdata/ASKdata__Census%20population__6_Sipas%20vendbanimeve__17%20Popullsia%20e%20komun%C3%ABs%20s%C3%AB%20Pej%C3%ABs%20sipas%20vendbanimit/PopEF17.px/"}
+    ]
+  },
+  "5326007126": {
+    "text": "Bitesh e Epërme lies in the Shaptej cadastral area. ASK has no separate entry for it in Deçan. The Bitesh entry in Gjakovë refers to a different settlement.",
+    "sources": [
+      {"label": "Kosovo cadastral map", "url": "https://geoportal.rks-gov.net/"},
+      {"label": "ASK · Deçan, 1948–2024", "url": "https://askdata.rks-gov.net/pxweb/en/ASKdata/ASKdata__Census%20population__6_Sipas%20vendbanimeve__1%20Popullsia%20e%20komun%C3%ABs%20s%C3%AB%20De%C3%A7anit%20sipas%20vendbanimit/PopEF01.px/"},
+      {"label": "ASK · Gjakovë, 1948–2024", "url": "https://askdata.rks-gov.net/pxweb/en/ASKdata/ASKdata__Census%20population__6_Sipas%20vendbanimeve__2%20Popullsia%20e%20komun%C3%ABs%20s%C3%AB%20Gjakov%C3%ABs%20sipas%20vendbanimit/PopEF02.px/"}
+    ]
+  },
+  "10007057882": {
+    "text": "Mahadri Mahala lies in the Damjan cadastral area. ASK publishes a count for Damjan without a separate figure for Mahadri Mahala.",
+    "sources": [
+      {"label": "Kosovo cadastral map", "url": "https://geoportal.rks-gov.net/"},
+      {"label": "ASK · Gjakovë, 1948–2024", "url": "https://askdata.rks-gov.net/pxweb/en/ASKdata/ASKdata__Census%20population__6_Sipas%20vendbanimeve__2%20Popullsia%20e%20komun%C3%ABs%20s%C3%AB%20Gjakov%C3%ABs%20sipas%20vendbanimit/PopEF02.px/"}
+    ]
+  }
+}

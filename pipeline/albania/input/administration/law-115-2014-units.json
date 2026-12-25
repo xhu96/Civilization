@@ -1,0 +1,1616 @@
+{
+  "Berat": [
+    {
+      "name": "Berat",
+      "pdfPage": 1
+    },
+    {
+      "name": "Velabisht",
+      "pdfPage": 1
+    },
+    {
+      "name": "Otllak",
+      "pdfPage": 1
+    },
+    {
+      "name": "Sinjë",
+      "pdfPage": 1
+    },
+    {
+      "name": "Roshnik",
+      "pdfPage": 1
+    }
+  ],
+  "Ura Vajgurore": [
+    {
+      "name": "Ura- Vajgurore",
+      "pdfPage": 1
+    },
+    {
+      "name": "Poshnje",
+      "pdfPage": 1
+    },
+    {
+      "name": "Kutalli",
+      "pdfPage": 1
+    },
+    {
+      "name": "Cukalat",
+      "pdfPage": 1
+    }
+  ],
+  "Kuçovë": [
+    {
+      "name": "Kuçovë",
+      "pdfPage": 1
+    },
+    {
+      "name": "Kozare",
+      "pdfPage": 1
+    },
+    {
+      "name": "Perondi",
+      "pdfPage": 1
+    },
+    {
+      "name": "Lumas",
+      "pdfPage": 1
+    }
+  ],
+  "Skrapar": [
+    {
+      "name": "Çorovodë",
+      "pdfPage": 2
+    },
+    {
+      "name": "Qendër Skrapar",
+      "pdfPage": 2
+    },
+    {
+      "name": "Bogovë",
+      "pdfPage": 2
+    },
+    {
+      "name": "Vëndreshë",
+      "pdfPage": 2
+    },
+    {
+      "name": "Çepan",
+      "pdfPage": 2
+    },
+    {
+      "name": "Potom",
+      "pdfPage": 2
+    },
+    {
+      "name": "Leshnje",
+      "pdfPage": 2
+    },
+    {
+      "name": "Gjerbës",
+      "pdfPage": 2
+    },
+    {
+      "name": "Zhepë",
+      "pdfPage": 2
+    }
+  ],
+  "Poliçan": [
+    {
+      "name": "Poliçan",
+      "pdfPage": 2
+    },
+    {
+      "name": "Tërpan",
+      "pdfPage": 2
+    },
+    {
+      "name": "Vërtop",
+      "pdfPage": 2
+    }
+  ],
+  "Dibër": [
+    {
+      "name": "Peshkopi",
+      "pdfPage": 2
+    },
+    {
+      "name": "Tomin",
+      "pdfPage": 2
+    },
+    {
+      "name": "Melan",
+      "pdfPage": 2
+    },
+    {
+      "name": "Kastriot",
+      "pdfPage": 2
+    },
+    {
+      "name": "Lurë",
+      "pdfPage": 2
+    },
+    {
+      "name": "Maqellarë",
+      "pdfPage": 2
+    },
+    {
+      "name": "Muhurr",
+      "pdfPage": 2
+    },
+    {
+      "name": "Luzni",
+      "pdfPage": 2
+    },
+    {
+      "name": "Selishtë",
+      "pdfPage": 2
+    },
+    {
+      "name": "Sllovë",
+      "pdfPage": 2
+    },
+    {
+      "name": "Kala e Dodës",
+      "pdfPage": 2
+    },
+    {
+      "name": "Zall-Dardhë",
+      "pdfPage": 2
+    },
+    {
+      "name": "Zall-Reç",
+      "pdfPage": 2
+    },
+    {
+      "name": "Fushë Çidhën",
+      "pdfPage": 2
+    },
+    {
+      "name": "Arras",
+      "pdfPage": 2
+    }
+  ],
+  "Bulqizë": [
+    {
+      "name": "Bulqizë",
+      "pdfPage": 2
+    },
+    {
+      "name": "Martanesh",
+      "pdfPage": 2
+    },
+    {
+      "name": "Fushë-Bulqizë",
+      "pdfPage": 2
+    },
+    {
+      "name": "Zerqan",
+      "pdfPage": 2
+    },
+    {
+      "name": "Shupenzë",
+      "pdfPage": 2
+    },
+    {
+      "name": "Gjoricë",
+      "pdfPage": 2
+    },
+    {
+      "name": "Ostren",
+      "pdfPage": 2
+    },
+    {
+      "name": "Trebisht",
+      "pdfPage": 2
+    }
+  ],
+  "Mat": [
+    {
+      "name": "Burrel",
+      "pdfPage": 2
+    },
+    {
+      "name": "Baz",
+      "pdfPage": 2
+    },
+    {
+      "name": "Derjan",
+      "pdfPage": 2
+    },
+    {
+      "name": "Rukaj",
+      "pdfPage": 3
+    },
+    {
+      "name": "Macukull",
+      "pdfPage": 3
+    },
+    {
+      "name": "Komsi",
+      "pdfPage": 3
+    },
+    {
+      "name": "Lis",
+      "pdfPage": 3
+    },
+    {
+      "name": "Ulëz",
+      "pdfPage": 3
+    }
+  ],
+  "Klos": [
+    {
+      "name": "Klos",
+      "pdfPage": 3
+    },
+    {
+      "name": "Xibër",
+      "pdfPage": 3
+    },
+    {
+      "name": "Suç",
+      "pdfPage": 3
+    },
+    {
+      "name": "Gurrë",
+      "pdfPage": 3
+    }
+  ],
+  "Durrës": [
+    {
+      "name": "Durrës",
+      "pdfPage": 3
+    },
+    {
+      "name": "Sukth",
+      "pdfPage": 3
+    },
+    {
+      "name": "Ishëm",
+      "pdfPage": 3
+    },
+    {
+      "name": "Katundi i ri",
+      "pdfPage": 3
+    },
+    {
+      "name": "Rrashbull",
+      "pdfPage": 3
+    },
+    {
+      "name": "Manëz",
+      "pdfPage": 3
+    }
+  ],
+  "Shijak": [
+    {
+      "name": "Shijak",
+      "pdfPage": 3
+    },
+    {
+      "name": "Maminas",
+      "pdfPage": 3
+    },
+    {
+      "name": "Xhafzotaj",
+      "pdfPage": 3
+    },
+    {
+      "name": "Gjepalaj",
+      "pdfPage": 3
+    }
+  ],
+  "Krujë": [
+    {
+      "name": "Krujë",
+      "pdfPage": 3
+    },
+    {
+      "name": "Fushë - Krujë",
+      "pdfPage": 3
+    },
+    {
+      "name": "Bubq",
+      "pdfPage": 3
+    },
+    {
+      "name": "Nikël",
+      "pdfPage": 3
+    },
+    {
+      "name": "Thumanë",
+      "pdfPage": 3
+    },
+    {
+      "name": "Cudhi",
+      "pdfPage": 3
+    }
+  ],
+  "Elbasan": [
+    {
+      "name": "Elbasan",
+      "pdfPage": 3
+    },
+    {
+      "name": "Labinot-Fushë",
+      "pdfPage": 3
+    },
+    {
+      "name": "Labinot-Mal",
+      "pdfPage": 3
+    },
+    {
+      "name": "Gjinar",
+      "pdfPage": 3
+    },
+    {
+      "name": "Shushicë",
+      "pdfPage": 3
+    },
+    {
+      "name": "Gjergjan",
+      "pdfPage": 3
+    },
+    {
+      "name": "Funar",
+      "pdfPage": 3
+    },
+    {
+      "name": "Shirgjan",
+      "pdfPage": 3
+    },
+    {
+      "name": "Tregan",
+      "pdfPage": 3
+    },
+    {
+      "name": "Gracen",
+      "pdfPage": 3
+    },
+    {
+      "name": "Bradashesh",
+      "pdfPage": 3
+    },
+    {
+      "name": "Zavalinë",
+      "pdfPage": 3
+    },
+    {
+      "name": "Papër",
+      "pdfPage": 3
+    }
+  ],
+  "Cërrik": [
+    {
+      "name": "Cërrik",
+      "pdfPage": 4
+    },
+    {
+      "name": "Gostimë",
+      "pdfPage": 4
+    },
+    {
+      "name": "Mollas",
+      "pdfPage": 4
+    },
+    {
+      "name": "Shalës",
+      "pdfPage": 4
+    },
+    {
+      "name": "Klos",
+      "pdfPage": 4
+    }
+  ],
+  "Belsh": [
+    {
+      "name": "Belsh",
+      "pdfPage": 4
+    },
+    {
+      "name": "Grekan",
+      "pdfPage": 4
+    },
+    {
+      "name": "Kajan",
+      "pdfPage": 4
+    },
+    {
+      "name": "Fierzë",
+      "pdfPage": 4
+    },
+    {
+      "name": "Rrasë",
+      "pdfPage": 4
+    }
+  ],
+  "Peqin": [
+    {
+      "name": "Peqin",
+      "pdfPage": 4
+    },
+    {
+      "name": "Pajovë",
+      "pdfPage": 4
+    },
+    {
+      "name": "Karinë",
+      "pdfPage": 4
+    },
+    {
+      "name": "Përparim",
+      "pdfPage": 4
+    },
+    {
+      "name": "Gjocaj",
+      "pdfPage": 4
+    },
+    {
+      "name": "Shezë",
+      "pdfPage": 4
+    }
+  ],
+  "Gramsh": [
+    {
+      "name": "Gramsh",
+      "pdfPage": 4
+    },
+    {
+      "name": "Pishaj",
+      "pdfPage": 4
+    },
+    {
+      "name": "Kodovjat",
+      "pdfPage": 4
+    },
+    {
+      "name": "Kukur",
+      "pdfPage": 4
+    },
+    {
+      "name": "Kushovë",
+      "pdfPage": 4
+    },
+    {
+      "name": "Lenie",
+      "pdfPage": 4
+    },
+    {
+      "name": "Poroçan",
+      "pdfPage": 4
+    },
+    {
+      "name": "Skënderbegas",
+      "pdfPage": 4
+    },
+    {
+      "name": "Sult",
+      "pdfPage": 4
+    },
+    {
+      "name": "Tunjë",
+      "pdfPage": 4
+    }
+  ],
+  "Librazhd": [
+    {
+      "name": "Librazhd",
+      "pdfPage": 4
+    },
+    {
+      "name": "Qendër Librazhd",
+      "pdfPage": 4
+    },
+    {
+      "name": "Hotolisht",
+      "pdfPage": 4
+    },
+    {
+      "name": "Lunik",
+      "pdfPage": 4
+    },
+    {
+      "name": "Stëblevë",
+      "pdfPage": 4
+    },
+    {
+      "name": "Polis",
+      "pdfPage": 4
+    },
+    {
+      "name": "Orenjë",
+      "pdfPage": 4
+    }
+  ],
+  "Prrenjas": [
+    {
+      "name": "Prrenjas",
+      "pdfPage": 4
+    },
+    {
+      "name": "Qukës",
+      "pdfPage": 4
+    },
+    {
+      "name": "Rrajcë",
+      "pdfPage": 4
+    },
+    {
+      "name": "Stravaj",
+      "pdfPage": 4
+    }
+  ],
+  "Fier": [
+    {
+      "name": "Fier",
+      "pdfPage": 5
+    },
+    {
+      "name": "Cakran",
+      "pdfPage": 5
+    },
+    {
+      "name": "Mbrostar Ura",
+      "pdfPage": 5
+    },
+    {
+      "name": "Libofshë",
+      "pdfPage": 5
+    },
+    {
+      "name": "Qendër",
+      "pdfPage": 5
+    },
+    {
+      "name": "Dërmenas",
+      "pdfPage": 5
+    },
+    {
+      "name": "Topojë",
+      "pdfPage": 5
+    },
+    {
+      "name": "Levan",
+      "pdfPage": 5
+    },
+    {
+      "name": "Frakull",
+      "pdfPage": 5
+    },
+    {
+      "name": "Portëz",
+      "pdfPage": 5
+    }
+  ],
+  "Patos": [
+    {
+      "name": "Patos",
+      "pdfPage": 5
+    },
+    {
+      "name": "Zharëz",
+      "pdfPage": 5
+    },
+    {
+      "name": "Ruzhdie",
+      "pdfPage": 5
+    }
+  ],
+  "Roskovec": [
+    {
+      "name": "Roskovec",
+      "pdfPage": 5
+    },
+    {
+      "name": "Kuman",
+      "pdfPage": 5
+    },
+    {
+      "name": "Kurjan",
+      "pdfPage": 5
+    },
+    {
+      "name": "Strum",
+      "pdfPage": 5
+    }
+  ],
+  "Lushnje": [
+    {
+      "name": "Lushnjë",
+      "pdfPage": 5
+    },
+    {
+      "name": "Allkaj",
+      "pdfPage": 5
+    },
+    {
+      "name": "Bubullimë",
+      "pdfPage": 5
+    },
+    {
+      "name": "Hysgjokaj",
+      "pdfPage": 5
+    },
+    {
+      "name": "Golem",
+      "pdfPage": 5
+    },
+    {
+      "name": "Dushk",
+      "pdfPage": 5
+    },
+    {
+      "name": "Karbunarë",
+      "pdfPage": 5
+    },
+    {
+      "name": "Ballagat",
+      "pdfPage": 5
+    },
+    {
+      "name": "Fier Shegan",
+      "pdfPage": 5
+    },
+    {
+      "name": "Kolonjë",
+      "pdfPage": 5
+    },
+    {
+      "name": "Krutje",
+      "pdfPage": 5
+    }
+  ],
+  "Divjakë": [
+    {
+      "name": "Divjakë",
+      "pdfPage": 5
+    },
+    {
+      "name": "Tërbuf",
+      "pdfPage": 5
+    },
+    {
+      "name": "Grabjan",
+      "pdfPage": 5
+    },
+    {
+      "name": "Gradishtë",
+      "pdfPage": 5
+    },
+    {
+      "name": "Remas",
+      "pdfPage": 5
+    }
+  ],
+  "Mallakastër": [
+    {
+      "name": "Ballsh",
+      "pdfPage": 5
+    },
+    {
+      "name": "Qëndër Dukas",
+      "pdfPage": 5
+    },
+    {
+      "name": "Greshicë",
+      "pdfPage": 5
+    },
+    {
+      "name": "Aranitas",
+      "pdfPage": 5
+    },
+    {
+      "name": "Hekal",
+      "pdfPage": 5
+    },
+    {
+      "name": "Ngraçan",
+      "pdfPage": 5
+    },
+    {
+      "name": "Kutë",
+      "pdfPage": 5
+    },
+    {
+      "name": "Fratar",
+      "pdfPage": 5
+    },
+    {
+      "name": "Selitë",
+      "pdfPage": 5
+    }
+  ],
+  "Gjirokastër": [
+    {
+      "name": "Gjirokastër",
+      "pdfPage": 5
+    },
+    {
+      "name": "Cepo",
+      "pdfPage": 5
+    },
+    {
+      "name": "Lazarat",
+      "pdfPage": 5
+    },
+    {
+      "name": "Picar",
+      "pdfPage": 5
+    },
+    {
+      "name": "Lunxhëri",
+      "pdfPage": 6
+    },
+    {
+      "name": "Odrie",
+      "pdfPage": 6
+    },
+    {
+      "name": "Antigonë",
+      "pdfPage": 6
+    }
+  ],
+  "Libohovë": [
+    {
+      "name": "Libohovë",
+      "pdfPage": 6
+    },
+    {
+      "name": "Qëndër Libohovë",
+      "pdfPage": 6
+    },
+    {
+      "name": "Zagorie",
+      "pdfPage": 6
+    }
+  ],
+  "Tepelenë": [
+    {
+      "name": "Tepelenë",
+      "pdfPage": 6
+    },
+    {
+      "name": "Qendër Tepelenë",
+      "pdfPage": 6
+    },
+    {
+      "name": "Lopës",
+      "pdfPage": 6
+    },
+    {
+      "name": "Kurvelesh",
+      "pdfPage": 6
+    }
+  ],
+  "Memaliaj": [
+    {
+      "name": "Memaliaj",
+      "pdfPage": 6
+    },
+    {
+      "name": "Memaliaj Fshat",
+      "pdfPage": 6
+    },
+    {
+      "name": "Luftinjë",
+      "pdfPage": 6
+    },
+    {
+      "name": "Buz",
+      "pdfPage": 6
+    },
+    {
+      "name": "Krahës",
+      "pdfPage": 6
+    },
+    {
+      "name": "Qesarat",
+      "pdfPage": 6
+    }
+  ],
+  "Përmet": [
+    {
+      "name": "Përmet",
+      "pdfPage": 6
+    },
+    {
+      "name": "Çarçovë",
+      "pdfPage": 6
+    },
+    {
+      "name": "Frashër",
+      "pdfPage": 6
+    },
+    {
+      "name": "Petran",
+      "pdfPage": 6
+    },
+    {
+      "name": "Qendër Piskovë",
+      "pdfPage": 6
+    }
+  ],
+  "Këlcyrë": [
+    {
+      "name": "Këlcyrë",
+      "pdfPage": 6
+    },
+    {
+      "name": "Ballaban",
+      "pdfPage": 6
+    },
+    {
+      "name": "Sukë",
+      "pdfPage": 6
+    },
+    {
+      "name": "Dëshnicë",
+      "pdfPage": 6
+    }
+  ],
+  "Dropull": [
+    {
+      "name": "Dropull i Poshtëm",
+      "pdfPage": 6
+    },
+    {
+      "name": "Dropull i Sipërm",
+      "pdfPage": 6
+    },
+    {
+      "name": "Pogon",
+      "pdfPage": 6
+    }
+  ],
+  "Korçë": [
+    {
+      "name": "Korçë",
+      "pdfPage": 6
+    },
+    {
+      "name": "Qëndër Bulgarec",
+      "pdfPage": 6
+    },
+    {
+      "name": "Voskop",
+      "pdfPage": 6
+    },
+    {
+      "name": "Voskopojë",
+      "pdfPage": 6
+    },
+    {
+      "name": "Lekas",
+      "pdfPage": 6
+    },
+    {
+      "name": "Vithkuq",
+      "pdfPage": 6
+    },
+    {
+      "name": "Mollaj",
+      "pdfPage": 6
+    },
+    {
+      "name": "Drenovë",
+      "pdfPage": 6
+    }
+  ],
+  "Maliq": [
+    {
+      "name": "Maliq",
+      "pdfPage": 7
+    },
+    {
+      "name": "Libonik",
+      "pdfPage": 7
+    },
+    {
+      "name": "Gorë",
+      "pdfPage": 7
+    },
+    {
+      "name": "Moglicë",
+      "pdfPage": 7
+    },
+    {
+      "name": "Vreshtas",
+      "pdfPage": 7
+    },
+    {
+      "name": "Pirg",
+      "pdfPage": 7
+    },
+    {
+      "name": "Pojan",
+      "pdfPage": 7
+    }
+  ],
+  "Pustec": [
+    {
+      "name": "Pustec",
+      "pdfPage": 7
+    }
+  ],
+  "Kolonjë": [
+    {
+      "name": "Ersekë",
+      "pdfPage": 7
+    },
+    {
+      "name": "Qendër Ersekë",
+      "pdfPage": 7
+    },
+    {
+      "name": "Leskovik",
+      "pdfPage": 7
+    },
+    {
+      "name": "Qënder Leskovik",
+      "pdfPage": 7
+    },
+    {
+      "name": "Novoselë",
+      "pdfPage": 7
+    },
+    {
+      "name": "Barmash",
+      "pdfPage": 7
+    },
+    {
+      "name": "Mollas",
+      "pdfPage": 7
+    },
+    {
+      "name": "Çlirim",
+      "pdfPage": 7
+    }
+  ],
+  "Devoll": [
+    {
+      "name": "Bilisht",
+      "pdfPage": 7
+    },
+    {
+      "name": "Qendër Bilisht",
+      "pdfPage": 7
+    },
+    {
+      "name": "Hoçisht",
+      "pdfPage": 7
+    },
+    {
+      "name": "Progër",
+      "pdfPage": 7
+    },
+    {
+      "name": "Miras",
+      "pdfPage": 7
+    }
+  ],
+  "Pogradec": [
+    {
+      "name": "Pogradec",
+      "pdfPage": 7
+    },
+    {
+      "name": "Udenisht",
+      "pdfPage": 7
+    },
+    {
+      "name": "Buçimas",
+      "pdfPage": 7
+    },
+    {
+      "name": "Çërravë",
+      "pdfPage": 7
+    },
+    {
+      "name": "Dardhas",
+      "pdfPage": 7
+    },
+    {
+      "name": "Trebinjë",
+      "pdfPage": 7
+    },
+    {
+      "name": "Proptisht",
+      "pdfPage": 7
+    },
+    {
+      "name": "Velçan",
+      "pdfPage": 7
+    }
+  ],
+  "Kukës": [
+    {
+      "name": "Kukës",
+      "pdfPage": 7
+    },
+    {
+      "name": "Malzi",
+      "pdfPage": 7
+    },
+    {
+      "name": "Bicaj",
+      "pdfPage": 7
+    },
+    {
+      "name": "Ujmisht",
+      "pdfPage": 7
+    },
+    {
+      "name": "Tërthore",
+      "pdfPage": 7
+    },
+    {
+      "name": "Shtiqën",
+      "pdfPage": 7
+    },
+    {
+      "name": "Zapod",
+      "pdfPage": 7
+    },
+    {
+      "name": "Shishtavec",
+      "pdfPage": 7
+    },
+    {
+      "name": "Topojan",
+      "pdfPage": 7
+    },
+    {
+      "name": "Bushtricë",
+      "pdfPage": 7
+    },
+    {
+      "name": "Gryk-Çajë",
+      "pdfPage": 7
+    },
+    {
+      "name": "Kalis",
+      "pdfPage": 7
+    },
+    {
+      "name": "Surroj",
+      "pdfPage": 7
+    },
+    {
+      "name": "Arrën",
+      "pdfPage": 8
+    },
+    {
+      "name": "Kolsh",
+      "pdfPage": 8
+    }
+  ],
+  "Has": [
+    {
+      "name": "Krumë",
+      "pdfPage": 8
+    },
+    {
+      "name": "Fajza",
+      "pdfPage": 8
+    },
+    {
+      "name": "Gjinaj",
+      "pdfPage": 8
+    },
+    {
+      "name": "Golaj",
+      "pdfPage": 8
+    }
+  ],
+  "Tropojë": [
+    {
+      "name": "Bajram Curri",
+      "pdfPage": 8
+    },
+    {
+      "name": "Fierzë",
+      "pdfPage": 8
+    },
+    {
+      "name": "Lekbibaj",
+      "pdfPage": 8
+    },
+    {
+      "name": "Margegaj",
+      "pdfPage": 8
+    },
+    {
+      "name": "Llugaj",
+      "pdfPage": 8
+    },
+    {
+      "name": "Bujan",
+      "pdfPage": 8
+    },
+    {
+      "name": "Bytyç",
+      "pdfPage": 8
+    },
+    {
+      "name": "Tropojë",
+      "pdfPage": 8
+    }
+  ],
+  "Lezhë": [
+    {
+      "name": "Lezhë",
+      "pdfPage": 8
+    },
+    {
+      "name": "Shëngjin",
+      "pdfPage": 8
+    },
+    {
+      "name": "Zejmen",
+      "pdfPage": 8
+    },
+    {
+      "name": "Shënkoll",
+      "pdfPage": 8
+    },
+    {
+      "name": "Balldren",
+      "pdfPage": 8
+    },
+    {
+      "name": "Kallmet",
+      "pdfPage": 8
+    },
+    {
+      "name": "Blinisht",
+      "pdfPage": 8
+    },
+    {
+      "name": "Dajç",
+      "pdfPage": 8
+    },
+    {
+      "name": "Ungrej",
+      "pdfPage": 8
+    },
+    {
+      "name": "Kolsh",
+      "pdfPage": 8
+    }
+  ],
+  "Mirditë": [
+    {
+      "name": "Rrëshen",
+      "pdfPage": 8
+    },
+    {
+      "name": "Rubik",
+      "pdfPage": 8
+    },
+    {
+      "name": "Selitë",
+      "pdfPage": 8
+    },
+    {
+      "name": "Kthellë",
+      "pdfPage": 8
+    },
+    {
+      "name": "Fan",
+      "pdfPage": 8
+    },
+    {
+      "name": "Orosh",
+      "pdfPage": 8
+    },
+    {
+      "name": "Kaçinar",
+      "pdfPage": 8
+    }
+  ],
+  "Kurbin": [
+    {
+      "name": "Laç",
+      "pdfPage": 8
+    },
+    {
+      "name": "Mamurras",
+      "pdfPage": 8
+    },
+    {
+      "name": "Milot",
+      "pdfPage": 8
+    },
+    {
+      "name": "Fushë-Kuqe",
+      "pdfPage": 8
+    }
+  ],
+  "Malësi e Madhe": [
+    {
+      "name": "Koplik",
+      "pdfPage": 8
+    },
+    {
+      "name": "Gruemirë",
+      "pdfPage": 8
+    },
+    {
+      "name": "Kastrat",
+      "pdfPage": 8
+    },
+    {
+      "name": "Kelmend",
+      "pdfPage": 8
+    },
+    {
+      "name": "Qendër",
+      "pdfPage": 9
+    },
+    {
+      "name": "Shkrel",
+      "pdfPage": 9
+    }
+  ],
+  "Shkodër": [
+    {
+      "name": "Shkodër",
+      "pdfPage": 9
+    },
+    {
+      "name": "Ana e Malit",
+      "pdfPage": 9
+    },
+    {
+      "name": "Bërdicë",
+      "pdfPage": 9
+    },
+    {
+      "name": "Dajç",
+      "pdfPage": 9
+    },
+    {
+      "name": "Guri i Zi",
+      "pdfPage": 9
+    },
+    {
+      "name": "Postribë",
+      "pdfPage": 9
+    },
+    {
+      "name": "Pult",
+      "pdfPage": 9
+    },
+    {
+      "name": "Rrethinat",
+      "pdfPage": 9
+    },
+    {
+      "name": "Shalë",
+      "pdfPage": 9
+    },
+    {
+      "name": "Shosh",
+      "pdfPage": 9
+    },
+    {
+      "name": "Velipojë",
+      "pdfPage": 9
+    }
+  ],
+  "Vau -Dejës": [
+    {
+      "name": "Vau-Dejës",
+      "pdfPage": 9
+    },
+    {
+      "name": "Bushat",
+      "pdfPage": 9
+    },
+    {
+      "name": "Vig-Mnelë",
+      "pdfPage": 9
+    },
+    {
+      "name": "Hajmel",
+      "pdfPage": 9
+    },
+    {
+      "name": "Temal",
+      "pdfPage": 9
+    },
+    {
+      "name": "Shllak",
+      "pdfPage": 9
+    }
+  ],
+  "Pukë": [
+    {
+      "name": "Pukë",
+      "pdfPage": 9
+    },
+    {
+      "name": "Gjegjan",
+      "pdfPage": 9
+    },
+    {
+      "name": "Rrapë",
+      "pdfPage": 9
+    },
+    {
+      "name": "Qelëz",
+      "pdfPage": 9
+    },
+    {
+      "name": "Qerret",
+      "pdfPage": 9
+    }
+  ],
+  "Fushë-Arrëz": [
+    {
+      "name": "Fushë-Arrëz",
+      "pdfPage": 9
+    },
+    {
+      "name": "Fierzë",
+      "pdfPage": 9
+    },
+    {
+      "name": "Blerim",
+      "pdfPage": 9
+    },
+    {
+      "name": "Qafë-Mali",
+      "pdfPage": 9
+    },
+    {
+      "name": "Iballë",
+      "pdfPage": 9
+    }
+  ],
+  "Tiranë": [
+    {
+      "name": "Tiranë",
+      "pdfPage": 9
+    },
+    {
+      "name": "Petrelë",
+      "pdfPage": 9
+    },
+    {
+      "name": "Farkë",
+      "pdfPage": 9
+    },
+    {
+      "name": "Dajt",
+      "pdfPage": 9
+    },
+    {
+      "name": "Zall-Bastar",
+      "pdfPage": 9
+    },
+    {
+      "name": "Bërzhitë",
+      "pdfPage": 9
+    },
+    {
+      "name": "Krrabë",
+      "pdfPage": 9
+    },
+    {
+      "name": "Baldushk",
+      "pdfPage": 9
+    },
+    {
+      "name": "Shëngjergj",
+      "pdfPage": 9
+    },
+    {
+      "name": "Vaqarr",
+      "pdfPage": 9
+    },
+    {
+      "name": "Kashar",
+      "pdfPage": 9
+    },
+    {
+      "name": "Pezë",
+      "pdfPage": 9
+    },
+    {
+      "name": "Ndroq",
+      "pdfPage": 9
+    },
+    {
+      "name": "Zall-Herr",
+      "pdfPage": 10
+    }
+  ],
+  "Kamëz": [
+    {
+      "name": "Kamëz",
+      "pdfPage": 10
+    },
+    {
+      "name": "Paskuqan",
+      "pdfPage": 10
+    }
+  ],
+  "Vorë": [
+    {
+      "name": "Vorë",
+      "pdfPage": 10
+    },
+    {
+      "name": "Prezë",
+      "pdfPage": 10
+    },
+    {
+      "name": "Bërxullë",
+      "pdfPage": 10
+    }
+  ],
+  "Kavajë": [
+    {
+      "name": "Kavajë",
+      "pdfPage": 10
+    },
+    {
+      "name": "Synej",
+      "pdfPage": 10
+    },
+    {
+      "name": "Luz i Vogël",
+      "pdfPage": 10
+    },
+    {
+      "name": "Golem",
+      "pdfPage": 10
+    },
+    {
+      "name": "Helmas",
+      "pdfPage": 10
+    }
+  ],
+  "Rrogozhinë": [
+    {
+      "name": "Rrogozhinë",
+      "pdfPage": 10
+    },
+    {
+      "name": "Kryevidh",
+      "pdfPage": 10
+    },
+    {
+      "name": "Sinaballaj",
+      "pdfPage": 10
+    },
+    {
+      "name": "Lekaj",
+      "pdfPage": 10
+    },
+    {
+      "name": "Gosë",
+      "pdfPage": 10
+    }
+  ],
+  "Vlorë": [
+    {
+      "name": "Vlorë",
+      "pdfPage": 10
+    },
+    {
+      "name": "Orikum",
+      "pdfPage": 10
+    },
+    {
+      "name": "Qendër Vlorë",
+      "pdfPage": 10
+    },
+    {
+      "name": "Novoselë",
+      "pdfPage": 10
+    },
+    {
+      "name": "Shushicë",
+      "pdfPage": 10
+    }
+  ],
+  "Selenicë": [
+    {
+      "name": "Selenicë",
+      "pdfPage": 10
+    },
+    {
+      "name": "Armen",
+      "pdfPage": 10
+    },
+    {
+      "name": "Vllahinë",
+      "pdfPage": 10
+    },
+    {
+      "name": "Kotë",
+      "pdfPage": 10
+    },
+    {
+      "name": "Sevaster",
+      "pdfPage": 10
+    },
+    {
+      "name": "Brataj",
+      "pdfPage": 10
+    }
+  ],
+  "Himarë": [
+    {
+      "name": "Himarë",
+      "pdfPage": 10
+    },
+    {
+      "name": "Lukovë",
+      "pdfPage": 10
+    },
+    {
+      "name": "Horë - Vranisht",
+      "pdfPage": 10
+    }
+  ],
+  "Sarandë": [
+    {
+      "name": "Sarandë",
+      "pdfPage": 10
+    },
+    {
+      "name": "Ksamil",
+      "pdfPage": 10
+    }
+  ],
+  "Konispol": [
+    {
+      "name": "Konispol",
+      "pdfPage": 10
+    },
+    {
+      "name": "Xarrë",
+      "pdfPage": 10
+    },
+    {
+      "name": "Markat",
+      "pdfPage": 10
+    }
+  ],
+  "Finiq": [
+    {
+      "name": "Livadhja",
+      "pdfPage": 10
+    },
+    {
+      "name": "Dhivër",
+      "pdfPage": 10
+    },
+    {
+      "name": "Aliko",
+      "pdfPage": 10
+    },
+    {
+      "name": "Finiq",
+      "pdfPage": 10
+    },
+    {
+      "name": "Mesopotam",
+      "pdfPage": 10
+    }
+  ],
+  "Delvinë": [
+    {
+      "name": "Delvinë",
+      "pdfPage": 10
+    },
+    {
+      "name": "Vergo",
+      "pdfPage": 10
+    }
+  ]
+}

@@ -1,0 +1,754 @@
+{
+  "municipalities": {
+    "1": {
+      "connected": 11519,
+      "households": 16127,
+      "sourceUrl": "https://www.instat.gov.al/media/225iiyv2/cens-2023-berati.pdf#page=102",
+      "denominatorUrl": "https://www.instat.gov.al/media/225iiyv2/cens-2023-berati.pdf#page=119"
+    },
+    "3": {
+      "connected": 6122,
+      "households": 8224,
+      "sourceUrl": "https://www.instat.gov.al/media/225iiyv2/cens-2023-berati.pdf#page=102",
+      "denominatorUrl": "https://www.instat.gov.al/media/225iiyv2/cens-2023-berati.pdf#page=119"
+    },
+    "5": {
+      "connected": 1257,
+      "households": 2381,
+      "sourceUrl": "https://www.instat.gov.al/media/225iiyv2/cens-2023-berati.pdf#page=102",
+      "denominatorUrl": "https://www.instat.gov.al/media/225iiyv2/cens-2023-berati.pdf#page=119"
+    },
+    "4": {
+      "connected": 795,
+      "households": 2875,
+      "sourceUrl": "https://www.instat.gov.al/media/225iiyv2/cens-2023-berati.pdf#page=102",
+      "denominatorUrl": "https://www.instat.gov.al/media/225iiyv2/cens-2023-berati.pdf#page=120"
+    },
+    "2": {
+      "connected": 5341,
+      "households": 6673,
+      "sourceUrl": "https://www.instat.gov.al/media/225iiyv2/cens-2023-berati.pdf#page=102",
+      "denominatorUrl": "https://www.instat.gov.al/media/225iiyv2/cens-2023-berati.pdf#page=120"
+    },
+    "7": {
+      "connected": 4729,
+      "households": 5814,
+      "sourceUrl": "https://www.instat.gov.al/media/qgbnn0iy/cens-2023-dibra.pdf#page=102",
+      "denominatorUrl": "https://www.instat.gov.al/media/qgbnn0iy/cens-2023-dibra.pdf#page=119"
+    },
+    "6": {
+      "connected": 8899,
+      "households": 10455,
+      "sourceUrl": "https://www.instat.gov.al/media/qgbnn0iy/cens-2023-dibra.pdf#page=102",
+      "denominatorUrl": "https://www.instat.gov.al/media/qgbnn0iy/cens-2023-dibra.pdf#page=119"
+    },
+    "9": {
+      "connected": 2132,
+      "households": 3279,
+      "sourceUrl": "https://www.instat.gov.al/media/qgbnn0iy/cens-2023-dibra.pdf#page=102",
+      "denominatorUrl": "https://www.instat.gov.al/media/qgbnn0iy/cens-2023-dibra.pdf#page=120"
+    },
+    "8": {
+      "connected": 3766,
+      "households": 5580,
+      "sourceUrl": "https://www.instat.gov.al/media/qgbnn0iy/cens-2023-dibra.pdf#page=102",
+      "denominatorUrl": "https://www.instat.gov.al/media/qgbnn0iy/cens-2023-dibra.pdf#page=120"
+    },
+    "10": {
+      "connected": 37318,
+      "households": 48413,
+      "sourceUrl": "https://www.instat.gov.al/media/dlpbqp4m/cens-2023-durresi.pdf#page=102",
+      "denominatorUrl": "https://www.instat.gov.al/media/dlpbqp4m/cens-2023-durresi.pdf#page=119"
+    },
+    "12": {
+      "connected": 9059,
+      "households": 13882,
+      "sourceUrl": "https://www.instat.gov.al/media/dlpbqp4m/cens-2023-durresi.pdf#page=102",
+      "denominatorUrl": "https://www.instat.gov.al/media/dlpbqp4m/cens-2023-durresi.pdf#page=119"
+    },
+    "11": {
+      "connected": 4531,
+      "households": 6350,
+      "sourceUrl": "https://www.instat.gov.al/media/dlpbqp4m/cens-2023-durresi.pdf#page=102",
+      "denominatorUrl": "https://www.instat.gov.al/media/dlpbqp4m/cens-2023-durresi.pdf#page=120"
+    },
+    "15": {
+      "connected": 3754,
+      "households": 4439,
+      "sourceUrl": "https://www.instat.gov.al/media/lgfdceha/cens-2023-elbasani.pdf#page=103",
+      "denominatorUrl": "https://www.instat.gov.al/media/lgfdceha/cens-2023-elbasani.pdf#page=121"
+    },
+    "14": {
+      "connected": 5198,
+      "households": 6458,
+      "sourceUrl": "https://www.instat.gov.al/media/lgfdceha/cens-2023-elbasani.pdf#page=103",
+      "denominatorUrl": "https://www.instat.gov.al/media/lgfdceha/cens-2023-elbasani.pdf#page=121"
+    },
+    "13": {
+      "connected": 28045,
+      "households": 36353,
+      "sourceUrl": "https://www.instat.gov.al/media/lgfdceha/cens-2023-elbasani.pdf#page=103",
+      "denominatorUrl": "https://www.instat.gov.al/media/lgfdceha/cens-2023-elbasani.pdf#page=121"
+    },
+    "17": {
+      "connected": 2407,
+      "households": 5290,
+      "sourceUrl": "https://www.instat.gov.al/media/lgfdceha/cens-2023-elbasani.pdf#page=103",
+      "denominatorUrl": "https://www.instat.gov.al/media/lgfdceha/cens-2023-elbasani.pdf#page=122"
+    },
+    "18": {
+      "connected": 4897,
+      "households": 6936,
+      "sourceUrl": "https://www.instat.gov.al/media/lgfdceha/cens-2023-elbasani.pdf#page=103",
+      "denominatorUrl": "https://www.instat.gov.al/media/lgfdceha/cens-2023-elbasani.pdf#page=122"
+    },
+    "16": {
+      "connected": 4266,
+      "households": 5128,
+      "sourceUrl": "https://www.instat.gov.al/media/lgfdceha/cens-2023-elbasani.pdf#page=103",
+      "denominatorUrl": "https://www.instat.gov.al/media/lgfdceha/cens-2023-elbasani.pdf#page=122"
+    },
+    "19": {
+      "connected": 3740,
+      "households": 5562,
+      "sourceUrl": "https://www.instat.gov.al/media/lgfdceha/cens-2023-elbasani.pdf#page=103",
+      "denominatorUrl": "https://www.instat.gov.al/media/lgfdceha/cens-2023-elbasani.pdf#page=122"
+    },
+    "24": {
+      "connected": 6600,
+      "households": 8049,
+      "sourceUrl": "https://www.instat.gov.al/media/bzxpmqrq/cens-2023-fieri.pdf#page=102",
+      "denominatorUrl": "https://www.instat.gov.al/media/bzxpmqrq/cens-2023-fieri.pdf#page=119"
+    },
+    "20": {
+      "connected": 25691,
+      "households": 34961,
+      "sourceUrl": "https://www.instat.gov.al/media/bzxpmqrq/cens-2023-fieri.pdf#page=102",
+      "denominatorUrl": "https://www.instat.gov.al/media/bzxpmqrq/cens-2023-fieri.pdf#page=119"
+    },
+    "21": {
+      "connected": 17205,
+      "households": 21603,
+      "sourceUrl": "https://www.instat.gov.al/media/bzxpmqrq/cens-2023-fieri.pdf#page=102",
+      "denominatorUrl": "https://www.instat.gov.al/media/bzxpmqrq/cens-2023-fieri.pdf#page=119"
+    },
+    "25": {
+      "connected": 3120,
+      "households": 5439,
+      "sourceUrl": "https://www.instat.gov.al/media/bzxpmqrq/cens-2023-fieri.pdf#page=102",
+      "denominatorUrl": "https://www.instat.gov.al/media/bzxpmqrq/cens-2023-fieri.pdf#page=120"
+    },
+    "22": {
+      "connected": 4541,
+      "households": 6244,
+      "sourceUrl": "https://www.instat.gov.al/media/bzxpmqrq/cens-2023-fieri.pdf#page=102",
+      "denominatorUrl": "https://www.instat.gov.al/media/bzxpmqrq/cens-2023-fieri.pdf#page=120"
+    },
+    "23": {
+      "connected": 3872,
+      "households": 5121,
+      "sourceUrl": "https://www.instat.gov.al/media/bzxpmqrq/cens-2023-fieri.pdf#page=102",
+      "denominatorUrl": "https://www.instat.gov.al/media/bzxpmqrq/cens-2023-fieri.pdf#page=120"
+    },
+    "32": {
+      "connected": 871,
+      "households": 2932,
+      "sourceUrl": "https://www.instat.gov.al/media/3gujdxaq/cens-2023-gjirokastra.pdf#page=103",
+      "denominatorUrl": "https://www.instat.gov.al/media/3gujdxaq/cens-2023-gjirokastra.pdf#page=121"
+    },
+    "26": {
+      "connected": 5483,
+      "households": 8102,
+      "sourceUrl": "https://www.instat.gov.al/media/3gujdxaq/cens-2023-gjirokastra.pdf#page=103",
+      "denominatorUrl": "https://www.instat.gov.al/media/3gujdxaq/cens-2023-gjirokastra.pdf#page=121"
+    },
+    "29": {
+      "connected": 693,
+      "households": 1598,
+      "sourceUrl": "https://www.instat.gov.al/media/3gujdxaq/cens-2023-gjirokastra.pdf#page=103",
+      "denominatorUrl": "https://www.instat.gov.al/media/3gujdxaq/cens-2023-gjirokastra.pdf#page=121"
+    },
+    "27": {
+      "connected": 588,
+      "households": 1009,
+      "sourceUrl": "https://www.instat.gov.al/media/3gujdxaq/cens-2023-gjirokastra.pdf#page=103",
+      "denominatorUrl": "https://www.instat.gov.al/media/3gujdxaq/cens-2023-gjirokastra.pdf#page=122"
+    },
+    "31": {
+      "connected": 703,
+      "households": 2466,
+      "sourceUrl": "https://www.instat.gov.al/media/3gujdxaq/cens-2023-gjirokastra.pdf#page=103",
+      "denominatorUrl": "https://www.instat.gov.al/media/3gujdxaq/cens-2023-gjirokastra.pdf#page=122"
+    },
+    "28": {
+      "connected": 1755,
+      "households": 3177,
+      "sourceUrl": "https://www.instat.gov.al/media/3gujdxaq/cens-2023-gjirokastra.pdf#page=103",
+      "denominatorUrl": "https://www.instat.gov.al/media/3gujdxaq/cens-2023-gjirokastra.pdf#page=122"
+    },
+    "30": {
+      "connected": 1269,
+      "households": 2475,
+      "sourceUrl": "https://www.instat.gov.al/media/3gujdxaq/cens-2023-gjirokastra.pdf#page=103",
+      "denominatorUrl": "https://www.instat.gov.al/media/3gujdxaq/cens-2023-gjirokastra.pdf#page=122"
+    },
+    "38": {
+      "connected": 5208,
+      "households": 6583,
+      "sourceUrl": "https://www.instat.gov.al/media/hm3clxly/cens-2023-korca.pdf#page=102",
+      "denominatorUrl": "https://www.instat.gov.al/media/hm3clxly/cens-2023-korca.pdf#page=119"
+    },
+    "37": {
+      "connected": 1485,
+      "households": 2827,
+      "sourceUrl": "https://www.instat.gov.al/media/hm3clxly/cens-2023-korca.pdf#page=102",
+      "denominatorUrl": "https://www.instat.gov.al/media/hm3clxly/cens-2023-korca.pdf#page=119"
+    },
+    "33": {
+      "connected": 17144,
+      "households": 21427,
+      "sourceUrl": "https://www.instat.gov.al/media/hm3clxly/cens-2023-korca.pdf#page=102",
+      "denominatorUrl": "https://www.instat.gov.al/media/hm3clxly/cens-2023-korca.pdf#page=119"
+    },
+    "35": {
+      "connected": 7233,
+      "households": 9623,
+      "sourceUrl": "https://www.instat.gov.al/media/hm3clxly/cens-2023-korca.pdf#page=102",
+      "denominatorUrl": "https://www.instat.gov.al/media/hm3clxly/cens-2023-korca.pdf#page=120"
+    },
+    "34": {
+      "connected": 10468,
+      "households": 14691,
+      "sourceUrl": "https://www.instat.gov.al/media/hm3clxly/cens-2023-korca.pdf#page=102",
+      "denominatorUrl": "https://www.instat.gov.al/media/hm3clxly/cens-2023-korca.pdf#page=120"
+    },
+    "36": {
+      "connected": 375,
+      "households": 728,
+      "sourceUrl": "https://www.instat.gov.al/media/hm3clxly/cens-2023-korca.pdf#page=102",
+      "denominatorUrl": "https://www.instat.gov.al/media/hm3clxly/cens-2023-korca.pdf#page=120"
+    },
+    "41": {
+      "connected": 2469,
+      "households": 2830,
+      "sourceUrl": "https://www.instat.gov.al/media/zlchcerr/cens-2023-kukesi.pdf#page=102",
+      "denominatorUrl": "https://www.instat.gov.al/media/zlchcerr/cens-2023-kukesi.pdf#page=119"
+    },
+    "39": {
+      "connected": 6964,
+      "households": 9134,
+      "sourceUrl": "https://www.instat.gov.al/media/zlchcerr/cens-2023-kukesi.pdf#page=102",
+      "denominatorUrl": "https://www.instat.gov.al/media/zlchcerr/cens-2023-kukesi.pdf#page=119"
+    },
+    "40": {
+      "connected": 2452,
+      "households": 4081,
+      "sourceUrl": "https://www.instat.gov.al/media/zlchcerr/cens-2023-kukesi.pdf#page=102",
+      "denominatorUrl": "https://www.instat.gov.al/media/zlchcerr/cens-2023-kukesi.pdf#page=120"
+    },
+    "44": {
+      "connected": 7002,
+      "households": 10145,
+      "sourceUrl": "https://www.instat.gov.al/media/o5dj0c2j/cens-2023-lezha.pdf#page=102",
+      "denominatorUrl": "https://www.instat.gov.al/media/o5dj0c2j/cens-2023-lezha.pdf#page=119"
+    },
+    "42": {
+      "connected": 12223,
+      "households": 16031,
+      "sourceUrl": "https://www.instat.gov.al/media/o5dj0c2j/cens-2023-lezha.pdf#page=102",
+      "denominatorUrl": "https://www.instat.gov.al/media/o5dj0c2j/cens-2023-lezha.pdf#page=119"
+    },
+    "43": {
+      "connected": 2260,
+      "households": 4397,
+      "sourceUrl": "https://www.instat.gov.al/media/o5dj0c2j/cens-2023-lezha.pdf#page=102",
+      "denominatorUrl": "https://www.instat.gov.al/media/o5dj0c2j/cens-2023-lezha.pdf#page=120"
+    },
+    "49": {
+      "connected": 608,
+      "households": 1302,
+      "sourceUrl": "https://www.instat.gov.al/media/t2ymsvam/cens-2023-shkodra.pdf#page=102",
+      "denominatorUrl": "https://www.instat.gov.al/media/t2ymsvam/cens-2023-shkodra.pdf#page=119"
+    },
+    "47": {
+      "connected": 5466,
+      "households": 6510,
+      "sourceUrl": "https://www.instat.gov.al/media/t2ymsvam/cens-2023-shkodra.pdf#page=102",
+      "denominatorUrl": "https://www.instat.gov.al/media/t2ymsvam/cens-2023-shkodra.pdf#page=119"
+    },
+    "48": {
+      "connected": 988,
+      "households": 1892,
+      "sourceUrl": "https://www.instat.gov.al/media/t2ymsvam/cens-2023-shkodra.pdf#page=102",
+      "denominatorUrl": "https://www.instat.gov.al/media/t2ymsvam/cens-2023-shkodra.pdf#page=119"
+    },
+    "45": {
+      "connected": 25969,
+      "households": 33267,
+      "sourceUrl": "https://www.instat.gov.al/media/t2ymsvam/cens-2023-shkodra.pdf#page=102",
+      "denominatorUrl": "https://www.instat.gov.al/media/t2ymsvam/cens-2023-shkodra.pdf#page=120"
+    },
+    "46": {
+      "connected": 4386,
+      "households": 5708,
+      "sourceUrl": "https://www.instat.gov.al/media/t2ymsvam/cens-2023-shkodra.pdf#page=102",
+      "denominatorUrl": "https://www.instat.gov.al/media/t2ymsvam/cens-2023-shkodra.pdf#page=120"
+    },
+    "51": {
+      "connected": 22085,
+      "households": 26045,
+      "sourceUrl": "https://www.instat.gov.al/media/asud245y/cens-2023-tirana.pdf#page=102",
+      "denominatorUrl": "https://www.instat.gov.al/media/asud245y/cens-2023-tirana.pdf#page=119"
+    },
+    "53": {
+      "connected": 6555,
+      "households": 9816,
+      "sourceUrl": "https://www.instat.gov.al/media/asud245y/cens-2023-tirana.pdf#page=102",
+      "denominatorUrl": "https://www.instat.gov.al/media/asud245y/cens-2023-tirana.pdf#page=119"
+    },
+    "54": {
+      "connected": 2798,
+      "households": 4342,
+      "sourceUrl": "https://www.instat.gov.al/media/asud245y/cens-2023-tirana.pdf#page=102",
+      "denominatorUrl": "https://www.instat.gov.al/media/asud245y/cens-2023-tirana.pdf#page=119"
+    },
+    "50": {
+      "connected": 161021,
+      "households": 201399,
+      "sourceUrl": "https://www.instat.gov.al/media/asud245y/cens-2023-tirana.pdf#page=102",
+      "denominatorUrl": "https://www.instat.gov.al/media/asud245y/cens-2023-tirana.pdf#page=120"
+    },
+    "52": {
+      "connected": 4484,
+      "households": 5864,
+      "sourceUrl": "https://www.instat.gov.al/media/asud245y/cens-2023-tirana.pdf#page=102",
+      "denominatorUrl": "https://www.instat.gov.al/media/asud245y/cens-2023-tirana.pdf#page=120"
+    },
+    "59": {
+      "connected": 1506,
+      "households": 2192,
+      "sourceUrl": "https://www.instat.gov.al/media/jrsa5pij/cens-2023-vlora.pdf#page=103",
+      "denominatorUrl": "https://www.instat.gov.al/media/jrsa5pij/cens-2023-vlora.pdf#page=121"
+    },
+    "56": {
+      "connected": 1477,
+      "households": 3320,
+      "sourceUrl": "https://www.instat.gov.al/media/jrsa5pij/cens-2023-vlora.pdf#page=103",
+      "denominatorUrl": "https://www.instat.gov.al/media/jrsa5pij/cens-2023-vlora.pdf#page=121"
+    },
+    "58": {
+      "connected": 914,
+      "households": 1745,
+      "sourceUrl": "https://www.instat.gov.al/media/jrsa5pij/cens-2023-vlora.pdf#page=103",
+      "denominatorUrl": "https://www.instat.gov.al/media/jrsa5pij/cens-2023-vlora.pdf#page=121"
+    },
+    "60": {
+      "connected": 1379,
+      "households": 4290,
+      "sourceUrl": "https://www.instat.gov.al/media/jrsa5pij/cens-2023-vlora.pdf#page=103",
+      "denominatorUrl": "https://www.instat.gov.al/media/jrsa5pij/cens-2023-vlora.pdf#page=121"
+    },
+    "57": {
+      "connected": 6299,
+      "households": 8040,
+      "sourceUrl": "https://www.instat.gov.al/media/jrsa5pij/cens-2023-vlora.pdf#page=103",
+      "denominatorUrl": "https://www.instat.gov.al/media/jrsa5pij/cens-2023-vlora.pdf#page=122"
+    },
+    "61": {
+      "connected": 1038,
+      "households": 3563,
+      "sourceUrl": "https://www.instat.gov.al/media/jrsa5pij/cens-2023-vlora.pdf#page=103",
+      "denominatorUrl": "https://www.instat.gov.al/media/jrsa5pij/cens-2023-vlora.pdf#page=122"
+    },
+    "55": {
+      "connected": 20854,
+      "households": 30763,
+      "sourceUrl": "https://www.instat.gov.al/media/jrsa5pij/cens-2023-vlora.pdf#page=103",
+      "denominatorUrl": "https://www.instat.gov.al/media/jrsa5pij/cens-2023-vlora.pdf#page=122"
+    },
+    "XK-01": {
+      "connected": 5804,
+      "households": 5909,
+      "sourceUrl": "https://askdata.rks-gov.net/pxweb/en/ASKdata/ASKdata__Census%20population__Qasja%20n%C3%AB%20ICT/tik02census.px/"
+    },
+    "XK-02": {
+      "connected": 18164,
+      "households": 18538,
+      "sourceUrl": "https://askdata.rks-gov.net/pxweb/en/ASKdata/ASKdata__Census%20population__Qasja%20n%C3%AB%20ICT/tik02census.px/"
+    },
+    "XK-03": {
+      "connected": 9683,
+      "households": 9878,
+      "sourceUrl": "https://askdata.rks-gov.net/pxweb/en/ASKdata/ASKdata__Census%20population__Qasja%20n%C3%AB%20ICT/tik02census.px/"
+    },
+    "XK-04": {
+      "connected": 19464,
+      "households": 19897,
+      "sourceUrl": "https://askdata.rks-gov.net/pxweb/en/ASKdata/ASKdata__Census%20population__Qasja%20n%C3%AB%20ICT/tik02census.px/"
+    },
+    "XK-05": {
+      "connected": 6754,
+      "households": 7132,
+      "sourceUrl": "https://askdata.rks-gov.net/pxweb/en/ASKdata/ASKdata__Census%20population__Qasja%20n%C3%AB%20ICT/tik02census.px/"
+    },
+    "XK-06": {
+      "connected": 7284,
+      "households": 7591,
+      "sourceUrl": "https://askdata.rks-gov.net/pxweb/en/ASKdata/ASKdata__Census%20population__Qasja%20n%C3%AB%20ICT/tik02census.px/"
+    },
+    "XK-07": {
+      "connected": 5799,
+      "households": 5908,
+      "sourceUrl": "https://askdata.rks-gov.net/pxweb/en/ASKdata/ASKdata__Census%20population__Qasja%20n%C3%AB%20ICT/tik02census.px/"
+    },
+    "XK-08": {
+      "connected": 6400,
+      "households": 6753,
+      "sourceUrl": "https://askdata.rks-gov.net/pxweb/en/ASKdata/ASKdata__Census%20population__Qasja%20n%C3%AB%20ICT/tik02census.px/"
+    },
+    "XK-09": {
+      "connected": 15713,
+      "households": 16085,
+      "sourceUrl": "https://askdata.rks-gov.net/pxweb/en/ASKdata/ASKdata__Census%20population__Qasja%20n%C3%AB%20ICT/tik02census.px/"
+    },
+    "XK-10": {
+      "connected": 5601,
+      "households": 5940,
+      "sourceUrl": "https://askdata.rks-gov.net/pxweb/en/ASKdata/ASKdata__Census%20population__Qasja%20n%C3%AB%20ICT/tik02census.px/"
+    },
+    "XK-11": {
+      "connected": 14999,
+      "households": 15337,
+      "sourceUrl": "https://askdata.rks-gov.net/pxweb/en/ASKdata/ASKdata__Census%20population__Qasja%20n%C3%AB%20ICT/tik02census.px/"
+    },
+    "XK-12": {
+      "connected": 578,
+      "households": 1185,
+      "sourceUrl": "https://askdata.rks-gov.net/pxweb/en/ASKdata/ASKdata__Census%20population__Qasja%20n%C3%AB%20ICT/tik02census.px/"
+    },
+    "XK-13": {
+      "connected": 11859,
+      "households": 12142,
+      "sourceUrl": "https://askdata.rks-gov.net/pxweb/en/ASKdata/ASKdata__Census%20population__Qasja%20n%C3%AB%20ICT/tik02census.px/"
+    },
+    "XK-14": {
+      "connected": 977,
+      "households": 1038,
+      "sourceUrl": "https://askdata.rks-gov.net/pxweb/en/ASKdata/ASKdata__Census%20population__Qasja%20n%C3%AB%20ICT/tik02census.px/"
+    },
+    "XK-15": {
+      "connected": 4700,
+      "households": 4962,
+      "sourceUrl": "https://askdata.rks-gov.net/pxweb/en/ASKdata/ASKdata__Census%20population__Qasja%20n%C3%AB%20ICT/tik02census.px/"
+    },
+    "XK-16": {
+      "connected": 8967,
+      "households": 9180,
+      "sourceUrl": "https://askdata.rks-gov.net/pxweb/en/ASKdata/ASKdata__Census%20population__Qasja%20n%C3%AB%20ICT/tik02census.px/"
+    },
+    "XK-17": {
+      "connected": 19178,
+      "households": 19639,
+      "sourceUrl": "https://askdata.rks-gov.net/pxweb/en/ASKdata/ASKdata__Census%20population__Qasja%20n%C3%AB%20ICT/tik02census.px/"
+    },
+    "XK-18": {
+      "connected": 14551,
+      "households": 14851,
+      "sourceUrl": "https://askdata.rks-gov.net/pxweb/en/ASKdata/ASKdata__Census%20population__Qasja%20n%C3%AB%20ICT/tik02census.px/"
+    },
+    "XK-19": {
+      "connected": 57670,
+      "households": 58710,
+      "sourceUrl": "https://askdata.rks-gov.net/pxweb/en/ASKdata/ASKdata__Census%20population__Qasja%20n%C3%AB%20ICT/tik02census.px/"
+    },
+    "XK-20": {
+      "connected": 31971,
+      "households": 32882,
+      "sourceUrl": "https://askdata.rks-gov.net/pxweb/en/ASKdata/ASKdata__Census%20population__Qasja%20n%C3%AB%20ICT/tik02census.px/"
+    },
+    "XK-21": {
+      "connected": 8205,
+      "households": 8438,
+      "sourceUrl": "https://askdata.rks-gov.net/pxweb/en/ASKdata/ASKdata__Census%20population__Qasja%20n%C3%AB%20ICT/tik02census.px/"
+    },
+    "XK-22": {
+      "connected": 4766,
+      "households": 4842,
+      "sourceUrl": "https://askdata.rks-gov.net/pxweb/en/ASKdata/ASKdata__Census%20population__Qasja%20n%C3%AB%20ICT/tik02census.px/"
+    },
+    "XK-23": {
+      "connected": 2361,
+      "households": 3004,
+      "sourceUrl": "https://askdata.rks-gov.net/pxweb/en/ASKdata/ASKdata__Census%20population__Qasja%20n%C3%AB%20ICT/tik02census.px/"
+    },
+    "XK-24": {
+      "connected": 10932,
+      "households": 11233,
+      "sourceUrl": "https://askdata.rks-gov.net/pxweb/en/ASKdata/ASKdata__Census%20population__Qasja%20n%C3%AB%20ICT/tik02census.px/"
+    },
+    "XK-25": {
+      "connected": 23888,
+      "households": 24325,
+      "sourceUrl": "https://askdata.rks-gov.net/pxweb/en/ASKdata/ASKdata__Census%20population__Qasja%20n%C3%AB%20ICT/tik02census.px/"
+    },
+    "XK-26": {
+      "connected": 7740,
+      "households": 7891,
+      "sourceUrl": "https://askdata.rks-gov.net/pxweb/en/ASKdata/ASKdata__Census%20population__Qasja%20n%C3%AB%20ICT/tik02census.px/"
+    },
+    "XK-27": {
+      "connected": 13497,
+      "households": 13864,
+      "sourceUrl": "https://askdata.rks-gov.net/pxweb/en/ASKdata/ASKdata__Census%20population__Qasja%20n%C3%AB%20ICT/tik02census.px/"
+    },
+    "XK-28": {
+      "connected": 183,
+      "households": 191,
+      "sourceUrl": "https://askdata.rks-gov.net/pxweb/en/ASKdata/ASKdata__Census%20population__Qasja%20n%C3%AB%20ICT/tik02census.px/"
+    },
+    "XK-29": {
+      "connected": 99,
+      "households": 105,
+      "sourceUrl": "https://askdata.rks-gov.net/pxweb/en/ASKdata/ASKdata__Census%20population__Qasja%20n%C3%AB%20ICT/tik02census.px/"
+    },
+    "XK-30": {
+      "connected": 8204,
+      "households": 8563,
+      "sourceUrl": "https://askdata.rks-gov.net/pxweb/en/ASKdata/ASKdata__Census%20population__Qasja%20n%C3%AB%20ICT/tik02census.px/"
+    },
+    "XK-31": {
+      "connected": 881,
+      "households": 895,
+      "sourceUrl": "https://askdata.rks-gov.net/pxweb/en/ASKdata/ASKdata__Census%20population__Qasja%20n%C3%AB%20ICT/tik02census.px/"
+    },
+    "XK-32": {
+      "connected": 859,
+      "households": 871,
+      "sourceUrl": "https://askdata.rks-gov.net/pxweb/en/ASKdata/ASKdata__Census%20population__Qasja%20n%C3%AB%20ICT/tik02census.px/"
+    },
+    "XK-33": {
+      "connected": 1698,
+      "households": 1742,
+      "sourceUrl": "https://askdata.rks-gov.net/pxweb/en/ASKdata/ASKdata__Census%20population__Qasja%20n%C3%AB%20ICT/tik02census.px/"
+    },
+    "XK-34": {
+      "connected": 3789,
+      "households": 4083,
+      "sourceUrl": "https://askdata.rks-gov.net/pxweb/en/ASKdata/ASKdata__Census%20population__Qasja%20n%C3%AB%20ICT/tik02census.px/"
+    },
+    "XK-35": {
+      "connected": 569,
+      "households": 659,
+      "sourceUrl": "https://askdata.rks-gov.net/pxweb/en/ASKdata/ASKdata__Census%20population__Qasja%20n%C3%AB%20ICT/tik02census.px/"
+    },
+    "XK-36": {
+      "connected": 782,
+      "households": 930,
+      "sourceUrl": "https://askdata.rks-gov.net/pxweb/en/ASKdata/ASKdata__Census%20population__Qasja%20n%C3%AB%20ICT/tik02census.px/"
+    },
+    "XK-37": {
+      "connected": 594,
+      "households": 667,
+      "sourceUrl": "https://askdata.rks-gov.net/pxweb/en/ASKdata/ASKdata__Census%20population__Qasja%20n%C3%AB%20ICT/tik02census.px/"
+    },
+    "XK-38": {
+      "connected": 685,
+      "households": 735,
+      "sourceUrl": "https://askdata.rks-gov.net/pxweb/en/ASKdata/ASKdata__Census%20population__Qasja%20n%C3%AB%20ICT/tik02census.px/"
+    }
+  },
+  "sources": [
+    {
+      "id": "instat_household_internet",
+      "title": "Census 2023 · Physical household internet connection",
+      "publisher": "INSTAT – Institute of Statistics",
+      "vintage": "18 September 2023",
+      "homepage": "https://www.instat.gov.al/en/themes/censuses/census-of-population-and-housing/publications/2023/main-results-of-the-population-and-housing-census-2023",
+      "files": [
+        {
+          "file": "cens-2023-berati.pdf",
+          "url": "https://www.instat.gov.al/media/225iiyv2/cens-2023-berati.pdf#page=102",
+          "sha256": "991dd8f6a80ea43e3e01b463a989834b86af32dbdd66efff15516ae6f2ce369a",
+          "bytes": 12420253,
+          "retrieved": "2026-12-01",
+          "table": "2.18",
+          "denominatorPages": [
+            119,
+            120
+          ]
+        },
+        {
+          "file": "cens-2023-dibra.pdf",
+          "url": "https://www.instat.gov.al/media/qgbnn0iy/cens-2023-dibra.pdf#page=102",
+          "sha256": "1bc860ff5bc53f497982da74017b75c783290a28f498e53c51b6025f835edd5e",
+          "bytes": 6918557,
+          "retrieved": "2026-12-01",
+          "table": "2.18",
+          "denominatorPages": [
+            119,
+            120
+          ]
+        },
+        {
+          "file": "cens-2023-durresi.pdf",
+          "url": "https://www.instat.gov.al/media/dlpbqp4m/cens-2023-durresi.pdf#page=102",
+          "sha256": "c57841fbeb4dbf0310ce4e02cd99ad7a72a138b1177abf80e3bcc3e88f250a93",
+          "bytes": 6872277,
+          "retrieved": "2026-12-01",
+          "table": "2.18",
+          "denominatorPages": [
+            119,
+            120
+          ]
+        },
+        {
+          "file": "cens-2023-elbasani.pdf",
+          "url": "https://www.instat.gov.al/media/lgfdceha/cens-2023-elbasani.pdf#page=103",
+          "sha256": "9a7ca1f59b2408781cadfa427cd667b7b8ebc110b423218881564099ea8f178d",
+          "bytes": 3859821,
+          "retrieved": "2026-12-01",
+          "table": "2.18",
+          "denominatorPages": [
+            121,
+            122
+          ]
+        },
+        {
+          "file": "cens-2023-fieri.pdf",
+          "url": "https://www.instat.gov.al/media/bzxpmqrq/cens-2023-fieri.pdf#page=102",
+          "sha256": "24f5a02cd6068e06900e9406c0d4d00fbd3ed38cf8743f9bc0d3ec0744a9ce23",
+          "bytes": 7258516,
+          "retrieved": "2026-12-01",
+          "table": "2.18",
+          "denominatorPages": [
+            119,
+            120
+          ]
+        },
+        {
+          "file": "cens-2023-gjirokastra.pdf",
+          "url": "https://www.instat.gov.al/media/3gujdxaq/cens-2023-gjirokastra.pdf#page=103",
+          "sha256": "d20be5bb097d2a27de319d412c6831bd4708b3daa1e78c2dc9d76565215906bf",
+          "bytes": 8451922,
+          "retrieved": "2026-12-01",
+          "table": "2.18",
+          "denominatorPages": [
+            121,
+            122
+          ]
+        },
+        {
+          "file": "cens-2023-korca.pdf",
+          "url": "https://www.instat.gov.al/media/hm3clxly/cens-2023-korca.pdf#page=102",
+          "sha256": "61ba8442a28cb40111f5120e863114a56761973a592370b3875c96ee98b19cb6",
+          "bytes": 3770893,
+          "retrieved": "2026-12-01",
+          "table": "2.18",
+          "denominatorPages": [
+            119,
+            120
+          ]
+        },
+        {
+          "file": "cens-2023-kukesi.pdf",
+          "url": "https://www.instat.gov.al/media/zlchcerr/cens-2023-kukesi.pdf#page=102",
+          "sha256": "1a0caea78722fd0d58b265f92733a5dc2b6b16f6fe1393dcf5c3f6cd0340d34f",
+          "bytes": 5684647,
+          "retrieved": "2026-12-01",
+          "table": "2.18",
+          "denominatorPages": [
+            119,
+            120
+          ]
+        },
+        {
+          "file": "cens-2023-lezha.pdf",
+          "url": "https://www.instat.gov.al/media/o5dj0c2j/cens-2023-lezha.pdf#page=102",
+          "sha256": "3a987f86cefdca84e5a3ebd3cad7cd2fc7dd0da59d065f10872cd98f7a53fe67",
+          "bytes": 10158159,
+          "retrieved": "2026-12-01",
+          "table": "2.18",
+          "denominatorPages": [
+            119,
+            120
+          ]
+        },
+        {
+          "file": "cens-2023-shkodra.pdf",
+          "url": "https://www.instat.gov.al/media/t2ymsvam/cens-2023-shkodra.pdf#page=102",
+          "sha256": "21a982b1376520af896706470e23735f82a5ce127beaef1843d7ebed20d44c9d",
+          "bytes": 7372275,
+          "retrieved": "2026-12-01",
+          "table": "2.18",
+          "denominatorPages": [
+            119,
+            120
+          ]
+        },
+        {
+          "file": "cens-2023-tirana.pdf",
+          "url": "https://www.instat.gov.al/media/asud245y/cens-2023-tirana.pdf#page=102",
+          "sha256": "8755aa7522293989762a00913c63fc0d89a519f656d37a73f2b280a30d03f590",
+          "bytes": 7330341,
+          "retrieved": "2026-12-01",
+          "table": "2.18",
+          "denominatorPages": [
+            119,
+            120
+          ]
+        },
+        {
+          "file": "cens-2023-vlora.pdf",
+          "url": "https://www.instat.gov.al/media/jrsa5pij/cens-2023-vlora.pdf#page=103",
+          "sha256": "bd23e6f5817058a322b4d4c30a276643784b5f03d4f709f639339811efe69ab7",
+          "bytes": 5940014,
+          "retrieved": "2026-12-01",
+          "table": "2.18",
+          "denominatorPages": [
+            121,
+            122
+          ]
+        }
+      ],
+      "used_for": [
+        "Household internet lens",
+        "Explorer"
+      ],
+      "description": "Table 2.18 gives private households with a physical internet line. Table 3.7 provides the corresponding municipal household totals in the 61 census municipalities.",
+      "license": "© INSTAT. Attributed numerical observations with ratios calculated by AlvaCiv. INSTAT permits personal copies of its publications and prohibits commercial gain from those copies.",
+      "licenseUrl": "https://www.instat.gov.al/media/nvfpwhqj/dissemination-policy-guideline.pdf"
+    },
+    {
+      "id": "ask_household_internet",
+      "title": "ReKos 2024 · Household internet connection",
+      "publisher": "Kosovo Agency of Statistics (ASK)",
+      "vintage": "2024",
+      "homepage": "https://askdata.rks-gov.net/pxweb/en/ASKdata/ASKdata__Census%20population__Qasja%20n%C3%AB%20ICT/tik02census.px/",
+      "files": [
+        {
+          "file": "ask-ict-2024.json",
+          "url": "https://askdata.rks-gov.net/api/v1/en/ASKdata/Census%20population/Qasja%20n%C3%AB%20ICT/tik02census.px",
+          "sha256": "bd60485fd6c0930a16aaa408f61efd6661aba4fb7598b1379a5471a2a57c7e26",
+          "bytes": 1885,
+          "retrieved": "2026-12-01",
+          "selection": "All municipalities / Total / Internet connection"
+        },
+        {
+          "file": "agricultural_land.json",
+          "url": "https://askdata.rks-gov.net/pxweb/en/ASKdata/ASKdata__Census%20population__Agriculture/agri02.px/",
+          "copyright": "Yes",
+          "api": "https://askdata.rks-gov.net/api/v1/en/ASKdata/Census%20population/Agriculture/agri02.px",
+          "sha256": "5c51422006d3f6c4225ada34a9821405b485b4c6d53c7adab6ea8a689d1625eb",
+          "bytes": 3380,
+          "retrieved": "2026-11-29"
+        }
+      ],
+      "used_for": [
+        "Household internet lens",
+        "Explorer"
+      ],
+      "description": "Internet connection of enumerated households in 38 municipalities, divided by enumerated households from the ReKos agricultural-land table. Technology and speed are unspecified. The four northern municipalities exclude estimated households.",
+      "license": "© Kosovo Agency of Statistics. Attributed published numerical observations. The internet table metadata gives no explicit reuse licence."
+    }
+  ]
+}

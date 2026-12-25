@@ -1,0 +1,457 @@
+{
+  "references": {
+    "ere_generation_2025": {
+      "title": "Annual Report 2025 · Plant generation",
+      "publisher": "Albanian Energy Regulatory Authority (ERE)",
+      "page": 42,
+      "note": "Table 7 reports capacity in MW and electricity generation on the transmission grid in MWh. Figure 6 reports gross output of the three Drin plants rounded to whole GWh. Combined totals for Kurum, Ashta and Seta are kept at their reported scale.",
+      "credit": "© Albanian Energy Regulatory Authority (ERE). Attributed numerical observations. No explicit open reuse licence is stated in the report.",
+      "files": [
+        {
+          "file": "Annual Report 2025 · Plant generation",
+          "url": "https://ere.gov.al/images/files/2026/07/14/RAPORTI_VJETOR_2025.pdf#page=42",
+          "retrieved": "2026-12-01",
+          "sha256": "00174312acdb2d82508bae86909932dd20c8bf7c7daff3781d41beb66dbdaece",
+          "bytes": 13051950
+        },
+        {
+          "file": "Figure 6 · Drin plants",
+          "url": "https://ere.gov.al/images/files/2026/07/14/RAPORTI_VJETOR_2025.pdf#page=32"
+        }
+      ]
+    },
+    "ero_generation_2025": {
+      "title": "Annual Report 2025 · Electricity generation",
+      "publisher": "Energy Regulatory Office of Kosovo (ERO)",
+      "page": 95,
+      "note": "Table 6.6 gives net generation at the plant boundary for Kosova A and B, reported to 0.1 GWh. Table 6.7 gives Ujmani, Kitka and Selaci in MWh. The Lumbardhi row covers a cascade. Table 6.8 groups distribution-connected plants by technology.",
+      "credit": "© Energy Regulatory Office of Kosovo (ERO). Attributed numerical observations. No explicit open reuse licence is stated in the report.",
+      "files": [
+        {
+          "file": "Annual Report 2025 · Electricity generation",
+          "url": "https://www.ero-ks.org/zrre/sites/default/files/Publikimet/Raportet%20Vjetor/Raporti%20vjetor%202025.pdf#page=95",
+          "retrieved": "2026-12-01",
+          "sha256": "f1a78a72275525aa78c7d3b20158275ea85f26b38ddd0d992df01dd4f9d5317c",
+          "bytes": 7345966
+        },
+        {
+          "file": "Table 6.6 · thermal production",
+          "url": "https://www.ero-ks.org/zrre/sites/default/files/Publikimet/Raportet%20Vjetor/Raporti%20vjetor%202025.pdf#page=94"
+        }
+      ]
+    },
+    "ask_generation_2025": {
+      "title": "Annual Energy Balance 2025 · Electricity generation",
+      "publisher": "Kosovo Agency of Statistics (ASK)",
+      "page": 34,
+      "note": "Table 26 reports a second set of named 2025 plant observations in MWh. They differ from ERO, including for Ujmani and Kitka. Each published value retains its source and reporting basis.",
+      "credit": "© Kosovo Agency of Statistics. The report authorises reproduction with source attribution.",
+      "files": [
+        {
+          "file": "Annual Energy Balance 2025 · Electricity generation",
+          "url": "https://askapi.rks-gov.net/Custom/aa8b5c80-7e78-4d5e-8db9-cd0649269827.pdf#page=34",
+          "retrieved": "2026-12-01",
+          "sha256": "b666bd9d15c7485586f6a4c4c9e3fba65d0f7791a4d5dc7615c88e9f493eaa8a",
+          "bytes": 735484
+        }
+      ]
+    }
+  },
+  "plants": {
+    "osm-w909312006": {
+      "site": "Gjorice Hydro Power Station",
+      "mw": 29.61,
+      "ratingSource": "ere_generation_2025",
+      "ratingPage": 42,
+      "detail": "ERE annual report, table 7. Generation is reported for the named plant.",
+      "generation": [
+        {
+          "value": 109570,
+          "unit": "MWh",
+          "basis": "Generation on the transmission grid",
+          "source": "ere_generation_2025",
+          "page": 42,
+          "table": "Table 7",
+          "publisher": "ERE"
+        }
+      ]
+    },
+    "osm-w689854692": {
+      "site": "Banjë Hydro Power Plant",
+      "mw": 73,
+      "ratingSource": "ere_generation_2025",
+      "ratingPage": 42,
+      "detail": "ERE annual report, table 7. Generation is reported for the named plant.",
+      "generation": [
+        {
+          "value": 162355,
+          "unit": "MWh",
+          "basis": "Generation on the transmission grid",
+          "source": "ere_generation_2025",
+          "page": 42,
+          "table": "Table 7",
+          "publisher": "ERE"
+        }
+      ]
+    },
+    "osm-w1453188823": {
+      "site": "HEC Grabovë 2",
+      "mw": 10.8,
+      "ratingSource": "ere_generation_2025",
+      "ratingPage": 42,
+      "detail": "ERE annual report, table 7. Generation is reported for the named plant.",
+      "generation": [
+        {
+          "value": 8853,
+          "unit": "MWh",
+          "basis": "Generation on the transmission grid",
+          "source": "ere_generation_2025",
+          "page": 42,
+          "table": "Table 7",
+          "publisher": "ERE"
+        }
+      ]
+    },
+    "osm-w1382488895": {
+      "site": "Hidrocentrali i Moglicës",
+      "mw": 183,
+      "ratingSource": "ere_generation_2025",
+      "ratingPage": 42,
+      "detail": "ERE annual report, table 7. Generation is reported for the named plant.",
+      "generation": [
+        {
+          "value": 279878,
+          "unit": "MWh",
+          "basis": "Generation on the transmission grid",
+          "source": "ere_generation_2025",
+          "page": 42,
+          "table": "Table 7",
+          "publisher": "ERE"
+        }
+      ]
+    },
+    "osm-w659758255": {
+      "site": "Hidrocentrali Lapaj",
+      "mw": 13.62,
+      "ratingSource": "ere_generation_2025",
+      "ratingPage": 42,
+      "detail": "ERE annual report, table 7. Generation is reported for the named plant.",
+      "generation": [
+        {
+          "value": 40694,
+          "unit": "MWh",
+          "basis": "Generation on the transmission grid",
+          "source": "ere_generation_2025",
+          "page": 42,
+          "table": "Table 7",
+          "publisher": "ERE"
+        }
+      ]
+    },
+    "osm-w663945299": {
+      "site": "Peshqesh Hydroelectric Power Station",
+      "mw": 34,
+      "ratingSource": "ere_generation_2025",
+      "ratingPage": 42,
+      "detail": "ERE annual report, table 7. Generation is reported for the named plant.",
+      "generation": [
+        {
+          "value": 89451,
+          "unit": "MWh",
+          "basis": "Generation on the transmission grid",
+          "source": "ere_generation_2025",
+          "page": 42,
+          "table": "Table 7",
+          "publisher": "ERE"
+        }
+      ]
+    },
+    "osm-w909312017": {
+      "site": "Fang Hydroelectric Power Station",
+      "mw": 74.6,
+      "ratingSource": "ere_generation_2025",
+      "ratingPage": 42,
+      "detail": "ERE annual report, table 7. Generation is reported for the named plant.",
+      "generation": [
+        {
+          "value": 212976,
+          "unit": "MWh",
+          "basis": "Generation on the transmission grid",
+          "source": "ere_generation_2025",
+          "page": 42,
+          "table": "Table 7",
+          "publisher": "ERE"
+        }
+      ]
+    },
+    "osm-w1292960841": {
+      "site": "Karavasta Solar",
+      "mw": 140,
+      "ratingSource": "ere_generation_2025",
+      "ratingPage": 42,
+      "detail": "ERE annual report, table 7. Generation is reported for the named plant.",
+      "generation": [
+        {
+          "value": 259224,
+          "unit": "MWh",
+          "basis": "Generation on the transmission grid",
+          "source": "ere_generation_2025",
+          "page": 42,
+          "table": "Table 7",
+          "publisher": "ERE"
+        }
+      ],
+      "location": {
+        "name": "Karavasta Solar",
+        "type": "solar",
+        "coord": [
+          19.45347222222222,
+          40.84901111111111
+        ],
+        "osm": "https://www.openstreetmap.org/way/1292960841",
+        "url": "https://karavastasolar.com/wp-content/uploads/2022/06/NonTechnical_Summary_of_ESIAreport.pdf#page=8",
+        "note": "The marker uses the indicative site coordinates in the project’s environmental assessment. The project spans the Divjakë and Fier municipalities."
+      }
+    },
+    "osm-w449926364": {
+      "site": "Fierza Hydroelectric Power Station",
+      "mw": 500,
+      "ratingSource": "ere_generation_2025",
+      "ratingPage": 31,
+      "detail": "KESH and OST report gross generation separately for each Drin plant in ERE figure 6, rounded to whole GWh.",
+      "generation": [
+        {
+          "value": 989,
+          "unit": "GWh",
+          "basis": "Gross generation",
+          "source": "ere_generation_2025",
+          "page": 32,
+          "table": "Figure 6",
+          "publisher": "ERE"
+        }
+      ]
+    },
+    "osm-w337011902": {
+      "site": "Koman Hydroelectric Power Station",
+      "mw": 600,
+      "ratingSource": "ere_generation_2025",
+      "ratingPage": 31,
+      "detail": "KESH and OST report gross generation separately for each Drin plant in ERE figure 6, rounded to whole GWh.",
+      "generation": [
+        {
+          "value": 1604,
+          "unit": "GWh",
+          "basis": "Gross generation",
+          "source": "ere_generation_2025",
+          "page": 32,
+          "table": "Figure 6",
+          "publisher": "ERE"
+        }
+      ]
+    },
+    "osm-w433413661": {
+      "site": "Vau i Dejës Hydroelectric Power Station",
+      "mw": 250,
+      "ratingSource": "ere_generation_2025",
+      "ratingPage": 31,
+      "detail": "KESH and OST report gross generation separately for each Drin plant in ERE figure 6, rounded to whole GWh.",
+      "generation": [
+        {
+          "value": 811,
+          "unit": "GWh",
+          "basis": "Gross generation",
+          "source": "ere_generation_2025",
+          "page": 32,
+          "table": "Figure 6",
+          "publisher": "ERE"
+        }
+      ]
+    },
+    "osm-w485404310": {
+      "site": "Ulëz Hydroelectric Power Station",
+      "mw": 33.2,
+      "ratingSource": "ere_generation_2025",
+      "ratingPage": 42,
+      "detail": "ERE table 7 gives an individual installed capacity. Generation is reported for the Kurum group only.",
+      "generation": []
+    },
+    "osm-w617592429": {
+      "site": "Hidrocentrali Shkopet",
+      "mw": 28,
+      "ratingSource": "ere_generation_2025",
+      "ratingPage": 42,
+      "detail": "ERE table 7 gives an individual installed capacity. Generation is reported for the Kurum group only.",
+      "generation": []
+    },
+    "osm-w663790655": {
+      "site": "Bistrica 1 Power Station",
+      "mw": 22.5,
+      "ratingSource": "ere_generation_2025",
+      "ratingPage": 42,
+      "detail": "ERE table 7 gives an individual installed capacity. Generation is reported for the Kurum group only.",
+      "generation": []
+    },
+    "osm-w909312008": {
+      "site": "Bistrica 2 Power Station",
+      "mw": 5,
+      "ratingSource": "ere_generation_2025",
+      "ratingPage": 42,
+      "detail": "ERE table 7 gives an individual installed capacity. Generation is reported for the Kurum group only.",
+      "generation": []
+    },
+    "osm-w1158431597": {
+      "site": "HEC SETA 4",
+      "mw": 4.72,
+      "ratingSource": "ere_generation_2025",
+      "ratingPage": 42,
+      "detail": "ERE table 7 gives an individual installed capacity. Generation is reported for the Seta group only.",
+      "generation": []
+    },
+    "osm-w317500085": {
+      "site": "Kosova A",
+      "mw": 610,
+      "ratingSource": "ero_generation_2025",
+      "ratingPage": 93,
+      "detail": "ERO and ASK publish different 2025 production figures. The atlas displays ERO in the ranking and preserves ASK’s figure separately.",
+      "generation": [
+        {
+          "value": 1773.8,
+          "unit": "GWh",
+          "basis": "Net generation at plant boundary",
+          "source": "ero_generation_2025",
+          "page": 94,
+          "table": "Table 6.6",
+          "publisher": "ERO"
+        },
+        {
+          "value": 2111258,
+          "unit": "MWh",
+          "basis": "ASK annual energy balance",
+          "source": "ask_generation_2025",
+          "page": 34,
+          "table": "Table 26",
+          "publisher": "ASK"
+        }
+      ]
+    },
+    "osm-w317499965": {
+      "site": "Kosova B",
+      "mw": 678,
+      "ratingSource": "ero_generation_2025",
+      "ratingPage": 93,
+      "detail": "ERO and ASK publish different 2025 production figures. The atlas displays ERO in the ranking and preserves ASK’s figure separately.",
+      "generation": [
+        {
+          "value": 2912.7,
+          "unit": "GWh",
+          "basis": "Net generation at plant boundary",
+          "source": "ero_generation_2025",
+          "page": 94,
+          "table": "Table 6.6",
+          "publisher": "ERO"
+        },
+        {
+          "value": 2976440,
+          "unit": "MWh",
+          "basis": "ASK annual energy balance",
+          "source": "ask_generation_2025",
+          "page": 34,
+          "table": "Table 26",
+          "publisher": "ASK"
+        }
+      ]
+    },
+    "osm-w186896649": {
+      "site": "Ujmani Hydropower Plant",
+      "mw": 35,
+      "ratingSource": "ero_generation_2025",
+      "ratingPage": 95,
+      "detail": "ERO and ASK publish different 2025 production figures. The atlas displays ERO in the ranking and preserves ASK’s figure separately.",
+      "generation": [
+        {
+          "value": 69906,
+          "unit": "MWh",
+          "basis": "Generation on the transmission grid",
+          "source": "ero_generation_2025",
+          "page": 95,
+          "table": "Table 6.7",
+          "publisher": "ERO"
+        },
+        {
+          "value": 145295,
+          "unit": "MWh",
+          "basis": "ASK annual energy balance",
+          "source": "ask_generation_2025",
+          "page": 34,
+          "table": "Table 26",
+          "publisher": "ASK"
+        }
+      ],
+      "location": {
+        "name": "Ujmani Hydropower Plant",
+        "type": "hydro",
+        "coord": [
+          20.65202226919664,
+          42.94073585
+        ],
+        "osm": "https://www.openstreetmap.org/way/186896649",
+        "url": "https://documents.worldbank.org/curated/en/622751468293152061/pdf/SFG1823-REVISED-EA-P133829-Box396247B-PUBLIC-Disclosed-4-21-2016.pdf#page=23",
+        "note": "The marker identifies the Ujmani dam serving this power station. Ibër-Lepenc’s project assessment locates the station at the dam."
+      }
+    },
+    "osm-r10753835": {
+      "site": "Kitka",
+      "mw": 32.4,
+      "ratingSource": "ero_generation_2025",
+      "ratingPage": 95,
+      "detail": "ERO and ASK publish different 2025 production figures. The atlas displays ERO in the ranking and preserves ASK’s figure separately.",
+      "generation": [
+        {
+          "value": 92652,
+          "unit": "MWh",
+          "basis": "Generation on the transmission grid",
+          "source": "ero_generation_2025",
+          "page": 95,
+          "table": "Table 6.7",
+          "publisher": "ERO"
+        },
+        {
+          "value": 91383,
+          "unit": "MWh",
+          "basis": "ASK annual energy balance",
+          "source": "ask_generation_2025",
+          "page": 34,
+          "table": "Table 26",
+          "publisher": "ASK"
+        }
+      ]
+    },
+    "osm-r16413656": {
+      "site": "Bajgora",
+      "mw": 103.41,
+      "ratingSource": "ero_generation_2025",
+      "ratingPage": 95,
+      "detail": "ERO and ASK publish different 2025 production figures. The atlas displays ERO in the ranking and preserves ASK’s figure separately.",
+      "generation": [
+        {
+          "value": 251807,
+          "unit": "MWh",
+          "basis": "Generation on the transmission grid",
+          "source": "ero_generation_2025",
+          "page": 95,
+          "table": "Table 6.7",
+          "publisher": "ERO"
+        },
+        {
+          "value": 302985,
+          "unit": "MWh",
+          "basis": "ASK annual energy balance",
+          "source": "ask_generation_2025",
+          "page": 34,
+          "table": "Table 26",
+          "publisher": "ASK"
+        }
+      ]
+    }
+  }
+}
