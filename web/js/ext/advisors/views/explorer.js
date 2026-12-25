@@ -130,6 +130,12 @@ export async function mount(ctx) {
   const summary = document.createElement("p");
   summary.className = "adv-note adv-summary";
   top.appendChild(summary);
+  const enumerationNote = document.createElement("p");
+  enumerationNote.className = "adv-note";
+  enumerationNote.textContent = "* Zero enumerated. The report marks the count unavailable. Actual population unknown.";
+  enumerationNote.hidden = true;
+  top.appendChild(enumerationNote);
+  const hasLimitedCount = r => r.ref?.populationReview?.kind === "enumerated";
 
   // --- table ----------------------------------------------------------------------------------------------------
   const tBody = section(el, { title: "Table" });
@@ -311,7 +317,8 @@ export async function mount(ctx) {
         const isState = k === "state" || k === "states";
         return numeric(f)
           ? { key: k, label: f.label, short, title, width: k === "education" ? "minmax(0,1.25fr)" : undefined,
-              value: (r) => val(r, k), text: (r) => fmtCell(f.format, val(r, k), f.unit), tip: (r) => fmtF(f, val(r, k)), bar: k === sortKey ? { max: maxOf(k), color: "rgba(154,123,201,.32)" } : null }
+              value: (r) => val(r, k), text: (r) => k === "population" && hasLimitedCount(r) ? "0*" : fmtCell(f.format, val(r, k), f.unit),
+              tip: (r) => k === "population" && hasLimitedCount(r) ? "0 enumerated" : fmtF(f, val(r, k)), bar: k === sortKey ? { max: maxOf(k), color: "rgba(154,123,201,.32)" } : null }
           : { key: k, label: f.label, short, title, align: "l", width: isState ? "minmax(0,.55fr)" : "minmax(0,.8fr)", hideBelow: isState ? 480 : 0, value: (r) => val(r, k), text: (r) => val(r, k) ?? "–" };
       }),
     ];
@@ -457,9 +464,11 @@ export async function mount(ctx) {
   function updateSummary() {
     const rows = filtered();
     const counts = rows.map(r => val(r, "population")).filter(fin);
+    enumerationNote.hidden = !rows.some(hasLimitedCount);
     let population = "Population unavailable";
     if (counts.length) {
-      population = `${count3(counts.reduce((sum, n) => sum + n, 0))} people`;
+      population = rows.every(hasLimitedCount) ? "<span>0 enumerated</span>"
+        : `${count3(counts.reduce((sum, n) => sum + n, 0))} people`;
       if (counts.length < rows.length) population += ` (data for ${int(counts.length)} of ${int(rows.length)})`;
     }
     summary.innerHTML = `<b>${int(rows.length)} of ${int(L().rows.length)} ${esc(L().label.toLowerCase())}</b> · ${population}${st.sel ? ` · <b>${int(st.sel.size)} selected</b>` : ""}`;

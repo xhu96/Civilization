@@ -1,0 +1,830 @@
+{
+  "report": {
+    "url": "https://askapi.rks-gov.net/Custom/823d15fb-6fe5-4563-bed0-05dbc3d45f38.pdf",
+    "file": "ASK 2024 · Population by settlement, sex and ethnicity.pdf",
+    "bytes": 1066355,
+    "sha256": "d751dfd7a231d80e618a0b0f6f12e12cf7bae55c66bc72c68410994f20c4d02a",
+    "retrieved": "2026-12-25"
+  },
+  "extracts": {
+    "PopEF34": {
+      "file": "settlement-checks/PopEF34.json",
+      "url": "https://askdata.rks-gov.net/pxweb/en/ASKdata/ASKdata__Census%20population__6_Sipas%20vendbanimeve__34%20Popullsia%20e%20komun%C3%ABs%20s%C3%AB%20Gra%C3%A7anic%C3%ABs%20sipas%20vendbanimit/PopEF34.px/",
+      "api": "https://askdata.rks-gov.net/api/v1/en/ASKdata/Census%20population/6_Sipas%20vendbanimeve/34%20Popullsia%20e%20komun%C3%ABs%20s%C3%AB%20Gra%C3%A7anic%C3%ABs%20sipas%20vendbanimit/PopEF34.px",
+      "copyright": "No",
+      "sha256": "f7b03cdcf6ab6f8fbeac7b8b8ef71442969fda9827e2716737c333ce6534e84a",
+      "bytes": 1224,
+      "retrieved": "2026-12-25"
+    },
+    "PopMosha34": {
+      "file": "settlement-checks/PopMosha34.json",
+      "url": "https://askdata.rks-gov.net/pxweb/en/ASKdata/ASKdata__Census%20population__6_Sipas%20vendbanimeve__34%20Popullsia%20e%20komun%C3%ABs%20s%C3%AB%20Gra%C3%A7anic%C3%ABs%20sipas%20vendbanimit/PopMosha34.px/",
+      "api": "https://askdata.rks-gov.net/api/v1/en/ASKdata/Census%20population/6_Sipas%20vendbanimeve/34%20Popullsia%20e%20komun%C3%ABs%20s%C3%AB%20Gra%C3%A7anic%C3%ABs%20sipas%20vendbanimit/PopMosha34.px",
+      "copyright": "No",
+      "sha256": "d749d284db9cc03339be6a62756962f15412749c4a3a8f26b94d364ae4dfcd99",
+      "bytes": 2434,
+      "retrieved": "2026-12-25"
+    },
+    "PopEF12": {
+      "file": "settlement-checks/PopEF12.json",
+      "url": "https://askdata.rks-gov.net/pxweb/en/ASKdata/ASKdata__Census%20population__6_Sipas%20vendbanimeve__12%20Popullsia%20e%20komun%C3%ABs%20s%C3%AB%20Leposaviqit%20sipas%20vendbanimit/PopEF12.px/",
+      "api": "https://askdata.rks-gov.net/api/v1/en/ASKdata/Census%20population/6_Sipas%20vendbanimeve/12%20Popullsia%20e%20komun%C3%ABs%20s%C3%AB%20Leposaviqit%20sipas%20vendbanimit/PopEF12.px",
+      "copyright": "No",
+      "sha256": "8c74b11a2c54fdd794ebcb9e9e0be962a6d28bcb460e3bdcc367e067d3453779",
+      "bytes": 2948,
+      "retrieved": "2026-12-25"
+    },
+    "PopEF28": {
+      "file": "settlement-checks/PopEF28.json",
+      "url": "https://askdata.rks-gov.net/pxweb/en/ASKdata/ASKdata__Census%20population__6_Sipas%20vendbanimeve__28%20Popullsia%20e%20komun%C3%ABs%20s%C3%AB%20Zubin%20Potokut%20sipas%20vendbanimit/PopEF28.px/",
+      "api": "https://askdata.rks-gov.net/api/v1/en/ASKdata/Census%20population/6_Sipas%20vendbanimeve/28%20Popullsia%20e%20komun%C3%ABs%20s%C3%AB%20Zubin%20Potokut%20sipas%20vendbanimit/PopEF28.px",
+      "copyright": "No",
+      "sha256": "4db31969f3c39f15a416b49deaaa21b0212200e29ec30c0eca8ce852164cc188",
+      "bytes": 2507,
+      "retrieved": "2026-12-25"
+    },
+    "PopEF29": {
+      "file": "settlement-checks/PopEF29.json",
+      "url": "https://askdata.rks-gov.net/pxweb/en/ASKdata/ASKdata__Census%20population__6_Sipas%20vendbanimeve__29%20Popullsia%20e%20komun%C3%ABs%20s%C3%AB%20Zve%C3%A7anit%20sipas%20vendbanimit/PopEF29.px/",
+      "api": "https://askdata.rks-gov.net/api/v1/en/ASKdata/Census%20population/6_Sipas%20vendbanimeve/29%20Popullsia%20e%20komun%C3%ABs%20s%C3%AB%20Zve%C3%A7anit%20sipas%20vendbanimit/PopEF29.px",
+      "copyright": "No",
+      "sha256": "047eab0ca4fc8c181455360ce469e60c83d97f84628c2ee305972d6e3ad72164",
+      "bytes": 1695,
+      "retrieved": "2026-12-25"
+    }
+  },
+  "tables": {
+    "XK-34": {
+      "total": 18486,
+      "rows": {
+        "Badoc": [
+          33,
+          46
+        ],
+        "Batushë": [
+          75,
+          46
+        ],
+        "Uglar": [
+          5064,
+          46
+        ],
+        "Dobratin": [
+          917,
+          46
+        ],
+        "Gushtericë e Epërme": [
+          298,
+          46
+        ],
+        "Gushtericë e Ulët": [
+          762,
+          46
+        ],
+        "Graçanicë": [
+          4923,
+          46
+        ],
+        "Kishnicë": [
+          560,
+          46
+        ],
+        "Lepi": [
+          239,
+          46
+        ],
+        "Livagjë": [
+          306,
+          46
+        ],
+        "Llapllasellë": [
+          1387,
+          46
+        ],
+        "Preoc": [
+          1779,
+          46
+        ],
+        "Radevë": [
+          75,
+          46
+        ],
+        "Skullan": [
+          42,
+          46
+        ],
+        "Suhodoll": [
+          314,
+          46
+        ],
+        "Shushicë": [
+          469,
+          46
+        ],
+        "Çagllavicë": [
+          1243,
+          46
+        ]
+      }
+    },
+    "XK-12": {
+      "total": 3185,
+      "rows": {
+        "Bare": [
+          38,
+          25
+        ],
+        "Bello Brdë": [
+          ":",
+          25
+        ],
+        "Belluqë": [
+          52,
+          25
+        ],
+        "Berberishtë": [
+          65,
+          25
+        ],
+        "Bërzancë": [
+          ":",
+          25
+        ],
+        "Bistricë": [
+          62,
+          25
+        ],
+        "Bistricë e Shalës": [
+          86,
+          25
+        ],
+        "Borçan": [
+          ":",
+          25
+        ],
+        "Borovë": [
+          83,
+          25
+        ],
+        "Cerajë": [
+          40,
+          25
+        ],
+        "Crnotavë": [
+          ":",
+          25
+        ],
+        "Crven": [
+          ":",
+          25
+        ],
+        "Desetak": [
+          ":",
+          25
+        ],
+        "Dobravë": [
+          135,
+          25
+        ],
+        "Dren": [
+          86,
+          25
+        ],
+        "Drenovë": [
+          25,
+          25
+        ],
+        "Dubokë": [
+          ":",
+          25
+        ],
+        "Gërkajë": [
+          1,
+          25
+        ],
+        "Gnezhdan": [
+          6,
+          25
+        ],
+        "Graniçan": [
+          8,
+          25
+        ],
+        "Guli": [
+          29,
+          25
+        ],
+        "Guvnishtë": [
+          2,
+          25
+        ],
+        "Isevë e Ulët": [
+          ":",
+          25
+        ],
+        "Jarinje": [
+          30,
+          25
+        ],
+        "Jashanicë": [
+          3,
+          25
+        ],
+        "Jellakcë": [
+          2,
+          25
+        ],
+        "Kajkovë": [
+          24,
+          25
+        ],
+        "Kalinë": [
+          81,
+          25
+        ],
+        "Kamenicë": [
+          37,
+          25
+        ],
+        "Kërnin i Epërm": [
+          116,
+          25
+        ],
+        "Kërnin i Ulët": [
+          55,
+          25
+        ],
+        "Kijevçiq": [
+          50,
+          25
+        ],
+        "Koporiq": [
+          3,
+          25
+        ],
+        "Koshuticë": [
+          64,
+          25
+        ],
+        "Koshutovë": [
+          42,
+          26
+        ],
+        "Kostin Potok": [
+          6,
+          26
+        ],
+        "Krushçicë": [
+          6,
+          26
+        ],
+        "Krushevë": [
+          1,
+          26
+        ],
+        "Kutnje": [
+          21,
+          26
+        ],
+        "Leposaviq": [
+          570,
+          26
+        ],
+        "Leshak": [
+          330,
+          26
+        ],
+        "Llazhinë": [
+          ":",
+          26
+        ],
+        "Lloznë": [
+          ":",
+          26
+        ],
+        "Majdevë": [
+          4,
+          26
+        ],
+        "Mekiniqe": [
+          97,
+          26
+        ],
+        "Mihaliq": [
+          20,
+          26
+        ],
+        "Miokovoq": [
+          ":",
+          26
+        ],
+        "Moshnicë": [
+          19,
+          26
+        ],
+        "Ostraq": [
+          5,
+          26
+        ],
+        "Pllakanicë": [
+          ":",
+          26
+        ],
+        "Pllaninicë": [
+          ":",
+          26
+        ],
+        "Popoc": [
+          29,
+          26
+        ],
+        "Postenjë e Ibrit": [
+          71,
+          26
+        ],
+        "Potomilë": [
+          56,
+          26
+        ],
+        "Pridvoricë": [
+          72,
+          26
+        ],
+        "Qirkoviq": [
+          ":",
+          26
+        ],
+        "Rëvatskë": [
+          144,
+          26
+        ],
+        "Rikovë": [
+          19,
+          26
+        ],
+        "Rodel": [
+          ":",
+          26
+        ],
+        "Rucmanc": [
+          ":",
+          26
+        ],
+        "Seoc": [
+          ":",
+          26
+        ],
+        "Simiçishtë": [
+          ":",
+          26
+        ],
+        "Sllatinë": [
+          61,
+          26
+        ],
+        "Soçanicë": [
+          222,
+          26
+        ],
+        "Trebiq": [
+          9,
+          26
+        ],
+        "Trikosë": [
+          ":",
+          26
+        ],
+        "Tvrgjan": [
+          66,
+          26
+        ],
+        "Ulinje": [
+          4,
+          26
+        ],
+        "Vitanoviq": [
+          ":",
+          26
+        ],
+        "Vraqevë": [
+          71,
+          26
+        ],
+        "Vuçë": [
+          55,
+          26
+        ],
+        "Zabërxhjë": [
+          1,
+          26
+        ],
+        "Zavratë": [
+          ":",
+          26
+        ],
+        "Zemanicë": [
+          1,
+          26
+        ],
+        "Zërnosek": [
+          ":",
+          26
+        ]
+      }
+    },
+    "XK-28": {
+      "total": 763,
+      "rows": {
+        "Babiq": [
+          ":",
+          42
+        ],
+        "Babudovicë": [
+          ":",
+          42
+        ],
+        "Banjë": [
+          ":",
+          42
+        ],
+        "Bërnjak": [
+          1,
+          42
+        ],
+        "Bojnoviqe": [
+          ":",
+          42
+        ],
+        "Breg i Madh": [
+          2,
+          42
+        ],
+        "Bube": [
+          ":",
+          42
+        ],
+        "Burllatë": [
+          ":",
+          42
+        ],
+        "Crepulë": [
+          ":",
+          42
+        ],
+        "Çabër": [
+          681,
+          42
+        ],
+        "Çeçevë": [
+          ":",
+          42
+        ],
+        "Çeshanoviq": [
+          ":",
+          42
+        ],
+        "Çitlluk": [
+          ":",
+          42
+        ],
+        "Dobroshevinë": [
+          ":",
+          42
+        ],
+        "Dragalicë": [
+          ":",
+          42
+        ],
+        "Drainoviq": [
+          ":",
+          42
+        ],
+        "Dren": [
+          1,
+          42
+        ],
+        "Gazivodë": [
+          ":",
+          42
+        ],
+        "Jabukë": [
+          ":",
+          42
+        ],
+        "Jagnjenicë": [
+          ":",
+          42
+        ],
+        "Jasenovik i Epërm": [
+          ":",
+          42
+        ],
+        "Jasenovik i Poshtëm": [
+          ":",
+          42
+        ],
+        "Junakë": [
+          ":",
+          42
+        ],
+        "Kalludër e Madhe": [
+          ":",
+          42
+        ],
+        "Kalludër e Vogël": [
+          ":",
+          42
+        ],
+        "Kërligatë": [
+          ":",
+          42
+        ],
+        "Kijevc": [
+          ":",
+          42
+        ],
+        "Kleçkë": [
+          ":",
+          42
+        ],
+        "Kobillogllavë": [
+          ":",
+          42
+        ],
+        "Kopilloviqi": [
+          ":",
+          42
+        ],
+        "Kovaçë": [
+          ":",
+          42
+        ],
+        "Kozarevë": [
+          ":",
+          42
+        ],
+        "Lluçkarekë": [
+          ":",
+          42
+        ],
+        "Megjipotok": [
+          ":",
+          42
+        ],
+        "Okllac": [
+          ":",
+          42
+        ],
+        "Padinë": [
+          ":",
+          42
+        ],
+        "Paruc": [
+          ":",
+          42
+        ],
+        "Prelez": [
+          ":",
+          42
+        ],
+        "Presekë": [
+          ":",
+          42
+        ],
+        "Prevllak": [
+          ":",
+          42
+        ],
+        "Pridvoricë": [
+          ":",
+          42
+        ],
+        "Rançiq": [
+          ":",
+          42
+        ],
+        "Rezallë": [
+          ":",
+          42
+        ],
+        "Rujishtë": [
+          ":",
+          42
+        ],
+        "Stërnac i Epërm": [
+          ":",
+          42
+        ],
+        "Shipovë": [
+          ":",
+          42
+        ],
+        "Shtuoc": [
+          ":",
+          42
+        ],
+        "Tushiqë": [
+          ":",
+          42
+        ],
+        "Uglarë": [
+          2,
+          42
+        ],
+        "Varragë e Epërme": [
+          ":",
+          42
+        ],
+        "Varragë e Poshtme": [
+          14,
+          42
+        ],
+        "Vërbë": [
+          ":",
+          42
+        ],
+        "Vitakovë": [
+          ":",
+          42
+        ],
+        "Vojmislliq": [
+          ":",
+          42
+        ],
+        "Vukojeviq": [
+          ":",
+          42
+        ],
+        "Zagragjë": [
+          ":",
+          42
+        ],
+        "Zagul": [
+          ":",
+          42
+        ],
+        "Zeqeviç": [
+          ":",
+          42
+        ],
+        "Zubin Potok": [
+          5,
+          42
+        ],
+        "Zupç": [
+          57,
+          42
+        ],
+        "Zharevë": [
+          ":",
+          42
+        ]
+      }
+    },
+    "XK-29": {
+      "total": 434,
+      "rows": {
+        "Banjskë": [
+          2,
+          43
+        ],
+        "Banovdoll": [
+          5,
+          43
+        ],
+        "Boletin": [
+          44,
+          43
+        ],
+        "Bresnicë": [
+          ":",
+          43
+        ],
+        "Dolanë": [
+          ":",
+          43
+        ],
+        "Graboc": [
+          ":",
+          43
+        ],
+        "Grizhan": [
+          ":",
+          43
+        ],
+        "Izvor": [
+          ":",
+          43
+        ],
+        "Jashevik": [
+          ":",
+          43
+        ],
+        "Kamenicë": [
+          ":",
+          43
+        ],
+        "Korilë": [
+          12,
+          43
+        ],
+        "Kullë": [
+          ":",
+          43
+        ],
+        "Lipë": [
+          31,
+          43
+        ],
+        "Lipovicë": [
+          ":",
+          43
+        ],
+        "Llokvë": [
+          ":",
+          43
+        ],
+        "Llovac": [
+          ":",
+          43
+        ],
+        "Llozishtë": [
+          ":",
+          43
+        ],
+        "Maticë": [
+          ":",
+          43
+        ],
+        "Mekidoll": [
+          ":",
+          43
+        ],
+        "Potok i Jankut": [
+          ":",
+          43
+        ],
+        "Rahovicë": [
+          ":",
+          43
+        ],
+        "Rekë e Banjskës": [
+          ":",
+          43
+        ],
+        "Rudar i Madh": [
+          102,
+          43
+        ],
+        "Rudar i Vogël": [
+          ":",
+          43
+        ],
+        "Rudinë": [
+          ":",
+          43
+        ],
+        "Sendojë": [
+          ":",
+          43
+        ],
+        "Sërboc": [
+          ":",
+          43
+        ],
+        "Suhadoll i Banjës": [
+          ":",
+          43
+        ],
+        "Vallaq": [
+          ":",
+          43
+        ],
+        "Vilishtë": [
+          ":",
+          43
+        ],
+        "Zveçan": [
+          54,
+          43
+        ],
+        "Zveçan i Vogël": [
+          41,
+          43
+        ],
+        "Zhazhë": [
+          139,
+          43
+        ],
+        "Zherovnicë": [
+          3,
+          43
+        ],
+        "Zhitkoc": [
+          1,
+          43
+        ]
+      }
+    }
+  }
+}

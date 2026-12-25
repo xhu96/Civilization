@@ -58,7 +58,13 @@ The place index starts with dated OpenStreetMap extracts. The census supplies th
 
 The automatic pass reserves census rows already used by a city. It accepts a match only if the place points to one row and that row points back to one place within the municipality. Even an unpublished count can make the identity ambiguous.
 
-That left 236 places in Kosovo for closer inspection. The review used [Kosovo Cadastral Agency maps](https://geoportal.rks-gov.net/portal/main), bilingual lists and municipal documents. Each proposed match went through a separate review. Of 98 candidates, 86 gained a count, including five published zeros. The remaining 150 stayed unknown. The [review log](../pipeline/albania/input/kosovo-statistics/settlement-review.json) records the decisions, including the rejected ones.
+That left 236 places in Kosovo for closer inspection. The review used [Kosovo Cadastral Agency maps](https://geoportal.rks-gov.net/portal/main), bilingual lists and municipal documents. Each proposed match went through a separate review. Of 98 candidates, 86 gained a count, including five published zeros. That left 150 places without a count at the end of the first review. The [review log](../pipeline/albania/input/kosovo-statistics/settlement-review.json) records the decisions, including the rejected ones.
+
+### When the total checks out but the names disagree
+
+In Graçanicë, adding the village rows gives 18,486 residents in two ASK publications. Yet five of the numbers are attached to different names. For [Çagllavicë in Graçanicë](https://xhu96.github.io/Civilization/#country=XK&place=osm-5438339900), the table by sex gives 1,387. The [population and households table](https://askdata.rks-gov.net/pxweb/en/ASKdata/ASKdata__Census%20population__6_Sipas%20vendbanimeve__34%20Popullsia%20e%20komun%C3%ABs%20s%C3%AB%20Gra%C3%A7anic%C3%ABs%20sipas%20vendbanimit/PopEF34.px/), the sum of 18 [age groups](https://askdata.rks-gov.net/pxweb/en/ASKdata/ASKdata__Census%20population__6_Sipas%20vendbanimeve__34%20Popullsia%20e%20komun%C3%ABs%20s%C3%AB%20Gra%C3%A7anic%C3%ABs%20sipas%20vendbanimit/PopMosha34.px/) and [table 2.34 in the report](https://askapi.rks-gov.net/Custom/823d15fb-6fe5-4563-bed0-05dbc3d45f38.pdf#page=46) all give 1,243. The atlas uses 1,243 and links both readings. The separate count for Çagllavicë in Prishtinë is 8,487.
+
+The [second check](SETTLEMENT_POPULATION_REVIEW.md#un-secondo-controllo-su-83-schede) supplied two missing counts and corrected three existing ones. It also found 78 places in the north where the online tables record zero people enumerated and the PDF marks the figure unavailable. Their cards explain the uncertainty. No one can infer from those zeros alone that the villages were empty.
 
 ## Where a number belongs
 

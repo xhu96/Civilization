@@ -5,8 +5,9 @@ import json
 import math
 import unicodedata
 from pathlib import Path
+from functools import cache
 
-from . import regional_employment
+from . import regional_employment, settlement_checks
 
 DATA = Path(__file__).parent / "input/kosovo-statistics"
 NORTH = {"XK-12", "XK-28", "XK-29", "XK-38"}
@@ -85,7 +86,7 @@ SOURCE = {
     "settlements": (
         "Census residents by named settlement",
         "2024 census",
-        "Each municipality has a separate table. Uppercase municipal aggregates are excluded. Counts refer to enumerated residents in the regular census, with no estimates for the four northern municipalities. Kllokot and North Mitrovica use the independently reconciled population-and-households table.",
+        "Settlement counts refer to people enumerated in 2024. Northern estimates are excluded. Five Graçanicë counts use the household table, age groups and report matched by name. In the north, a zero in both the sex and household tables does not establish that a settlement was empty when the report marks data unavailable.",
         ["Settlement populations"],
     ),
 }
@@ -114,6 +115,16 @@ def locate(p, m):
     return None
 
 
+@cache
+def comparisons():
+    return settlement_checks.reconcile(read("sources.json"), normalize)
+
+
+def population_review(mid, name):
+    entry = comparisons().get((mid, normalize(name)))
+    return entry[1] if entry else None
+
+
 def settlement_table(source):
     table = read(source["file"])
     sizes = dict(zip(table["id"], table["size"], strict=True))
@@ -138,6 +149,13 @@ def settlement_table(source):
             key = normalize(name)
             assert key and key not in rows
             rows[key] = (name, value)
+    if source["file"] == "settlements-34.json":
+        for key, (name, count) in rows.items():
+            decision = comparisons().get(("XK-34", key))
+            if decision:
+                value, review = decision
+                assert review["sexTotal"] == count and review["kind"] == "aligned"
+                rows[key] = (name, value)
     assert total == sum(value for _, value in rows.values() if value is not None)
     return rows, total
 
@@ -189,6 +207,9 @@ def sources():
         files = [v for k, v in manifest.items() if k == id or k.startswith(id + "-")]
         notices = ", ".join(sorted({f["copyright"] for f in files}))
         terms = f"Kosovo Agency of Statistics (ASK). The published PxWeb copyright field is “{notices}”. See the linked original table for attribution and metadata."
+        if id == "settlements":
+            checks = read("settlement-checks/comparison.json")
+            files.extend([*checks["extracts"].values(), checks["report"]])
         if id == "production":
             series = regional_employment.read()["enterprises"]
             files = [dict(file="Structural Business Survey 2024 · table 1", url=series["url"],

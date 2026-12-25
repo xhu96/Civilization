@@ -8,6 +8,7 @@ import { icon, glyph } from "../../ui/icon.js";
 import { css } from "../../color.js";
 import { isCapital } from "../../world.js";
 import { yieldGrid, sourceNoteHtml, referenceRentHtml, settlementHistoryHtml } from "../../ui/infoPanel.js";
+import { populationReviewHtml, settlementLabel } from "../../ui/populationReview.js";
 import { bar } from "./charts.js";
 import { energyAmount, generationSeries } from "../plantGeneration.js";
 import { capacityLabel, resourceValue } from "./model.js";
@@ -37,6 +38,10 @@ function header(m) {
   const geography = c.seatGeography;
   const missing = c.missingPopulationNote;
   const hasSettlementCount = Number.isFinite(c.population);
+  const review = c.populationReview;
+  const countSource = c.populationSourceUrl && !review
+    ? `<a class="cv-sub" target="_blank" rel="noopener" href="${esc(c.populationSourceUrl)}">${c.country === "XK" ? "Enumerated settlement" : "Urban unit"} · Census ${c.censusYear} ↗</a>`
+    : `<span class="cv-sub">Census ${c.censusYear}</span>`;
   const col = css(m.stateRGB);
   const chips = m.states.map((s) => (s.index >= 0
     ? `<button class="chip" data-state="${s.index}" title="Open ${esc(s.name)}">${esc(s.name)} ${regionType(c)}</button>`
@@ -48,7 +53,7 @@ function header(m) {
     <button class="icon-btn cv-close" data-close aria-label="Close the City View (Esc)" title="Back to the map (Esc)">${icon("close", "✕", { size: 13 })}</button>
     <div class="cv-kind">City View · ${esc(geography?.label || (c.isMunicipalSeat ? "Municipal seat" : c.placeType || "Settlement"))}</div>
     <div class="cv-title">
-      <div class="cv-crest" aria-hidden="true"><span>${hasSettlementCount ? esc(popShort(c.population)) : icon("terrain", "•", { size: 18 })}</span></div>
+      <div class="cv-crest" aria-hidden="true"><span>${hasSettlementCount && review?.kind !== "enumerated" ? esc(popShort(c.population)) : icon("terrain", "•", { size: 18 })}</span></div>
       <div class="cv-tt">
         <h2 class="cv-name" tabindex="-1">${isCapital(c) ? `<span class="cv-cap" title="National capital">★</span> ` : ""}<span translate="no">${esc(c.name)}</span></h2>
         <div class="cv-full">${esc(c.full || "")}</div>
@@ -57,16 +62,21 @@ function header(m) {
       </div>
     </div>
     <div class="cv-headline">
-      ${hasSettlementCount ? `<div class="cv-big" data-population-scope="settlement"><span class="lbl">${icon("pop","👥",{size:13})} Settlement residents</span><b>${int(c.population)}</b>${c.populationSourceUrl ? `<a class="cv-sub" target="_blank" rel="noopener" href="${esc(c.populationSourceUrl)}">${c.country === "XK" ? "Enumerated settlement" : "Urban unit"} · Census ${c.censusYear} ↗</a>` : `<span class="cv-sub">Census ${c.censusYear}</span>`}${c.populationCensusName ? `<a class="cv-sub" target="_blank" rel="noopener" href="${esc(c.populationMatchUrl)}">Recorded as ${esc(c.populationCensusName)} ↗</a>` : ""}</div>` : ""}
+      ${hasSettlementCount ? `<div class="cv-big" data-population-scope="settlement">
+        <span class="lbl">${icon("pop","👥",{size:13})} ${settlementLabel(review)}</span>
+        <b>${int(c.population)}</b>${countSource}
+        ${c.populationCensusName ? `<a class="cv-sub" target="_blank" rel="noopener" href="${esc(c.populationMatchUrl)}">Recorded as ${esc(c.populationCensusName)} ↗</a>` : ""}
+      </div>` : ""}
       ${c.isMunicipalSeat ? `<div class="cv-big" data-population-scope="municipality"><span class="lbl">Municipal residents</span><b>${int(c.municipal_population)}</b><span class="cv-sub">${c.estimated ? "Includes northern estimates" : esc(c.municipality)} · ${c.censusYear}</span></div>` : `<div class="cv-big"><span class="lbl">Municipality</span><button type="button" class="chip" data-peer="${esc(c.municipality_id)}">${esc(c.municipality)} ›</button></div>`}
       ${hasSettlementCount ? "" : `<p class="cv-note cv-count-note">Settlement residents · ${esc(unavailable)}</p>`}
     </div>
+    ${populationReviewHtml(review)}
     ${geography ? `<p class="cv-note" data-seat-geography>${sourceNoteHtml(geography.note, geography.sources)}</p>` : ""}
     ${missing ? `<p class="cv-note" data-population-note>${sourceNoteHtml(missing.text, missing.sources)}</p>` : ""}
     ${historical ? `<p class="cv-note"><a href="${esc(historical.url)}" target="_blank" rel="noopener">Historical census ${esc(historical.year)} · ${int(historical.residents)} residents ↗</a></p>` : ""}
     ${c.populationHistory?.length ? `<section class="cv-note" aria-label="Historical settlement population">
       <b>Historical settlement population</b>${settlementHistoryHtml(c.populationHistory)}</section>` : ""}
-    ${c.populationNote ? `<p class="cv-note">${esc(c.populationNote)}</p>` : ""}
+    ${c.populationNote && !review ? `<p class="cv-note">${esc(c.populationNote)}</p>` : ""}
   </header>
   <nav class="cv-tabs" aria-label="City View sections">
     ${TABS.filter(([id]) => id !== "workforce" || c.municipalLabour).map(([id, label, ic]) => `<button type="button" data-tab="${id}">${icon(ic, "•", { size: 14 })}<span>${label}</span></button>`).join("")}

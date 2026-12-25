@@ -142,7 +142,9 @@ function measure(ctx, city, yields, nation, L, historical) {
   const capital = isCapital(city);
   if (capital) nameW += L.star + 3;
   ctx.font = L.pop;
-  const pop = historical ? city.country : Number.isFinite(city.population) ? popShort(city.population) : "";
+  // The banner cannot explain an enumeration-only zero. Its dossier gives the full scope.
+  const showCount = Number.isFinite(city.population) && city.populationReview?.kind !== "enumerated";
+  const pop = historical ? city.country : showCount ? popShort(city.population) : "";
   const popW = pop ? ctx.measureText(pop).width : 0;
   const growth = historical || !pop ? null : growthOf(city);
   const chevW = growth == null ? 0 : L.chev + 3;

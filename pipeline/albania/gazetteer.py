@@ -72,7 +72,9 @@ def add_settlement_census(places, cities, reviewed=None):
             row_key = ask.normalize(name)
             if (mid, row_key) in reserved:
                 raise ValueError(f"ASK row already used for {point_id} / {mid} / {name}")
-            if (place["municipality"] != mid or sources[mid]["url"] != record["statisticalUrl"]
+            check = ask.population_review(mid, name)
+            table_url = check["householdsUrl"] if check and check["kind"] == "aligned" else sources[mid]["url"]
+            if (place["municipality"] != mid or table_url != record["statisticalUrl"]
                     or type(value) is not int or rows[mid].get(row_key) != (name, value)):
                 raise ValueError(f"Reviewed ASK row disagrees with the pinned source for {point_id}")
             place["settlementPopulation"] = dict(name=name, residents=value, identity=record["identity"])
@@ -83,12 +85,38 @@ def add_settlement_census(places, cities, reviewed=None):
                 place["name"] = label
             reserved.add((mid, row_key))
 
+    for place in places:
+        if obs := place.get("settlementPopulation"):
+            if review := ask.population_review(place["municipality"], obs["name"]):
+                place["populationReview"] = review
+
     return dict(year=2024, source="ask_settlements", tables={mid: src["url"] for mid, src in sources.items()})
 
 
 def reviewed_places():
     review = INPUT / "kosovo-statistics/settlement-review.json"
-    return json.loads(review.read_text())["approved"] if review.is_file() else {}
+    if not review.is_file():
+        return {}
+    archive = json.loads(review.read_text())
+    approved = archive["approved"]
+    # Preserve the original review. Reopen only the two verified points held back
+    # because the sex table disagreed with the published report.
+    for case in archive["cases"]:
+        if case["id"] not in {"osm-5438339900", "osm-2380337821"}:
+            continue
+        label = case["statisticalCrosscheck"]["name"]
+        cadastre = case["cadastral"]
+        zone = next(f["properties"] for f in cadastre["features"] if f["id"].startswith("CadastreZone."))
+        assert case["municipality"] == "XK-34" and zone["MunicipalityId"] == 34
+        assert zone["CadastreZoneNameAl"] == label and case["id"] not in approved
+        residents, evidence = ask.comparisons()["XK-34", ask.normalize(label)]
+        assert evidence["kind"] == "aligned" and case["statisticalCrosscheck"]["pdf"][0]["pdf"] == residents
+        approved[case["id"]] = dict(
+            municipality="XK-34", name=label, residents=residents, statisticalUrl=evidence["householdsUrl"],
+            identity=dict(note="The cadastral zone identifies this settlement in Graçanicë. The census counts only the part within this municipality.",
+                          sources=[dict(label="Kosovo Cadastral Agency", url=cadastre["url"])]),
+        )
+    return approved
 
 
 def build():

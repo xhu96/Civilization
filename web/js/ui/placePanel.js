@@ -1,5 +1,17 @@
 import { esc, int } from "../format.js";
 import { showPanel, sourceNoteHtml, settlementHistoryHtml } from "./infoPanel.js";
+import { populationReviewHtml, settlementLabel } from "./populationReview.js";
+
+function populationHtml(place, seat, population) {
+  const review = place.populationReview;
+  const row = `<div class="stat-row" data-place-residents><span>${settlementLabel(review)}</span><b>${population ? int(population.residents) : "—"}</b></div>`;
+  if (!population) return `${row}<p>${place.populationHistory?.length ? `Census ${esc(seat.censusYear)} · ` : ""}Separate census count not linked.</p>`;
+  const name = `<div class="stat-row"><span>ASK census name</span><b>${esc(population.name)}</b></div>`;
+  if (review) return row + name + populationReviewHtml(review);
+  return `${row}${name}
+    <p class="muted" data-place-census><a href="${esc(population.url)}" target="_blank" rel="noopener">ASK ${esc(population.year)} · Municipality settlement table ↗</a></p>
+    ${seat.estimated ? '<p class="muted">Residents enumerated in the regular census. ASK municipal population estimates are excluded.</p>' : ""}`;
+}
 
 export function openPlacePanel(entry, ctx) {
   const { place, seat, population } = entry;
@@ -12,11 +24,7 @@ export function openPlacePanel(entry, ctx) {
       {title: "Location", html: `<div class="stat-row"><span>Coordinates</span><b>${place.lat.toFixed(5)}° N, ${place.lon.toFixed(5)}° E</b></div>
         ${place.formerUnit ? `<div class="stat-row"><span>Former commune in OSM</span><b>${esc(place.formerUnit)}</b></div>` : ""}
         ${aliases?.length ? `<p>${aliases.map(esc).join(" · ")}</p>` : ""}`},
-      {title: "Population", html: `<div class="stat-row" data-place-residents><span>Settlement residents</span><b>${population ? int(population.residents) : "—"}</b></div>
-        ${population ? `<div class="stat-row"><span>ASK census name</span><b>${esc(population.name)}</b></div>
-          <p class="muted" data-place-census><a href="${esc(population.url)}" target="_blank" rel="noopener">ASK ${esc(population.year)} · Municipality settlement table ↗</a></p>
-          ${seat.estimated ? '<p class="muted">Residents enumerated in the regular census. ASK municipal population estimates are excluded.</p>' : ""}`
-          : `<p>${place.populationHistory?.length ? `Census ${esc(seat.censusYear)} · ` : ""}Separate census count not linked.</p>`}`},
+      {title: "Population", html: populationHtml(place, seat, population)},
       population?.identity && {title: "Settlement identification", html:
         `<p class="muted" data-place-census>${sourceNoteHtml(population.identity.note, population.identity.sources)}</p>`},
       place.populationHistory?.length && {title: "Historical settlement population",

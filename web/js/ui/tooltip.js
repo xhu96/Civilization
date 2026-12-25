@@ -11,7 +11,7 @@ export function showCellTooltip(mx, my, w, i, lens, showResources = true) {
   const raw = w.raw;
   const lines = [];
   const city = w.cityByCell.get(i);
-  if (city) lines.push(`<b>${esc(city.name)}</b> <span class="muted">· ${city.population == null ? "Settlement" : popShort(city.population) + " people"}</span>`);
+  if (city) lines.push(`<b>${esc(city.name)}</b> <span class="muted">· ${city.population == null || city.populationReview?.kind === "enumerated" ? "Settlement" : popShort(city.population) + " people"}</span>`);
 
   const wt = w.water[i];
   if (wt) {

@@ -2,6 +2,7 @@ import { css } from "../color.js";
 import { esc, int } from "../format.js";
 import { isCapital } from "../world.js";
 import { yieldGrid, showPanel, hidePanel, sourceNoteHtml, settlementHistoryHtml } from "./infoPanel.js";
+import { populationReviewHtml, settlementLabel } from "./populationReview.js";
 
 /**
  * ctx: {w, nation, onClose, onPedia, onState(stateIndex)}
@@ -13,6 +14,10 @@ export function openCityPanel(city, ctx) {
   const geography = city.seatGeography;
   const missing = city.missingPopulationNote;
   const kosovo = city.country === "XK";
+  const review = city.populationReview;
+  const countSource = city.populationSourceUrl
+    ? `<a target="_blank" rel="noopener" href="${esc(city.populationSourceUrl)}">${kosovo ? "Enumerated settlement" : "Urban unit"} · Census ${city.censusYear} ↗</a>`
+    : `<small>${esc(unavailable)}</small>`;
   const municipality = esc(city.municipality) + " Municipality";
   const owner = city.cell != null ? w.raw.owner[city.cell] : -1;
   const col = css(w.stateColor[owner] || [190, 190, 190]);
@@ -31,8 +36,10 @@ export function openCityPanel(city, ctx) {
     title: city.name,
     titleHtml: `${isCapital(city) ? `<span class="cap" title="National capital">★</span> ` : ""}${esc(city.name)}`,
     sub: `${esc(city.full || "")}${states ? `<div class="chips">${states}</div>` : ""}`,
-    headExtra: `<div class="cp-pop">Settlement residents <b>${int(city.population)}</b></div>${city.populationSourceUrl ? `<a target="_blank" rel="noopener" href="${esc(city.populationSourceUrl)}">${kosovo ? "Enumerated settlement" : "Urban unit"} · Census ${city.censusYear} ↗</a>` : `<small>${esc(unavailable)}</small>`}`,
+    headExtra: `<div class="cp-pop">${settlementLabel(review)} <b>${int(city.population)}</b></div>${review ? "" : countSource}`,
     sections: [
+      review && {title: "Population sources", html:
+        `${review.name !== city.name ? `<div class="stat-row"><span>ASK census name</span><b>${esc(review.name)}</b></div>` : ""}${populationReviewHtml(review)}`},
       geography && {title: geography.label, html: `<p data-seat-geography>${sourceNoteHtml(geography.note, geography.sources)}</p>`},
       missing && {title: "Population sources", html: `<p data-population-note>${sourceNoteHtml(missing.text, missing.sources)}</p>`},
       historical && {title: `Historical census · ${historical.year}`, html: `<div class="stat-row"><span>Settlement residents</span><b>${int(historical.residents)}</b></div><a href="${esc(historical.url)}" target="_blank" rel="noopener">Census publication ↗</a>`},

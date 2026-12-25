@@ -17,7 +17,8 @@ async function check(browser, profile) {
       ["osm-1839616374", "Grazhdanik", "564", /\/PopSex20\.px\/$/],
       ["osm-4715046379", "Llugagji", "0", /\/PopSex02\.px\/$/],
       ["osm-4773659881", "Cërven", "—", null],
-      ["osm-2380337821", "Llapnasellë", "—", null],
+      ["osm-2380337821", "Llapnasellë", "1,387", /\/PopEF34\.px\/$/],
+      ["osm-5438339900", "Çagllavicë (Graçanicë)", "1,243", /\/PopEF34\.px\/$/],
     ];
     for (const [id, name, residents, source] of places) {
       await open(page, "#country=XK&place=" + id);
@@ -30,6 +31,18 @@ async function check(browser, profile) {
       }
     }
 
+    const review = panel.locator('[data-population-review="aligned"]');
+    assert.equal(await review.locator("a").count(), 4);
+    assert.match(await review.innerText(), /1,387/);
+    await open(page, "#country=XK&place=osm-5438334874");
+    await panel.getByRole("heading", { name: "Çagllavicë (Prishtinë)", exact: true }).waitFor();
+    assert.equal(await panel.locator("[data-place-residents] b").innerText(), "8,487");
+    assert.equal(await review.count(), 0);
+    await open(page, "#country=XK&place=osm-3929405289");
+    const enumerated = panel.locator('[data-population-review="enumerated"]');
+    await enumerated.waitFor();
+    assert.equal(await enumerated.locator("a").count(), 3);
+    assert.match(await enumerated.innerText(), /actual population is unknown/);
     const input = page.locator("#search-input");
     for (const query of ["Livađe", "Livagjë"]) {
       // The place panel is ready before the camera finishes travelling there.
@@ -82,14 +95,15 @@ async function check(browser, profile) {
 
     await open(page, "#country=XK&advisor=explorer");
     await summary.filter({ hasText: "130 of 130 settlements" }).waitFor();
-    assert.equal(await summary.innerText(), "130 of 130 settlements · 712K people (data for 123 of 130)");
+    assert.equal(await summary.innerText(), "130 of 130 settlements · 713K people (data for 123 of 130)");
     await filterName("Babiq");
-    assert.equal(await summary.innerText(), "1 of 130 settlements · 0 people");
+    assert.match(await summary.innerText(), /0 enumerated/);
+    assert.equal(await firstRow.nth(4).innerText(), "0*");
     await page.getByRole("button", { name: /Remove filter/ }).click();
     await openTool(page, "#btn-settings");
     await page.locator("#interface-language").selectOption("it");
     await page.locator("#settings [data-done]").click();
-    assert.match(await summary.innerText(), /712K abitanti \(dati per 123 su 130\)/);
+    assert.match(await summary.innerText(), /713K abitanti \(dati per 123 su 130\)/);
     assert.equal(await page.locator(".adv-tsearch input").getAttribute("placeholder"), "Cerca centri abitati");
     assert.equal(await firstRow.nth(3).innerText(), "città");
     const popHeader = page.locator('.adv-thead [data-sort="population"]');

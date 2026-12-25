@@ -54,7 +54,7 @@ def check():
         assert all(s["label"] and s["url"].startswith("https://") for s in note["sources"])
     crosswalk = {c["id"]: c for c in cities if c.get("populationCensusName")}
     assert {k: c["population"] for k, c in crosswalk.items()} == {
-        "osm-1907509126": 0, "osm-2380337836": 469, "osm-2401263433": 290,
+        "osm-1907509126": 0, "osm-2380337836": 1779, "osm-2401263433": 290,
         "osm-4057251933": 1096, "osm-4704330387": 0, "osm-4990273444": 0,
         "osm-5001699866": 112, "osm-5022712316": 0,
         "osm-4539408294": 31,
@@ -105,14 +105,17 @@ def check():
         review_file = INPUT / "kosovo-statistics/settlement-review.json"
         cases = json.loads(review_file.read_text())["cases"]
         assert len(cases) == len({r["id"] for r in cases}) == 236
-        assert sum(r["result"] == "accepted" for r in cases) == sum("replaces" not in r for r in reviewed.values())
+        initial = json.loads(review_file.read_text())["approved"]
+        assert sum(r["result"] == "accepted" for r in cases) == sum("replaces" not in r for r in initial.values())
+        assert reviewed.keys() - initial.keys() == {"osm-2380337821", "osm-5438339900"}
     additional = {}
     used = set()
     for c in cities:
         if c["populationSource"] == "ask_settlements":
             mid = c["municipality_id"]
             row = next(k for k in xk.settlement_names(c) if k in ask_rows[mid] and ask_rows[mid][k][1] is not None)
-            assert (mid, row) not in used
+            assert (mid, row) not in used and c["population"] == ask_rows[mid][row][1]
+            assert c.get("populationReview") == xk.population_review(mid, row)
             used.add((mid, row))
     for place in gazetteer["places"]:
         if "settlementPopulation" not in place:
@@ -129,6 +132,7 @@ def check():
             assert row_key in xk.settlement_names(place)
             assert "identity" not in obs
         assert (obs["name"], obs["residents"]) == ask_rows[mid][row_key]
+        assert place.get("populationReview") == xk.population_review(mid, row_key)
         assert type(obs["residents"]) is int and obs["residents"] >= 0
         used.add((mid, row_key))
         additional[place["id"]] = (mid, obs["name"], obs["residents"])
@@ -142,6 +146,11 @@ def check():
     assert additional["osm-2023657696"] == ("XK-19", "Nëntë Jugoviq", 3126)
     assert additional["osm-2521538646"] == ("XK-17", "Gllogjan", 296)
     assert additional["osm-4066925080"] == ("XK-01", "Gllogjan", 761)
+    assert additional["osm-5438339900"] == ("XK-34", "Çagllavicë", 1243)
+    assert additional["osm-5438334874"] == ("XK-19", "Çagllavicë", 8487)
+    assert additional["osm-2380337821"] == ("XK-34", "Llapllasellë", 1387)
+    assert Counter(p["populationReview"]["kind"] for p in cities + gazetteer["places"]
+                   if "populationReview" in p) == {"aligned": 5, "enumerated": 78}
     assert additional["osm-3929405289"] == ("XK-12", "Qirkoviq", 0)
     if "osm-371547352" in reviewed:
         assert additional["osm-371547352"] == ("XK-34", "Livagjë", 306)

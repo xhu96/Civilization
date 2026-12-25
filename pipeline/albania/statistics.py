@@ -472,6 +472,12 @@ def compose():
             pop_series=None,
             peers=[],
         )
+        if kosovar and observed:
+            census_name = next(n for n in xk.settlement_names(p) if m["settlements"].get(n) is not None)
+            if review := xk.population_review(m["id"], census_name):
+                city["populationReview"] = review
+                if review["kind"] == "aligned":
+                    city["populationSourceUrl"] = review["householdsUrl"]
         if role := seat_geography.get(str(p.get("osmNode"))):
             if (role["name"], role["municipalityId"]) != (city["name"], m["id"]):
                 raise ValueError(f"Administrative-seat evidence disagrees with {city['name']}")

@@ -61,7 +61,8 @@ export function initSearch(opts) {
       const where = homonyms.get(key) > 1 ? `${p.formerUnit ? p.formerUnit + " · " : ""}${p.lat.toFixed(3)}°, ${p.lon.toFixed(3)}° · ` : "";
       const census = data.settlementCensus;
       const population = p.settlementPopulation && census?.tables[p.municipality]
-        ? {...p.settlementPopulation, year: census.year, url: census.tables[p.municipality]} : null;
+        ? {...p.settlementPopulation, year: census.year,
+          url: p.populationReview?.kind === "aligned" ? p.populationReview.householdsUrl : census.tables[p.municipality]} : null;
       const aliases = [...(p.aliases || [])];
       if (population?.identity) aliases.push(population.name);
       const entry = {kind: "place", place: p, seat, n: norm(p.name), label: p.name, aliases: aliases.map(norm),
