@@ -4,11 +4,11 @@
 
 Finding Durrës on the coast is easy enough. How close can you get to a village in the hills above Berat when the names disappear?
 
-AlvaCiv brings [Andrej Karpathy’s USciv](https://karpathy.ai/usaciv/) to Albania and Kosovo. You can follow the Drin from the mountains to the coast, look up a village in the census or try the daily challenge.
+AlvaCiv covers all 99 municipalities in Albania and Kosovo. Search over 4,500 places by name, trace the Drin through the mountains or take the daily challenge.
 
-[![AlvaCiv trailer. The flags of Albania and Kosovo at sunrise.](promo/trailer/poster.jpg)](promo/trailer/AlvaCiv.mp4)
+https://github.com/user-attachments/assets/ae27423b-0d25-40b4-a6e1-940ba0c33276
 
-[Watch the full trailer](promo/trailer/AlvaCiv.mp4) · [Download the MP4](promo/trailer/AlvaCiv.mp4?raw=true) · [Listen to the soundtrack](promo/README.md#music) · [Guida in italiano](GUIDA.md)
+[Download the trailer · 45.6 s, 1080p](promo/trailer/AlvaCiv.mp4?raw=true) · [Listen to the soundtrack](promo/README.md#music) · [Guida in italiano](GUIDA.md)
 
 ## Run locally
 
@@ -48,4 +48,6 @@ The **Almanac** gives the source, year and geographic scope of each indicator. A
 
 ## Credits
 
-Albania and Kosovo edition maintained by [Xhulio Lavdari](https://github.com/xhu96). Original USciv code, procedural artwork and icons by Andrej Karpathy, under the [MIT license](LICENSE). The map uses OpenStreetMap, ESA WorldCover, Copernicus DEM and statistics from INSTAT and the Kosovo Agency of Statistics, among other sources. See [data and artwork credits](docs/licenses/README.md) and [film and music credits](promo/README.md).
+AlvaCiv by [Xhulio Lavdari](https://github.com/xhu96), based on [USciv](https://karpathy.ai/usaciv/) by Andrej Karpathy ([MIT](LICENSE)).
+
+The map uses OpenStreetMap, ESA WorldCover, Copernicus DEM and statistics from INSTAT and the Kosovo Agency of Statistics, among other sources. See [data and artwork credits](docs/licenses/README.md) and [film and music credits](promo/README.md).

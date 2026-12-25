@@ -1,8 +1,8 @@
 # AlvaCiv on film
 
-[![Albania and Kosovo at sunrise](trailer/poster.jpg)](trailer/AlvaCiv.mp4)
+https://github.com/user-attachments/assets/ae27423b-0d25-40b4-a6e1-940ba0c33276
 
-**[Full English trailer](trailer/AlvaCiv.mp4)** · [Download MP4](trailer/AlvaCiv.mp4?raw=true) · 45.6 seconds · 1080p at 60 fps
+[Download the full trailer](trailer/AlvaCiv.mp4?raw=true) · [Poster](trailer/poster.jpg) · 45.6 seconds · 1080p at 60 fps
 
 The eagle flies over a miniature mountain range, then the camera drops into the harbour at Durrës. Once the city banners appear, you’re looking at the atlas itself.
 
