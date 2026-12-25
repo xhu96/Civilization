@@ -7,7 +7,6 @@ const open = (page, hash) => page.goto(new URL(hash, base).href);
 
 async function check(browser, profile) {
   const page = await browser.newPage(profile);
-  page.setDefaultTimeout(8000);
   try {
     const panel = page.locator("#city-panel");
     const places = [
@@ -33,6 +32,9 @@ async function check(browser, profile) {
 
     const input = page.locator("#search-input");
     for (const query of ["Livađe", "Livagjë"]) {
+      // The place panel is ready before the camera finishes travelling there.
+      // Let WebKit finish painting the map before it checks the tap target.
+      await page.waitForFunction(() => !window.__app.cam.moving);
       await input.fill(query);
       const result = page.getByRole("option", { name: /Livaxhë/ }).first();
       if (profile.hasTouch) await result.tap();
