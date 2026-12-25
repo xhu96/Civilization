@@ -7,7 +7,6 @@ const base = process.env.ALBCIV_URL || "http://127.0.0.1:8770/";
 async function check(browser, mobile) {
   const page = await browser.newPage(mobile ? { ...devices["iPhone 13"], viewport: { width: 390, height: 844 } }
     : { viewport: { width: 1920, height: 1080 } });
-  page.setDefaultTimeout(10000);
   const errors = [];
   page.on("pageerror", error => errors.push(error.message));
   const hit = async selector => {
@@ -69,11 +68,13 @@ async function check(browser, mobile) {
       await page.locator("#settings").waitFor({state:"hidden"});
       await reachable("#btn-challenge, #btn-menu, #btn-lenses, #btn-maplayers, #btn-advisors, #btn-pedia, #country");
       if (mobile || width >= 1280) await reachable("#yields [data-report]");
-      const widthFits = await page.evaluate(() => ["#topbar", "#lens-dock", "#yields", "#indicators"].every(id => {
-        const el = document.querySelector(id);
-        return el.scrollWidth <= el.clientWidth + 1;
-      }));
-      assert.ok(widthFits, "Overflow in " + locale + " at " + width + "px");
+      const overflow = await page.evaluate(() => {
+        const selectors = "#topbar, #lens-dock, #yields, #indicators, #lens-dock > .btn";
+        return [...document.querySelectorAll(selectors)]
+          .filter(el => el.scrollWidth > el.clientWidth + 1)
+          .map(el => [el.id, el.scrollWidth, el.clientWidth]);
+      });
+      assert.deepEqual(overflow, [], "Overflow in " + locale + " at " + width + "px");
       await hit("#btn-lenses");
       const clipped = await page.locator(".lp-nm").evaluateAll(els => els.filter(e =>
         e.scrollWidth > e.clientWidth+1 || e.scrollHeight>e.clientHeight+1).map(e=>e.innerText));

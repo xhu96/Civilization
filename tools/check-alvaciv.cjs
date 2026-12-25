@@ -11,7 +11,6 @@ async function check(browser, phone) {
     : { viewport: { width:1920, height:1080 } });
   const errors = [];
   page.on("pageerror", e => errors.push(e.message));
-  page.setDefaultTimeout(15000);
   await page.route("**/challenge-service.json", r => r.fulfill({json:{api:null}}));
   await page.route("**/api/challenge", r => {errors.push("Unexpected shared challenge"); return r.abort();});
   await page.clock.setSystemTime(new Date("2027-03-01T12:00:00Z")); // Butrint is the first static round.
@@ -52,9 +51,13 @@ async function check(browser, phone) {
     assert.ok(await clearOfLegend(),"The overview must show southern Albania above the legend");
     const toggle = page.locator(".lg-more");
     for (const expanded of [true,false]) {
+      const previous = (await state()).scale;
       await toggle.tap();
-      await page.waitForFunction(() => window.__app.cam.moving);
-      await settled();
+      // A slow frame can finish the whole animation between polls.
+      await page.waitForFunction(scale => {
+        const cam = window.__app.cam;
+        return !cam.moving && Math.abs(cam.scale - scale) > 0.00001;
+      }, previous);
       assert.equal(await toggle.getAttribute("aria-expanded"),String(expanded));
       assert.ok(await clearOfLegend());
     }

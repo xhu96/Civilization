@@ -274,6 +274,8 @@ body:has(#lens-picker:not([hidden]), #map-layers-pop:not([hidden]), #legend:not(
   body:is(.panel-open,.dock-open) :is(#lens-area,#zoom-controls,#minimap-wrap) { display: none; }
   #lens-quick, #lens-dock .wide-label, #lens-dock .arrow, #lens-dock .ml-count { display: none; }
   #lens-dock { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); padding: 3px 4px; gap: 0; }
+  /* Këshilltarët and Almanacco need more room than the two map controls. */
+  #lens-dock:lang(sq), #lens-dock:lang(it) { grid-template-columns: .84fr .82fr 1.23fr 1.11fr; }
   #lens-dock :is(.lens-btn,.btn) {
     flex-direction: column; gap: 5px; min-height: 64px; padding: 2px 0; border: 0; white-space: normal;
     font-size: clamp(13px, 3.7vw, 16px); color: #fff4d8;
@@ -306,16 +308,22 @@ body:has(#lens-picker:not([hidden]), #map-layers-pop:not([hidden]), #legend:not(
   body:is(.panel-open,.dock-open):not(.challenge-open) .map-credit { bottom: calc(55dvh + 4px); left: 5px; font-size: 10px; }
   body.challenge-open.dock-open .map-credit { display: block; top: calc(var(--topbar-h) + 3px); left: 6px; bottom: auto; }
 }
-@media (max-width: 370px) {
-  #topbar { gap: 4px; padding-inline: 6px; }
-  #topbar #btn-challenge { padding: 0 9px; }
+/* The native select measures the widest translated country in the available
+   serif font. Preserve 44px for search and menu with wide fallback fonts. */
+@media (max-width: 410px) {
+  #topbar { gap: 4px; padding-inline: 7px; }
+  #topbar #btn-challenge { padding: 0 9px; font-size: 16px; gap: 4px; }
   #country { font-size: 16px; padding-inline: 8px 26px; }
   .country-frame .arrow { right: 5px; }
+}
+@media (max-width: 370px) {
   #yields .yield { flex-direction: column; gap: 1px; }
+  #btn-challenge .play-icon { display: none; }
 }
 @media (max-width: 345px) {
-  #btn-challenge .play-icon { display: none; }
-  #topbar #btn-challenge { min-width: 54px; }
+  #topbar { gap: 3px; padding-inline: 5px; }
+  #country { font-size: 15px; padding-inline: 6px 23px; }
+  #topbar #btn-challenge { min-width: 52px; font-size: 15px; padding-inline: 6px; }
   #lens-dock .btn { font-size: 12px; }
   #lens-dock .lbl { overflow-wrap: anywhere; max-width: 100%; }
 }

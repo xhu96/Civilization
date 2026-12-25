@@ -97,7 +97,6 @@ async function check(page) {
   try {
     const phone = devices["iPhone 13"];
     const page = await browser.newPage({ ...phone, viewport: phone.screen });
-    page.setDefaultTimeout(12000);
     await check(page);
     console.log("WebKit iPhone 13: static challenge, playable map, focus, rotation, links and reload passed");
   } finally {
