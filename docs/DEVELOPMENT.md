@@ -40,9 +40,9 @@ python3 -m pipeline package
 python3 -m http.server 8771 --bind 127.0.0.1 --directory dist
 ```
 
-Open the [static preview](http://127.0.0.1:8771/site/). With the preview running, use `npm run test:static` in another terminal to check the project path, practice mode and progress after a reload.
+Open the [local static preview](http://127.0.0.1:8771/site/). With the preview running, use `npm run test:static` in another terminal to check the project path, practice mode and progress after a reload.
 
-Packaging only writes to `dist/site/`. The [checks workflow](../.github/workflows/checks.yml) tests pushes and pull requests. Deployment is manual. To publish later, select **GitHub Actions** under **Settings → Pages** and run the [Pages workflow](../.github/workflows/pages.yml).
+Packaging only writes to `dist/site/`. The [checks workflow](../.github/workflows/checks.yml) tests pushes and pull requests. Deployment is manual. The [live atlas](https://xhu96.github.io/Civilization/) is served by GitHub Pages. After checking a new map build, run the [Pages workflow](../.github/workflows/pages.yml) on the target branch to deploy it.
 
 ## Build the data
 

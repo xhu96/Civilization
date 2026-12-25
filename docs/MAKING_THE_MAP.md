@@ -8,12 +8,12 @@ This is how those two parts of AlvaCiv fit together.
 
 ## Two hexes at the same zoom
 
-| [Myzeqe plain, Lushnjë](http://127.0.0.1:8770/#at=4915,3638,4.35) | [Albanian Alps, Tropojë](http://127.0.0.1:8770/#at=5283,825,4.35) |
+| [Myzeqe plain, Lushnjë](https://xhu96.github.io/Civilization/#at=4915,3638,4.35) | [Albanian Alps, Tropojë](https://xhu96.github.io/Civilization/#at=5283,825,4.35) |
 | --- | --- |
 | [![Fields in the Myzeqe plain](../promo/screenshots/myzeqe.jpg)](../promo/screenshots/myzeqe.jpg) | [![Alpine terrain in Tropojë](../promo/screenshots/tropoje.jpg)](../promo/screenshots/tropoje.jpg) |
 | Cell 31089 · median elevation 7 m · highest sample 11 m | Cell 11898 · median elevation 2,130 m · highest sample 2,589 m |
 
-The numbers refer to the centre hex in each screenshot. The links above the images work with the [local server](../README.md#run-locally).
+The numbers refer to the centre hex in each screenshot. Select either heading to open that hex in the live atlas.
 
 [ESA WorldCover](https://doi.org/10.5281/zenodo.7254221) supplies the land cover. Its 2021 map has 10 m pixels. The [terrain builder](../pipeline/albania/world.py) resamples the classes onto a three-arcsecond grid using the nearest pixel, then samples points 150 m apart inside each hex. It counts the classified land samples to get the percentages. The most common class usually wins. One exception lets a town show up among surrounding fields once built-up land reaches 30%.
 
@@ -62,9 +62,9 @@ That left 236 places in Kosovo for closer inspection. The review used [Kosovo Ca
 
 ## Where a number belongs
 
-[Prishtinë](http://127.0.0.1:8770/#country=XK&city=XK-19&view=city) has 143,469 residents in the urban settlement and 227,466 in the municipality according to the 2024 census. Both numbers answer reasonable questions. They need different labels.
+[Prishtinë](https://xhu96.github.io/Civilization/#country=XK&city=XK-19&view=city) has 143,469 residents in the urban settlement and 227,466 in the municipality according to the 2024 census. Both numbers answer reasonable questions. They need different labels.
 
-Albania’s [2023 census tables](https://www.instat.gov.al/media/13652/tab7.xlsx) often stop at a larger area than the village on the map. A useful example is [Pustec](http://127.0.0.1:8770/#city=36&view=city). The municipality has 1,843 residents. The separate settlement count for 2023 is blank.
+Albania’s [2023 census tables](https://www.instat.gov.al/media/13652/tab7.xlsx) often stop at a larger area than the village on the map. A useful example is [Pustec](https://xhu96.github.io/Civilization/#city=36&view=city). The municipality has 1,843 residents. The separate settlement count for 2023 is blank.
 
 There is a village figure on page 3 of [Albania’s Ramsar submission for Prespa](https://rsis.ramsar.org/RISapp/files/RISrep/AL2151RIS.pdf#page=3). A table supplied by the former commune lists 1,176 people in Liqenas, now Pustec, in **2009**. It appears in the historical section. Subtracting these two figures would tell you very little about population change because the boundaries differ as well as the dates.
 
